@@ -1,5 +1,7 @@
 # Plant Library Browser
 
+> **Published catalogues** are release tags `catalogue-<version>`; this site always shows the working state of `main`. Versions, publishing, restoring and how Border Designer adopts a version: `docs/CATALOGUE_RELEASES.md`.
+
 > **Maintainers and coding agents: start with `docs/PLANT_LIBRARY_WORKFLOW.md`** (how to add plants and artwork, the permanent approval contract, and the checks to run). The private engine-side interface is `docs/E3_PLANT_CATALOGUE_ARTWORK_INTERFACE.md` in `fredericfourier/border-designer`.
 
 Public browser for the Border Designer plant library.
