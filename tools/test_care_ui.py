@@ -79,12 +79,12 @@ class UI(unittest.TestCase):
         cls.browser.close(); cls.pw.stop()
         for srv, tmp in cls.sites: srv.shutdown(); shutil.rmtree(tmp, True)
 
-    def open(self, snaps=None, care=True, view=None, conflict=False, raw=None):
+    def open(self, snaps=None, care=True, view=None, conflict=False, raw=None, editorial=True):
         tmp = Path(tempfile.mkdtemp()); make_site(tmp, snaps, care, conflict, raw)
         srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(tmp))); threading.Thread(target=srv.serve_forever, daemon=True).start()
         self.sites.append((srv, tmp)); self.tmp = tmp
         pg = self.browser.new_page(viewport=view or {'width': 1300, 'height': 900}, accept_downloads=True); self.errors = []
-        pg.on('pageerror', lambda e: self.errors.append(str(e))); pg.goto(f'http://127.0.0.1:{srv.server_address[1]}/index.html'); pg.wait_for_selector('.card'); self.page = pg; return pg
+        pg.on('pageerror', lambda e: self.errors.append(str(e))); self.base = f'http://127.0.0.1:{srv.server_address[1]}/index.html'; pg.goto(self.base + ('?editorial=1' if editorial else '')); pg.wait_for_selector('.card'); self.page = pg; return pg
 
     def tearDown(self):
         pg = getattr(self, 'page', None)
@@ -273,6 +273,63 @@ class UI(unittest.TestCase):
         self.assertEqual(pg.evaluate(inside % ('#careDlg *', 361)), []); self.assertLessEqual(pg.evaluate('document.documentElement.scrollWidth'), 361)
         self.assertEqual(pg.evaluate("[...document.querySelectorAll('#careDlg .pcItem, #careDlg p')].filter(e=>e.scrollWidth>e.clientWidth+1).length"), 0)       # no text overflow
         pg.screenshot(path=str(self.tmp / 'mobile-review.png'))
+
+    # ---- public view: approved care only ----
+    DRAFT_TEXTS = ('Cut back after flowering.', 'Tampered after approval.', 'May need support; put it in place in spring.')
+
+    def public_html(self): return self.page.evaluate('document.documentElement.outerHTML')
+
+    def test_public_detail_never_renders_draft_text_sources_or_flags(self):
+        self.open(conflict=True, editorial=False)
+        for pid in IDS:
+            self.open_plant(pid); box = self.page.inner_html('#careBox'); self.page.keyboard.press('Escape')
+            for t in self.DRAFT_TEXTS + ('rhs.org.uk/y', 'RHS growing guide', 'Season not in the source quote', 'Conflicts with the catalogue', 'Draft', 'Approval void', 'flag'): self.assertNotIn(t, box, (pid, t))
+            for t in ('data-act', 'careForm', 'pcFlag', 'pcBadge'): self.assertNotIn(t, box, (pid, t))
+        html = self.public_html()
+        for t in self.DRAFT_TEXTS + ('rhs.org.uk/y', 'RHS growing guide'): self.assertNotIn(t, html, t)                    # nowhere in the page, not only in the care box
+        self.assertEqual(self.page.locator('.pcCare, #careFilter, #careReviewBtn, #careDlg, [data-act=edit-mode], [data-act=download]').count(), 0)
+        self.assertNotIn('draft', self.page.inner_text('#stats').lower()); self.assertNotIn('care for', self.page.inner_text('#stats'))
+
+    def test_public_detail_shows_approved_records_and_a_neutral_message_otherwise(self):
+        self.open(editorial=False); self.open_plant('p-beta'); txt = self.page.inner_text('#careBox')
+        for s in ('Mulching', 'Mar–Apr', 'Mulch in spring.', 'RHS plant profile'): self.assertIn(s, txt)
+        self.assertNotIn('Care guidance is being reviewed.', txt); self.assertEqual(self.page.locator('#careBox .pcItem').count(), 1)       # only the approved one of its two items
+        self.assertEqual(self.page.get_attribute('#careBox a[href^="https://www.rhs.org.uk"]', 'href'), 'https://www.rhs.org.uk/x')
+        for pid in ('p-alpha', 'p-gamma', 'p-delta', 'p-eps'):                                                                         # draft only, void approval, no items, no record
+            self.page.keyboard.press('Escape'); self.open_plant(pid); t = self.page.inner_text('#careBox'); self.assertIn('Care guidance is being reviewed.', t, pid)
+            self.assertNotIn('no maintenance', t.lower()); self.assertNotIn('no care', t.lower()); self.assertEqual(self.page.locator('#careBox .pcItem').count(), 0, pid)
+
+    def test_public_view_without_a_care_file_is_neutral(self):
+        self.open(care=False, editorial=False); self.open_plant('p-alpha'); self.assertIn('Care guidance is being reviewed.', self.page.inner_text('#careBox'))
+
+    def test_public_view_ignores_unsaved_local_edits_and_keeps_engine_controls(self):
+        self.open(snaps={'preview': snapshot('preview')}); self.open_plant('p-alpha'); self.page.click('#careBox [data-act=edit-mode]'); self.page.click('#careBox [data-act=approve]'); self.page.wait_for_selector('#careBox .pcBadge.approved')
+        self.page.goto(self.base); self.page.wait_for_selector('.card'); self.open_plant('p-alpha')                                        # same browser, public address
+        self.assertIn('Care guidance is being reviewed.', self.page.inner_text('#careBox')); self.assertNotIn('Cut back after flowering.', self.page.inner_html('#careBox'))
+        self.assertEqual(self.dots('p-alpha'), ['Preview engine: Eligible', 'Live engine: Unknown']); self.assertEqual(self.page.locator('#engineFilter').count(), 1)
+        self.page.goto(self.base + '?editorial=1'); self.page.wait_for_selector('.card'); self.assertIn('unsaved care edits', self.page.inner_text('#stats'))   # the editor's edit is still there
+
+    def test_editorial_view_still_exposes_every_draft_and_all_workflows(self):
+        self.open(conflict=True); self.assertIn('EDITORIAL MODE', self.page.inner_text('.controlPanel'))
+        self.page.click('#careReviewBtn'); self.page.wait_for_selector('#careList .pcItem'); self.page.select_option('#careView', 'drafts')
+        t = self.page.inner_text('#careList')
+        for s in ('Cut back after flowering.', 'Tampered after approval.', 'May need support; put it in place in spring.', 'Season not in the source quote'): self.assertIn(s, t)
+        self.assertEqual(self.page.locator('#careList .pcItem').count(), 4)                         # non-approved: alpha-1, beta-2, gamma (void), delta-1
+        self.assertIn('need attention', self.page.inner_text('#careSum'))
+        self.page.click('#careDlg [data-act=edit-mode]'); self.assertGreater(self.page.locator('#careList [data-act=approve]').count(), 0)
+
+    def test_real_data_public_view_hides_all_216_drafts_and_editorial_view_shows_them(self):
+        srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(REPO))); threading.Thread(target=srv.serve_forever, daemon=True).start(); self.sites.append((srv, self.tmp if hasattr(self, 'tmp') else Path(tempfile.mkdtemp())))
+        base = f'http://127.0.0.1:{srv.server_address[1]}/index.html'; care = json.loads((REPO / 'data/care.json').read_text())
+        texts = {i['text'] for v in care['plants'].values() for i in v if i['status'] == 'draft'}; self.assertGreaterEqual(len(texts), 150)
+        pg = self.browser.new_page(viewport={'width': 1280, 'height': 900}); self.errors = []; pg.on('pageerror', lambda e: self.errors.append(str(e))); self.page = pg
+        pg.goto(base); pg.wait_for_selector('.card'); pg.wait_for_timeout(500); html = pg.evaluate('document.documentElement.outerHTML')
+        self.assertEqual([t for t in texts if t in html], [])
+        pg.click('.card[data-id="salvia-caradonna"] .bot'); pg.wait_for_selector('#careBox .pcSec')
+        self.assertIn('Care guidance is being reviewed.', pg.inner_text('#careBox')); html = pg.evaluate('document.documentElement.outerHTML'); self.assertEqual([t for t in texts if t in html], [])
+        self.assertEqual(pg.locator('.pcCare').count(), 0)
+        pg.goto(base + '?editorial=1'); pg.wait_for_selector('.card'); pg.wait_for_timeout(500); pg.click('#careReviewBtn'); pg.wait_for_selector('#careList .pcItem'); self.assertIn('216 items: 0 approved, 216 draft', pg.inner_text('#careSum'))
+        pg.select_option('#careView', 'drafts'); self.assertEqual(pg.locator('#careList .pcItem').count(), 216)
 
     def test_unsaved_edits_survive_reload_and_can_be_discarded(self):
         pg = self.open(); self.open_plant('p-alpha'); self.page.click('#careBox [data-act=edit-mode]'); self.page.click('#careBox [data-act=approve]'); self.page.wait_for_selector('#careBox .pcBadge.approved')

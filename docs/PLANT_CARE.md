@@ -41,7 +41,9 @@ a secondary source, a staking value that conflicts with the catalogue, an exact 
 guessed from the wording and marked `TASK_CHECK` when ambiguous. Plants outside the 81 have no items; nothing was researched or generated for them.
 
 ## 2. Editing and approving
-1. Open a plant (detail view). **Planting and care** lists its items with task, months or season, guidance, source link and Draft/Approved status.
+0. **Public view (default address).** Shows approved, valid care items only: task, timing, guidance and source link. No drafts, draft sources, flags, status badges, counts, care filter, edit controls or Care review. A plant with no approved care says "Care guidance is being reviewed." (not "no maintenance needed").
+   **Editorial view** is the same page with `?editorial=1` appended to the URL: everything below is only available there.
+1. Open a plant in the editorial view (detail view). **Planting and care** lists its items with task, months or season, guidance, source link and Draft/Approved status.
 2. Tick **Edit mode** (in the detail view or in **Care review**). Then you can Edit (task, months, text, source), Approve, Return to draft, Delete (drafts only; click twice) and **+ Add care item**.
 3. **Care review** (button under *Care & engine*) lists records needing attention (flagged drafts and void approvals), all drafts, or approved items, grouped by plant, with the same per-item actions, and the general (border-wide) list.
 4. Filters: *No care information*, *Has draft care*, *Has approved care*, *Records needing attention*. Cards show `Care n · m draft`.
@@ -57,7 +59,7 @@ git diff data/care.json && git commit
 ```
 `apply` refuses a file edited from a different version of `data/care.json` (stale), any invalid file (nothing is written), and removal of an approved item (return it to draft first).
 `--allow-stale` exists for a hand-merged file. A void approval in the browser is saved as a draft on download. Other commands: `care_tool.py status`, `care_tool.py check`.
-Note the Plant Browser is public: draft text is visible on the page. Only approved items are meant for export; no export to Border Designer exists yet and nothing here reaches customer PDFs.
+The public/editorial split is a display rule, not access control: `data/care.json` is a file in the repository and stays fetchable at its URL, and `?editorial=1` is just a URL parameter. To keep drafts truly unpublished the Pages build would have to publish only approved items (needs a decision). Only approved items are meant for export; no export to Border Designer exists yet and nothing here reaches customer PDFs.
 
 ## 4. Engine availability
 The browser shows, per plant, whether it is **eligible for the Preview engine** and for the **Live engine**: Eligible, Eligible in some conditions, Not eligible or Unknown.

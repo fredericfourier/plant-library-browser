@@ -25,7 +25,11 @@
   const blockedBy = it => (it.flags || []).filter(f => BLOCKING.includes(f));
   const EXPLAIN = "Eligible plants may be considered by the engine; they are not guaranteed to appear in a design.";
   const S = { care: null, baseSha: null, edit: false, dirty: false, editing: null, plants: [], catalogueSha: null, snaps: {}, filters: { care: "", engine: "" }, view: "attention", confirm: null };
-  const PC = window.PlantCare = { state: S, now: () => new Date() };
+  /* PUBLIC vs EDITORIAL. Everyone sees the public view: approved care only, no draft text, sources or flags, no editing, no counts of drafts.
+     The editorial view (all drafts, flags, edit, approve, Care review, download) opens only with ?editorial=1 in the address. This hides working material from
+     visitors; it is NOT access control: data/care.json is a public file in this repository (see docs/PLANT_CARE.md). */
+  const EDITORIAL = (() => { try { return new URLSearchParams(location.search).get("editorial") === "1"; } catch (e) { return false; } })();
+  const PC = window.PlantCare = { state: S, now: () => new Date(), editorial: EDITORIAL };
 
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -34,6 +38,7 @@
   const clone = o => JSON.parse(JSON.stringify(o));
   const plantOf = id => S.plants.find(p => p.id === id);
   const itemsOf = id => (S.care && S.care.plants[id]) || [];
+  const shownItems = id => EDITORIAL ? itemsOf(id) : itemsOf(id).filter(i => i.status === "approved" && !i._invalid);   // public: valid approved items only
   const allItems = () => S.care ? [...S.care.general.map(i => [null, i]), ...Object.entries(S.care.plants).flatMap(([pid, a]) => a.map(i => [pid, i]))] : [];
 
   /* ---- hashing (identical to tools/care_tool.py content_hash) ---- */
@@ -61,7 +66,7 @@
     } catch (e) { /* no care file: every plant shows "no care information" */ }
     try {
       const d = JSON.parse(localStorage.getItem(DRAFT_KEY) || "null");
-      if (d && d.baseSha && d.baseSha === S.baseSha && d.doc) { S.care = d.doc; S.dirty = true; }
+      if (EDITORIAL && d && d.baseSha && d.baseSha === S.baseSha && d.doc) { S.care = d.doc; S.dirty = true; }
     } catch (e) { /* storage unavailable: edits live only until the page is closed */ }
     for (const [, it] of allItems()) {            // an approval only counts while its hash matches the content
       if (it.status === "approved") { try { it._invalid = (await contentHash(it)) !== it.approvedHash || hasBlocking(it); } catch (e) { it._invalid = true; } }
@@ -129,13 +134,14 @@
 
   /* ---- card ---- */
   PC.cardHtml = function (p) {
-    const a = itemsOf(p.id), dr = a.filter(i => status(i) !== "approved").length;
+    const a = EDITORIAL ? itemsOf(p.id) : [], dr = a.filter(i => status(i) !== "approved").length;
     const care = a.length ? '<span class="pcCare' + (dr ? " hasDraft" : "") + '" title="' + a.length + " care item(s), " + (a.length - dr) + " approved, " + dr + ' draft">Care ' + a.length + (dr ? " · " + dr + " draft" : "") + "</span>" : "";
     const eng = ENVS.map(([env, label]) => { const e = engineFor(p, env), sn = S.snaps[env], tip = label + " engine: " + ENG_TEXT[e.st] + (e.st === "unknown" ? ". " + e.why : e.st === "conditional" ? " (" + e.r.conditions.eligible + " of " + e.r.conditions.total + " conditions)" : "") + (sn && sn.ok ? ". Snapshot " + sn.doc.retrievedAt.slice(0, 10) + ", commit " + sn.doc.build.commit.slice(0, 7) : "") + ". Eligible plants may be considered by the engine; they are not guaranteed to appear in a design.";
       return '<span class="pcEg" role="img" aria-label="' + esc(label + " engine: " + ENG_TEXT[e.st]) + '" title="' + esc(tip) + '"><i class="pcDot ' + DOT[e.st] + '"></i><b>' + label + "</b></span>"; }).join("");
     return '<div class="pcRow">' + care + '<span class="pcEng">' + eng + "</span></div>";
   };
   PC.statsText = function () {
+    if (!EDITORIAL) return "";
     const withCare = Object.values(S.care.plants).filter(a => a.length).length, its = allItems(), ap = its.filter(([, i]) => status(i) === "approved").length;
     return " · care for " + withCare + " plants (" + ap + " approved, " + (its.length - ap) + " draft items)" + (S.dirty ? " · unsaved care edits" : "");
   };
@@ -150,7 +156,12 @@
   const timing = it => (it.months && it.months.length) ? monthRuns(it.months) : it.season ? it.season[0].toUpperCase() + it.season.slice(1) + " (months not set)" : "Not season-specific";
 
   /* ---- detail view ---- */
+  function publicItemHtml(it) {
+    const src = it.source || {}, link = src.url ? '<a target="_blank" rel="noopener" href="' + esc(src.url) + '">' + esc(src.label) + " ↗</a>" : esc(src.label);
+    return '<li class="pcItem approved"><div class="pcItemTop"><b>' + esc((TASKS[it.task] || [it.task])[0]) + '</b><span class="pcWhen">' + esc(timing(it)) + "</span></div><p>" + esc(it.text) + '</p><div class="pcSrc">Source: ' + link + "</div></li>";
+  }
   function itemHtml(it, pid) {
+    if (!EDITORIAL) return publicItemHtml(it);
     if (S.editing === it.id) return formHtml(it, pid);
     const st = status(it), src = it.source || {};
     const link = src.url ? '<a target="_blank" rel="noopener" href="' + esc(src.url) + '"' + (src.note ? ' title="' + esc(src.note) + '"' : "") + ">" + esc(src.label) + " ↗</a>" : esc(src.label) + " (no link)";
@@ -191,12 +202,12 @@
   }
   PC.renderDetail = function (p) {
     const box = $("#careBox"); if (!box) return;
-    const a = itemsOf(p.id), groups = GROUPS.map((g, gi) => [g, a.filter(i => (TASKS[i.task] || [0, 1])[1] === gi)]);
-    let html = engineBlock(p) + '<section class="pcSec"><div class="pcHead"><h3>Planting and care</h3>' + toolbar() + "</div>";
-    if (!a.length && S.editing !== "new") html += '<p class="pcEmpty">No care information recorded for this plant yet.</p>';
+    const a = shownItems(p.id), groups = GROUPS.map((g, gi) => [g, a.filter(i => (TASKS[i.task] || [0, 1])[1] === gi)]);
+    let html = engineBlock(p) + '<section class="pcSec"><div class="pcHead"><h3>Planting and care</h3>' + (EDITORIAL ? toolbar() : "") + "</div>";
+    if (!a.length && S.editing !== "new") html += EDITORIAL ? '<p class="pcEmpty">No care information recorded for this plant yet.</p>' : '<p class="pcEmpty">Care guidance is being reviewed.</p>';
     for (const [g, list] of groups) if (list.length) html += "<h4>" + g + '</h4><ul class="pcList">' + list.map(i => itemHtml(i, p.id)).join("") + "</ul>";
     if (S.editing === "new") html += '<ul class="pcList">' + formHtml({ id: "new", task: "plant", months: [], text: "", source: { label: "", url: "" }, status: "draft" }, p.id) + "</ul>";
-    if (S.edit && S.editing !== "new") html += '<button type="button" class="pcBtn" data-act="add" data-pid="' + esc(p.id) + '">+ Add care item</button>';
+    if (EDITORIAL && S.edit && S.editing !== "new") html += '<button type="button" class="pcBtn" data-act="add" data-pid="' + esc(p.id) + '">+ Add care item</button>';
     box.innerHTML = html + "</section>";
   };
 
@@ -214,6 +225,7 @@
     return { task: v("task"), season: months.length ? undefined : (v("season") || undefined), resolved: !!(f.elements.resolved && f.elements.resolved.checked), months, text: nfc(v("text")), source: { label: nfc(v("label")), ...(nfc(v("url")) ? { url: nfc(v("url")) } : {}) } };
   }
   async function act(a, id, pid) {
+    if (!EDITORIAL) return;   // the public view has no editing
     const [owner, it] = find(id);
     if (a === "edit-mode") { S.edit = !S.edit; S.editing = null; S.confirm = null; return refresh(); }
     if (a === "edit") { S.editing = id; return refresh(); }
@@ -288,15 +300,14 @@
   function injectUi() {
     const panel = document.querySelector(".controlPanel"); if (panel && !$("#careFilter")) {
       const sec = document.createElement("div"); sec.className = "controlSection";
-      sec.innerHTML = '<div class="controlHeading">CARE &amp; ENGINE</div><div class="filterControls"><select id="careFilter" aria-label="Care information"><option value="">Care: all plants</option><option value="nocare">No care information</option><option value="draft">Has draft care</option><option value="approved">Has approved care</option><option value="attention">Records needing attention</option></select>' +
-        '<select id="engineFilter" aria-label="Engine availability"><option value="">Engine: all plants</option><option value="preview">Available in Preview</option><option value="live">Available in Live</option><option value="none">Not available in either</option><option value="unknown">Unknown</option></select>' +
-        '<button type="button" id="careReviewBtn" class="actionBtn secondary">Care review</button></div>';
+      sec.innerHTML = '<div class="controlHeading">' + (EDITORIAL ? "CARE &amp; ENGINE · EDITORIAL MODE (drafts visible)" : "COMPOSITION ENGINE") + '</div><div class="filterControls">' + (EDITORIAL ? '<select id="careFilter" aria-label="Care information"><option value="">Care: all plants</option><option value="nocare">No care information</option><option value="draft">Has draft care</option><option value="approved">Has approved care</option><option value="attention">Records needing attention</option></select>' : "") +
+        '<select id="engineFilter" aria-label="Engine availability"><option value="">Engine: all plants</option><option value="preview">Available in Preview</option><option value="live">Available in Live</option><option value="none">Not available in either</option><option value="unknown">Unknown</option></select>' + (EDITORIAL ? '<button type="button" id="careReviewBtn" class="actionBtn secondary">Care review</button>' : "") + "</div>";
       const exp = panel.querySelector(".exportSection"); panel.insertBefore(sec, exp || null);
-      $("#careFilter").onchange = e => { S.filters.care = e.target.value; window.render(); }; $("#engineFilter").onchange = e => { S.filters.engine = e.target.value; window.render(); };
-      $("#careReviewBtn").onclick = () => { renderReview(); $("#careDlg").showModal(); };
+      if (EDITORIAL) { $("#careFilter").onchange = e => { S.filters.care = e.target.value; window.render(); }; $("#careReviewBtn").onclick = () => { renderReview(); $("#careDlg").showModal(); }; }
+      $("#engineFilter").onchange = e => { S.filters.engine = e.target.value; window.render(); };
     }
     const dlg = $("#dlg"); if (dlg && !$("#careBox")) { const box = document.createElement("div"); box.id = "careBox"; const rule = dlg.querySelector(".rule"); rule.parentNode.insertBefore(box, rule); }
-    if (!$("#careDlg")) {
+    if (EDITORIAL && !$("#careDlg")) {
       const d = document.createElement("dialog"); d.id = "careDlg"; d.innerHTML = '<div class="dh"><div><h2>Care review</h2><div class="meta" id="careSum"></div></div><button class="close" id="careClose" aria-label="Close">×</button></div><div class="dc"><div class="pcHead"><label class="pcView">Show <select id="careView"><option value="attention">Records needing attention</option><option value="drafts">All drafts</option><option value="approved">Approved</option></select></label><span id="careRevTools"></span></div><div class="pcNote">Approval is always per item. Draft text is working material and is never used in customer PDFs.</div><div id="careList"></div><div id="careGeneral"></div></div>';
       document.body.appendChild(d); $("#careClose").onclick = () => d.close(); $("#careView").onchange = e => { S.view = e.target.value; renderReview(); };
     }
