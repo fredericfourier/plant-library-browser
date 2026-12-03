@@ -1,0 +1,3157 @@
+{
+ "schema": "plant-care/1",
+ "updated": "2026-12-03",
+ "general": [],
+ "plants": {
+  "acanthus-mollis": [
+   {
+    "id": "acanthus-mollis-9dab8d",
+    "task": "plant",
+    "months": [],
+    "text": "Choose its place carefully: it resents being moved, and roots left behind regrow.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/155/acanthus-mollis/details",
+     "note": "Cultivation: We advise against moving this plant"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "acanthus-mollis-e5b9ad",
+    "task": "water",
+    "months": [],
+    "text": "Copes well with dry spells once established.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/155/acanthus-mollis/details",
+     "note": "Cultivation: has good drought tolerance"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "acanthus-mollis-91fedb",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut the old flower stems down once they fade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/155/acanthus-mollis/details",
+     "note": "Pruning: Cut down old flower stems"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "acanthus-mollis-6c61df",
+    "task": "spread_control",
+    "months": [],
+    "text": "Can spread by its roots; keep an eye on its edges each year.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/155/acanthus-mollis/details",
+     "note": "Cultivation: Has the potential to become a nuisance if not managed well"
+    },
+    "status": "draft"
+   }
+  ],
+  "achillea-moonshine": [
+   {
+    "id": "achillea-moonshine-522561",
+    "task": "plant",
+    "months": [],
+    "text": "Give it an open, sunny spot; it dislikes heavy, wet clay in winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/92712/achillea-moonshine/details",
+     "note": "Cultivation: apart from heavy, wet clay in winter"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "achillea-moonshine-bc118c",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Tidy away untidy old foliage in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/92712/achillea-moonshine/details",
+     "note": "Pruning: Cut back untidy foliage in spring"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "achillea-moonshine-8421a5",
+    "task": "divide",
+    "months": [],
+    "season": "spring",
+    "text": "Lift and divide every few years in spring to keep it vigorous.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/92712/achillea-moonshine/details",
+     "note": "Propagation: division in spring to maintain vigour"
+    },
+    "status": "draft"
+   }
+  ],
+  "achillea-terracotta": [
+   {
+    "id": "achillea-terracotta-b5ec99",
+    "task": "plant",
+    "months": [],
+    "text": "Give it an open, sunny spot; it dislikes heavy, wet clay in winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/72358/achillea-terracotta/details",
+     "note": "Cultivation: apart from heavy, wet clay in winter"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "achillea-terracotta-c083fc",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Tidy away untidy old foliage in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/72358/achillea-terracotta/details",
+     "note": "Pruning: Cut back untidy foliage in spring"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "achillea-terracotta-156344",
+    "task": "divide",
+    "months": [],
+    "season": "spring",
+    "text": "Lift and divide every few years in spring to keep it vigorous.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/72358/achillea-terracotta/details",
+     "note": "Propagation: division in spring"
+    },
+    "status": "draft"
+   }
+  ],
+  "achillea-walther-funcke": [
+   {
+    "id": "achillea-walther-funcke-f0abd6",
+    "task": "plant",
+    "months": [],
+    "text": "Give it an open, sunny spot; it dislikes heavy, wet clay in winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/108217/achillea-walther-funcke/details",
+     "note": "Cultivation: apart from heavy, wet clay in winter"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "achillea-walther-funcke-dc4a73",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Tidy away untidy old foliage in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/108217/achillea-walther-funcke/details",
+     "note": "Pruning: Cut back untidy foliage in spring"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "achillea-walther-funcke-1f3ac9",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "May need support; put it in place in spring.",
+    "source": {
+     "label": "secondary source (catalogue admission evidence)",
+     "url": "https://www.gardenersworld.com/plants/achillea-walther-funcke/",
+     "note": "staking: Plants may need staking"
+    },
+    "status": "draft",
+    "flags": [
+     "SECONDARY_SOURCE",
+     "STAKING_CONFLICT_CATALOGUE_FALSE",
+     "CATALOGUE_STAKING_PROVISIONAL",
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "achillea-walther-funcke-739d09",
+    "task": "divide",
+    "months": [],
+    "season": "spring",
+    "text": "Lift and divide every few years in spring to keep it vigorous.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/108217/achillea-walther-funcke/details",
+     "note": "Propagation: division in spring"
+    },
+    "status": "draft"
+   }
+  ],
+  "alchemilla-mollis": [
+   {
+    "id": "alchemilla-mollis-83ad16",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "When the flowers and leaves look tired from late summer, shear the whole plant over; fresh leaves follow.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/774/alchemilla-mollis/details",
+     "note": "Pruning: shear off and new foliage will appear"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "alchemilla-mollis-706c15",
+    "task": "spread_control",
+    "months": [],
+    "season": "summer",
+    "text": "Self-seeds freely: shear before the seed ripens if you do not want seedlings.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/774/alchemilla-mollis/details",
+     "note": "Cultivation: Prone to self-seeding"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE",
+     "TASK_CHECK"
+    ]
+   }
+  ],
+  "anemone-hadspen": [
+   {
+    "id": "anemone-hadspen-49defe",
+    "task": "plant",
+    "months": [],
+    "text": "Plant where it can stay: it dislikes being moved. Avoid soil that stays wet in winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/94662/anemone-hupehensis-hadspen-abundance/details",
+     "note": "Cultivation; Cultivation: dislikes being moved around | avoid excessive winter wet"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "anemone-hadspen-58875e",
+    "task": "cut_back",
+    "months": [],
+    "season": "autumn",
+    "text": "Cut back in late autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/94662/anemone-hupehensis-hadspen-abundance/details",
+     "note": "Pruning: Cut back in late autumn"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "anemone-hadspen-bb6761",
+    "task": "spread_control",
+    "months": [],
+    "text": "Spreads quickly once settled; pull out runners that stray too far.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/94662/anemone-hupehensis-hadspen-abundance/details",
+     "note": "Cultivation: Can spread rapidly once established"
+    },
+    "status": "draft"
+   }
+  ],
+  "anemone-honorine": [
+   {
+    "id": "anemone-honorine-a96147",
+    "task": "plant",
+    "months": [],
+    "text": "Plant where it can stay: it dislikes being moved. Avoid soil that stays wet in winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/95098/anemone-%C3%97-hybrida-honorine-jobert/details",
+     "note": "Cultivation; Cultivation: dislikes being moved around | avoid excessive winter wet"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "anemone-honorine-2b0473",
+    "task": "cut_back",
+    "months": [],
+    "season": "autumn",
+    "text": "Cut the flowered stems back in late autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/95098/anemone-%C3%97-hybrida-honorine-jobert/details",
+     "note": "Pruning: Cut back flowered stems in late autumn"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "anemone-honorine-c32841",
+    "task": "stake",
+    "months": [],
+    "text": "Does not need staking: its tall stems support themselves.",
+    "source": {
+     "label": "secondary source (catalogue admission evidence)",
+     "url": "https://www.hardysplants.co.uk/products/anemone-x-hybrida-honorine-jobert",
+     "note": "staking: tall, self-supporting stems"
+    },
+    "status": "draft",
+    "flags": [
+     "SECONDARY_SOURCE",
+     "CATALOGUE_STAKING_PROVISIONAL"
+    ]
+   },
+   {
+    "id": "anemone-honorine-6ae4d1",
+    "task": "spread_control",
+    "months": [],
+    "text": "Spreads quickly once settled and can become a nuisance; pull out runners that stray too far.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/95098/anemone-%C3%97-hybrida-honorine-jobert/details",
+     "note": "Cultivation: has the potential to become a nuisance"
+    },
+    "status": "draft"
+   }
+  ],
+  "aquilegia-vulgaris-nora-barlow": [
+   {
+    "id": "aquilegia-vulgaris-nora-barlow-0bb29b",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut away any leaves spoilt by mildew or other fungal disease.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/131118/aquilegia-vulgaris-var-stellata-nora-barlow-barlow-series-d/details",
+     "note": "Pruning: Cut back foliage affected by fungal diseases"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "aquilegia-vulgaris-nora-barlow-5be348",
+    "task": "divide",
+    "months": [],
+    "text": "Slow to recover if divided: leave established clumps alone.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/131118/aquilegia-vulgaris-var-stellata-nora-barlow-barlow-series-d/details",
+     "note": "Propagation: the plant will be slow to recover"
+    },
+    "status": "draft"
+   }
+  ],
+  "aster-little-carlow": [
+   {
+    "id": "aster-little-carlow-34fc3d",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water well after planting. In dry spells or free-draining soil, water deeply now and then rather than little and often.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/aster/growing-guide",
+     "note": "Watering: Aim to water well and occasionally, rather than little and often"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "aster-little-carlow-68203d",
+    "task": "cut_back",
+    "months": [],
+    "season": "autumn",
+    "text": "After flowering, cut the stems to the ground, or leave them and the seedheads standing for wildlife and winter interest.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/340822/symphyotrichum-little-carlow-cordifolium-hybrid/details",
+     "note": "Pruning: leave the seedheads and stems in place for wildlife and winter interest"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "aster-little-carlow-f8b9cd",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "Tall plants may need support: put it in place in early spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/340822/symphyotrichum-little-carlow-cordifolium-hybrid/details",
+     "note": "Cultivation: Stake tall plants in early spring"
+    },
+    "status": "draft",
+    "flags": [
+     "STAKING_CONFLICT_CATALOGUE_FALSE",
+     "CATALOGUE_STAKING_PROVISIONAL"
+    ]
+   },
+   {
+    "id": "aster-little-carlow-2747a1",
+    "task": "winter_protection",
+    "months": [],
+    "text": "Hardy; winter wet is more of a risk than cold.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/aster/growing-guide",
+     "note": "Overwintering: Winter wet is more likely to be a problem than cold"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "aster-little-carlow-aa1c95",
+    "task": "divide",
+    "months": [],
+    "season": "spring",
+    "text": "Lift and divide every three to five years in early spring to keep it healthy.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/aster/growing-guide",
+     "note": "Overwintering: lifted and divided every three to five years"
+    },
+    "status": "draft"
+   }
+  ],
+  "aster-monch": [
+   {
+    "id": "aster-monch-df4584",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water well after planting. In dry spells or free-draining soil, water deeply now and then rather than little and often.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/aster/growing-guide",
+     "note": "Watering: Aim to water well and occasionally, rather than little and often"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "aster-monch-704187",
+    "task": "deadhead",
+    "months": [],
+    "season": "autumn",
+    "text": "Deadhead to keep it tidy, then cut the stems close to the ground in late autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/93410/aster-%C3%97-frikartii-m%C3%B6nch/details",
+     "note": "Pruning: cut back stem close to the ground in late autumn"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "aster-monch-146f45",
+    "task": "winter_protection",
+    "months": [],
+    "text": "Hardy; winter wet is more of a risk than cold.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/aster/growing-guide",
+     "note": "Overwintering: Winter wet is more likely to be a problem than cold"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "aster-monch-20fba8",
+    "task": "divide",
+    "months": [],
+    "season": "spring",
+    "text": "Lift and divide every three to five years in early spring to keep it healthy.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/aster/growing-guide",
+     "note": "Overwintering: lifted and divided every three to five years"
+    },
+    "status": "draft"
+   }
+  ],
+  "astrantia-major": [
+   {
+    "id": "astrantia-major-b099e1",
+    "task": "water",
+    "months": [],
+    "text": "Prefers soil that stays moist, though it will put up with drier conditions.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/180785/astrantia-roma/details",
+     "note": "Cultivation: will tolerate drier conditions"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "astrantia-major-54c423",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Deadhead before the seed ripens if you do not want seedlings.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/180785/astrantia-roma/details",
+     "note": "Pruning: deadhead before seed is ripe to prevent self-seeding"
+    },
+    "status": "draft"
+   }
+  ],
+  "bergenia-bressingham-white": [
+   {
+    "id": "bergenia-bressingham-white-a4a30f",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water new plants in dry spells. Once settled it needs little watering, except in long dry spells in full sun.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/bergenia/growing-guide",
+     "note": "Watering; Watering: Newly planted bergenias need additional watering | unless there is a long dry spell and they are growing in full sun"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "bergenia-bressingham-white-92202c",
+    "task": "deadhead",
+    "months": [],
+    "season": "spring",
+    "text": "Remove faded flower spikes, and any damaged or blackened leaves, at any time.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/48270/bergenia-bressingham-white/details",
+     "note": "Pruning; Pruning and Training: Remove faded flower spikes | remove any damaged or blackened leaves"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "bergenia-bressingham-white-399c3f",
+    "task": "winter_protection",
+    "months": [],
+    "season": "winter",
+    "text": "Frost can damage the early flowers; in a hard winter it may lose leaves, which regrow in spring.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/48270/bergenia-bressingham-white/details",
+     "note": "Cultivation; Overwintering: Frosts may damage early flowers | it will regrow in spring"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "bergenia-bressingham-white-d27c15",
+    "task": "mulch",
+    "months": [],
+    "season": "spring",
+    "text": "Mulch around it in spring.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/bergenia/growing-guide",
+     "note": "Mulching: to the soil around bergenias in spring"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "bergenia-bressingham-white-7902d6",
+    "task": "divide",
+    "months": [],
+    "text": "After four or five years, if the clump goes bare in the middle, divide it in autumn or after flowering in spring.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/bergenia/growing-guide",
+     "note": "Caring for older plants: After four or five years, bergenia clumps may become bare in the centre"
+    },
+    "status": "draft"
+   }
+  ],
+  "betonica-officinalis-hummelo": [
+   {
+    "id": "betonica-officinalis-hummelo-867afa",
+    "task": "plant",
+    "months": [],
+    "text": "Needs soil that drains well; it dislikes winter wet.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/377707/betonica-officinalis-hummelo/details",
+     "note": "Cultivation: dislikes winter wet"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "betonica-officinalis-hummelo-7335fd",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Deadhead to keep it flowering.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/377707/betonica-officinalis-hummelo/details",
+     "note": "Pruning: deadhead to prolong flowering"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   }
+  ],
+  "briza-media": [
+   {
+    "id": "briza-media-f52353",
+    "task": "prune",
+    "months": [],
+    "season": "summer",
+    "text": "No pruning needed; you can cut the flower heads back in late summer to encourage fresh growth.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/2406/briza-media/details",
+     "note": "Pruning: flowerheads can be cut back in late summer to encourage new growth"
+    },
+    "status": "draft"
+   }
+  ],
+  "brunnera-jack-frost": [
+   {
+    "id": "brunnera-jack-frost-8033dd",
+    "task": "prune",
+    "months": [],
+    "text": "No pruning needed.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/172201/brunnera-macrophylla-jack-frost/details",
+     "note": "Pruning: No pruning required"
+    },
+    "status": "draft",
+    "flags": [
+     "LOW_VALUE_OR_NEGATIVE_STATEMENT"
+    ]
+   }
+  ],
+  "campanula-lactiflora-prichards-variety": [
+   {
+    "id": "campanula-lactiflora-prichards-variety-a0659f",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut back after flowering for a second flush and to stop it seeding.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/64301/campanula-lactiflora-prichards-variety/details",
+     "note": "Pruning: Cut back after flowering to prevent self-seeding and to encourage a second flush"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "campanula-lactiflora-prichards-variety-a63421",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "Needs support in exposed gardens: put it in place in spring, before the stems grow tall.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile; secondary source (catalogue admission evidence)",
+     "url": "https://www.rhs.org.uk/plants/64301/campanula-lactiflora-prichards-variety/details",
+     "note": "Cultivation; When to stake perennials; staking: Needs staking in exposed sites | Plant supports should be ideally inserted in spring | stake in exposed positions"
+    },
+    "status": "draft",
+    "flags": [
+     "SECONDARY_SOURCE"
+    ]
+   }
+  ],
+  "campanula-persicifolia-alba": [
+   {
+    "id": "campanula-persicifolia-alba-8026cc",
+    "task": "plant",
+    "months": [],
+    "text": "Avoid soil that stays wet in winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/198336/campanula-persicifolia-var-alba/details",
+     "note": "Cultivation: avoiding wet conditions in winter"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "campanula-persicifolia-alba-02014f",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut back after flowering to extend the display.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/198336/campanula-persicifolia-var-alba/details",
+     "note": "Pruning: Cut back after flowering to promote extended flowering"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "campanula-persicifolia-alba-54478b",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "Needs support in exposed gardens: put it in place in spring, before the stems grow tall.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/198336/campanula-persicifolia-var-alba/details",
+     "note": "Cultivation; When to stake perennials: Will need staking in exposed sites | Plant supports should be ideally inserted in spring"
+    },
+    "status": "draft"
+   }
+  ],
+  "carex-evergold": [
+   {
+    "id": "carex-evergold-11d657",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "In summer, pull or cut out any dead leaves.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/45191/carex-oshimensis-evergold-v/details",
+     "note": "Pruning: In summer cut out any dead leaves"
+    },
+    "status": "draft"
+   }
+  ],
+  "centaurea-montana": [
+   {
+    "id": "centaurea-montana-559f2d",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Deadhead regularly to keep it flowering.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/3364/centaurea-montana/details",
+     "note": "Pruning: deadhead regularly to prolong flowering"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "centaurea-montana-0f3994",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "Needs support: put it in place in spring, before the stems grow tall.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/3364/centaurea-montana/details",
+     "note": "Cultivation; When to stake perennials: needs staking | Plant supports should be ideally inserted in spring"
+    },
+    "status": "draft"
+   }
+  ],
+  "cerastium-tomentosum": [
+   {
+    "id": "cerastium-tomentosum-c92f20",
+    "task": "prune",
+    "months": [],
+    "text": "No pruning needed.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/3401/cerastium-tomentosum/details",
+     "note": "Pruning: No pruning required"
+    },
+    "status": "draft",
+    "flags": [
+     "LOW_VALUE_OR_NEGATIVE_STATEMENT"
+    ]
+   }
+  ],
+  "delphinium-black-knight": [
+   {
+    "id": "delphinium-black-knight-afa7c9",
+    "task": "plant",
+    "months": [],
+    "text": "Plant out of strong winds.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/101297/delphinium-black-knight-group/details",
+     "note": "Cultivation: shelter from strong winds"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "delphinium-black-knight-20641e",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Keep new plants watered through their first summer. Even established plants may need water in summer: damp but not soggy.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/delphinium/perennial/growing-guide",
+     "note": "Watering; Watering: Water newly planted delphiniums as needed during their first summer | may need extra watering in summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "delphinium-black-knight-30a59f",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Cut faded flower spikes to the ground for a further flush; cut all the stems down at the end of the season.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/delphinium/perennial/growing-guide",
+     "note": "Pruning and deadheading; Pruning: Cut down faded flower spikes of perennial delphiniums at ground level | cut stems down to ground level at the end of the growing season"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE",
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "delphinium-black-knight-dbd523",
+    "task": "precaution",
+    "months": [],
+    "text": "Wear gloves: the leaves can irritate skin.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/delphinium/perennial/growing-guide",
+     "note": "Pruning and deadheading: delphinium foliage may irritate skin"
+    },
+    "status": "draft",
+    "flags": [
+     "SAFETY_NOTE"
+    ]
+   },
+   {
+    "id": "delphinium-black-knight-64ac91",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "Needs staking: put canes or supports in place in spring, before the spikes grow.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/101297/delphinium-black-knight-group/details",
+     "note": "Cultivation; When to stake perennials: provide stakes or other supports | Plant supports should be ideally inserted in spring"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "delphinium-black-knight-7b912c",
+    "task": "winter_protection",
+    "months": [],
+    "text": "Hardy in free-draining soil and a sunny spot.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/delphinium/perennial/growing-guide",
+     "note": "Overwintering: as long as they are grown in free-draining soil and a sunny spot"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "delphinium-black-knight-7b6280",
+    "task": "mulch",
+    "months": [],
+    "season": "spring",
+    "text": "Mulch around the clumps in spring.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/delphinium/perennial/growing-guide",
+     "note": "Mulching: spread a 5cm (2in) layer of mulch around the outside of delphinium clumps in spring"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "delphinium-black-knight-096b50",
+    "task": "divide",
+    "months": [],
+    "season": "spring",
+    "text": "Lift and divide in early spring every two to five years.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/delphinium/perennial/growing-guide",
+     "note": "Caring for older plants: dividing in early spring every 2-5 years"
+    },
+    "status": "draft"
+   }
+  ],
+  "dianthus-mrs-sinkins": [
+   {
+    "id": "dianthus-mrs-sinkins-c9765c",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Deadhead regularly to keep it flowering.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/70503/dianthus-mrs-sinkins-p/details",
+     "note": "Pruning: deadhead regularly to prolong flowering"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "dianthus-mrs-sinkins-152317",
+    "task": "feed",
+    "months": [],
+    "season": "spring",
+    "text": "Benefits from compost dug in and a general fertiliser in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/70503/dianthus-mrs-sinkins-p/details",
+     "note": "Cultivation: an application of a balanced fertiliser in spring"
+    },
+    "status": "draft"
+   }
+  ],
+  "digitalis-ferruginea": [
+   {
+    "id": "digitalis-ferruginea-16b2a3",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water new plants regularly for the first few months; after that, only in long dry spells.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "Watering; Watering: Water newly planted foxgloves regularly for at least the first few months | should only need watering in long dry spells in summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "digitalis-ferruginea-977067",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut the main spike as it fades; side shoots will then flower.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/41734/digitalis-ferruginea/details",
+     "note": "Pruning: Cut back main flower spike as it fades to encourage the growth of flowering side shoots"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "digitalis-ferruginea-02fc49",
+    "task": "other",
+    "months": [],
+    "text": "Short-lived: leave a few stems to seed, or replace plants as they fade.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "Caring for older plants: Perennial foxgloves are usually short lived"
+    },
+    "status": "draft"
+   }
+  ],
+  "digitalis-lutea": [
+   {
+    "id": "digitalis-lutea-acd5c2",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water new plants regularly for the first few months; after that, only in long dry spells.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "Watering; Watering: Water newly planted foxgloves regularly for at least the first few months | should only need watering in long dry spells in summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "digitalis-lutea-d42a3a",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut the main spike as it fades; side shoots will then flower.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/20080/digitalis-lutea/details",
+     "note": "Pruning: Cut back main flower spike as it fades to encourage the growth of flowering side shoots"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "digitalis-lutea-1f21e7",
+    "task": "other",
+    "months": [],
+    "text": "Short-lived: leave a few stems to seed, or replace plants as they fade.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "Caring for older plants: Perennial foxgloves are usually short lived"
+    },
+    "status": "draft"
+   }
+  ],
+  "digitalis-purpurea": [
+   {
+    "id": "digitalis-purpurea-352d97",
+    "task": "plant",
+    "months": [],
+    "text": "Give young plants room (about 30–35 cm): crowded rosettes may wait a year before flowering.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "How to plant foxgloves: space young plants 30–35cm (12–14in) apart"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "digitalis-purpurea-58115b",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water new plants regularly for the first few months; after that, only in long dry spells.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "Watering; Watering: Water newly planted foxgloves regularly for at least the first few months | should only need watering in long dry spells in summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "digitalis-purpurea-35232f",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut the stems back after flowering, but leave a few to seed if you want new plants.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/136477/digitalis-purpurea-pams-choice/details",
+     "note": "Pruning; Deadheading: Cut back after flowering | always leave a few flower stems in place to set seed"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "digitalis-purpurea-f81359",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "In an exposed spot, tie the tall spikes to a cane so they do not snap.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "Staking: Plants in exposed sites and tall cultivars with larger blooms benefit from support"
+    },
+    "status": "draft",
+    "flags": [
+     "STAKING_CONFLICT_CATALOGUE_FALSE",
+     "CATALOGUE_STAKING_PROVISIONAL",
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "digitalis-purpurea-d54355",
+    "task": "other",
+    "months": [],
+    "text": "Biennial: plants usually die after flowering, so keep seedlings or buy replacements.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "Caring for older plants: Biennial foxgloves generally die after flowering"
+    },
+    "status": "draft"
+   }
+  ],
+  "digitalis-purpurea-alba": [
+   {
+    "id": "digitalis-purpurea-alba-d94574",
+    "task": "plant",
+    "months": [],
+    "text": "Give young plants room (about 30–35 cm): crowded rosettes may wait a year before flowering.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "How to plant foxgloves: space young plants 30–35cm (12–14in) apart"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "digitalis-purpurea-alba-9ad94a",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water new plants regularly for the first few months; after that, only in long dry spells.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "Watering; Watering: Water newly planted foxgloves regularly for at least the first few months | should only need watering in long dry spells in summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "digitalis-purpurea-alba-9cdbaf",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut the stems back after flowering, but leave a few to seed if you want new plants.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/63478/digitalis-purpurea-f-albiflora/details",
+     "note": "Pruning; Deadheading: Cut back after flowering | always leave a few flower stems in place to set seed"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "digitalis-purpurea-alba-0082e6",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "In an exposed spot, tie the tall spikes to a cane so they do not snap.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "Staking: Plants in exposed sites and tall cultivars with larger blooms benefit from support"
+    },
+    "status": "draft",
+    "flags": [
+     "STAKING_CONFLICT_CATALOGUE_FALSE",
+     "CATALOGUE_STAKING_PROVISIONAL",
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "digitalis-purpurea-alba-c03b14",
+    "task": "other",
+    "months": [],
+    "text": "Biennial: plants usually die after flowering, so keep seedlings or buy replacements.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
+     "note": "Caring for older plants: Biennial foxgloves generally die after flowering"
+    },
+    "status": "draft"
+   }
+  ],
+  "echinacea-powwow-white": [
+   {
+    "id": "echinacea-powwow-white-3a6814",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut stems back as the flowers fade to encourage more.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/318457/echinacea-purpurea-powwow-white-pas709018-powwow-series/details",
+     "note": "Pruning: Cut back stems as the blooms fade to encourage further flower production"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "echinacea-powwow-white-f6947a",
+    "task": "divide",
+    "months": [],
+    "text": "Resents disturbance: divide only when it really needs it.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/318457/echinacea-purpurea-powwow-white-pas709018-powwow-series/details",
+     "note": "Propagation: they resent a lot of disturbance"
+    },
+    "status": "draft"
+   }
+  ],
+  "echinacea-purpurea": [
+   {
+    "id": "echinacea-purpurea-dcb874",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut stems back as the flowers fade to encourage more.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/41568/echinacea-purpurea/details",
+     "note": "Pruning: Cut back stems as the blooms fade to encourage further flower production"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "echinacea-purpurea-18f549",
+    "task": "stake",
+    "months": [],
+    "text": "Does not need staking: its stems are sturdy.",
+    "source": {
+     "label": "secondary source (catalogue admission evidence)",
+     "url": "https://www.gardenersworld.com/plants/echinacea-purpurea/",
+     "note": "staking: their sturdy stems mean that staking is unnecessary"
+    },
+    "status": "draft",
+    "flags": [
+     "SECONDARY_SOURCE"
+    ]
+   }
+  ],
+  "echinacea-white-swan": [
+   {
+    "id": "echinacea-white-swan-867966",
+    "task": "plant",
+    "months": [],
+    "text": "Avoid soil that stays wet in winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/69049/echinacea-purpurea-white-swan/details",
+     "note": "Cultivation: protection from excessive winter wet"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "echinacea-white-swan-ad9005",
+    "task": "other",
+    "months": [],
+    "season": "summer",
+    "text": "Cutting stems back as the flowers fade may bring more; or leave the seedheads for winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/69049/echinacea-purpurea-white-swan/details",
+     "note": "Pruning: seedheads may be kept on the plant for winter interest"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "echinacea-white-swan-0632c2",
+    "task": "divide",
+    "months": [],
+    "text": "Resents disturbance: divide only when it really needs it.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/69049/echinacea-purpurea-white-swan/details",
+     "note": "Propagation: they resent a lot of disturbance"
+    },
+    "status": "draft"
+   }
+  ],
+  "erigeron-karvinskianus": [
+   {
+    "id": "erigeron-karvinskianus-5896ae",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Drought tolerant, but grows fuller if it does not dry out for long in summer.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/32487/erigeron-karvinskianus/details",
+     "note": "Cultivation: produce a larger mound of foliage and flowers if it doesn't dry out for long periods in summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "erigeron-karvinskianus-35d8a2",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "In early spring, cut back to the new shoots near the ground. No need to deadhead.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/32487/erigeron-karvinskianus/details",
+     "note": "Pruning; Pruning: Cut back to new shoots close to ground level in early spring | There is no need to deadhead"
+    },
+    "status": "draft"
+   }
+  ],
+  "euphorbia-polychroma": [
+   {
+    "id": "euphorbia-polychroma-cfbc6a",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water in dry spells during its first two growing seasons.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/euphorbia/growing-guide",
+     "note": "Watering: Water well during dry spells, to establish plants in the ground in their first two growing seasons"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "euphorbia-polychroma-20d47e",
+    "task": "cut_back",
+    "months": [],
+    "season": "autumn",
+    "text": "Cut the flowered shoots to the ground in late summer or autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/7053/euphorbia-epithymoides/details",
+     "note": "Pruning: Cut back flowering shoots to ground level in late summer or autumn"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "euphorbia-polychroma-cdfc42",
+    "task": "precaution",
+    "months": [],
+    "text": "The milky sap can bleed from cuts; wear gloves.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/7053/euphorbia-epithymoides/details",
+     "note": "Propagation: to prevent bleeding"
+    },
+    "status": "draft"
+   }
+  ],
+  "gaura-whirling": [
+   {
+    "id": "gaura-whirling-1586b6",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Leave the stems over winter for their autumn colour; cut back in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/386447/oenothera-lindheimeri-whirling-butterflies-g/details",
+     "note": "Pruning: delay cutting back until spring"
+    },
+    "status": "draft"
+   }
+  ],
+  "geranium-macrorrhizum": [
+   {
+    "id": "geranium-macrorrhizum-ae26a3",
+    "task": "water",
+    "months": [],
+    "season": "spring",
+    "text": "Water new plants from spring until they have settled in, through their first summer.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/geranium/growing-guide",
+     "note": "Watering geraniums: Water new plants as the weather warms up in spring, until they establish through their first spring and summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "geranium-macrorrhizum-a8b5f0",
+    "task": "water",
+    "months": [],
+    "text": "Copes with dry shade once established.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/97812/geranium-macrorrhizum-ingwersens-variety/details",
+     "note": "Cultivation: can tolerate dry shade"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "geranium-macrorrhizum-fd0e36",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Remove flowered stems and old leaves to bring fresh leaves and flowers.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/97812/geranium-macrorrhizum-ingwersens-variety/details",
+     "note": "Pruning: Remove flowered stems and old leaves to encourage the production of fresh leaves and flowers"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   }
+  ],
+  "geranium-nodosum": [
+   {
+    "id": "geranium-nodosum-b5956c",
+    "task": "water",
+    "months": [],
+    "season": "spring",
+    "text": "Water new plants from spring until they have settled in, through their first summer.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/geranium/growing-guide",
+     "note": "Watering geraniums: Water new plants as the weather warms up in spring, until they establish through their first spring and summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "geranium-nodosum-acbf21",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Remove flowered stems and old leaves to bring fresh leaves and flowers.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/7900/geranium-nodosum/details",
+     "note": "Pruning: Remove flowered stems and old leaves to encourage the production of fresh leaves and flowers"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "geranium-nodosum-d57c4c",
+    "task": "spread_control",
+    "months": [],
+    "text": "Seeds about; pull out unwanted seedlings.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/7900/geranium-nodosum/details",
+     "note": "Cultivation: Has the potential to become a nuisance if sedlings not managed"
+    },
+    "status": "draft"
+   }
+  ],
+  "geranium-phaeum-samobor": [
+   {
+    "id": "geranium-phaeum-samobor-c46c1f",
+    "task": "water",
+    "months": [],
+    "season": "spring",
+    "text": "Water new plants from spring until they have settled in, through their first summer.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/geranium/growing-guide",
+     "note": "Watering geraniums: Water new plants as the weather warms up in spring, until they establish through their first spring and summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "geranium-phaeum-samobor-5d9d73",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Remove flowered stems and old leaves to bring fresh leaves and flowers.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/65850/geranium-phaeum-var-phaeum-samobor/details",
+     "note": "Pruning: Remove flowered stems and old leaves to encourage the production of fresh leaves and flowers"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "geranium-phaeum-samobor-0e9479",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "Quite tall: on some sites it may need support to stop it flopping. Put it in place in spring.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/65850/geranium-phaeum-var-phaeum-samobor/details",
+     "note": "Cultivation; When to stake perennials: may need support | Plant supports should be ideally inserted in spring"
+    },
+    "status": "draft"
+   }
+  ],
+  "geranium-rozanne": [
+   {
+    "id": "geranium-rozanne-43a88b",
+    "task": "water",
+    "months": [],
+    "season": "spring",
+    "text": "Water new plants from spring until they have settled in, through their first summer.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/geranium/growing-guide",
+     "note": "Watering geraniums: Water new plants as the weather warms up in spring, until they establish through their first spring and summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "geranium-rozanne-23a061",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Remove flowered stems and cut back old leaves to bring fresh leaves and flowers.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/153768/geranium-rozanne-gerwat/details",
+     "note": "Pruning: Remove flowered stems and cut back old leaves to encourage the production of fresh leaves and flowers"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE",
+     "TASK_CHECK"
+    ]
+   }
+  ],
+  "geranium-sanguineum-max-frei": [
+   {
+    "id": "geranium-sanguineum-max-frei-251cda",
+    "task": "water",
+    "months": [],
+    "season": "spring",
+    "text": "Water new plants from spring until they have settled in, through their first summer.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/geranium/growing-guide",
+     "note": "Watering geraniums: Water new plants as the weather warms up in spring, until they establish through their first spring and summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "geranium-sanguineum-max-frei-8d8c8f",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Remove flowered stems and old leaves to bring fresh leaves and flowers.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/85308/geranium-sanguineum-max-frei/details",
+     "note": "Pruning: Remove flowered stems and old leaves to encourage the production of fresh leaves and flowers"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   }
+  ],
+  "geum-rivale-leonards-variety": [
+   {
+    "id": "geum-rivale-leonards-variety-551ab2",
+    "task": "water",
+    "months": [],
+    "text": "Likes moisture: do not let it dry out.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/90048/geum-rivale-leonards-variety/details",
+     "note": "Cultivation: A moisture-loving perennial"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "geum-rivale-leonards-variety-eac0a1",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "After flowering, cut the old stems back.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/90048/geum-rivale-leonards-variety/details",
+     "note": "Pruning: Cut back the old stems after flowering"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "geum-rivale-leonards-variety-378fba",
+    "task": "divide",
+    "months": [],
+    "text": "Divide every few years so the clump does not become congested.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/90048/geum-rivale-leonards-variety/details",
+     "note": "Cultivation: Divide every few years to avoid congestion"
+    },
+    "status": "draft"
+   }
+  ],
+  "geum-totally-tangerine": [
+   {
+    "id": "geum-totally-tangerine-bb6963",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Deadhead for more flowers, and cut back the old stems after flowering.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/286070/geum-totally-tangerine/details",
+     "note": "Pruning: deadhead to promote more blooms, and cut back old stems after flowering"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   }
+  ],
+  "gillenia-trifoliata": [
+   {
+    "id": "gillenia-trifoliata-a83357",
+    "task": "prune",
+    "months": [],
+    "text": "No pruning needed.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/7989/gillenia-trifoliata/details",
+     "note": "Pruning: No pruning required"
+    },
+    "status": "draft",
+    "flags": [
+     "LOW_VALUE_OR_NEGATIVE_STATEMENT"
+    ]
+   },
+   {
+    "id": "gillenia-trifoliata-bb910c",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "May need support: put it in place in spring, before the stems grow tall.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/7989/gillenia-trifoliata/details",
+     "note": "Cultivation; When to stake perennials: May need staking | Plant supports should be ideally inserted in spring"
+    },
+    "status": "draft"
+   }
+  ],
+  "helenium-moerheim": [
+   {
+    "id": "helenium-moerheim-ec84a4",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Deadhead to keep it flowering.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/89456/helenium-moerheim-beauty/details",
+     "note": "Pruning: deadhead to prolong flowering"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "helenium-moerheim-853ad9",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "Support the stems for the best display: put it in place in spring.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/89456/helenium-moerheim-beauty/details",
+     "note": "Cultivation; When to stake perennials: Provide support for best results | Plant supports should be ideally inserted in spring"
+    },
+    "status": "draft",
+    "flags": [
+     "STAKING_CONFLICT_CATALOGUE_FALSE",
+     "CATALOGUE_STAKING_PROVISIONAL"
+    ]
+   }
+  ],
+  "helleborus-hybridus": [
+   {
+    "id": "helleborus-hybridus-f9be1c",
+    "task": "plant",
+    "months": [],
+    "text": "Plant at the same depth as in its pot: it dislikes being planted too deep.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/hellebore/growing-guide",
+     "note": "How to plant: Position plants at the same level they were growing in their original container"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "helleborus-hybridus-984fd0",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water new plants through their first spring and summer; established plants in hot, dry spells.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/hellebore/growing-guide",
+     "note": "Watering; Watering: Newly planted hellebores need additional watering during their first growing season | Established plants will benefit from watering during hot dry spells"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "helleborus-hybridus-ffa96a",
+    "task": "other",
+    "months": [],
+    "season": "winter",
+    "text": "Remove old, faded or damaged leaves as the flowers appear.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/124882/helleborus-%C3%97-hybridus/details",
+     "note": "Pruning: Remove faded or damaged foliage as the flowers appear"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "helleborus-hybridus-fdc695",
+    "task": "winter_protection",
+    "months": [],
+    "text": "Hardy; no extra winter protection needed.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/hellebore/growing-guide",
+     "note": "Overwintering: are hardy and don’t need additional protection"
+    },
+    "status": "draft",
+    "flags": [
+     "LOW_VALUE_OR_NEGATIVE_STATEMENT"
+    ]
+   },
+   {
+    "id": "helleborus-hybridus-56a65f",
+    "task": "mulch",
+    "months": [],
+    "season": "autumn",
+    "text": "Mulch every autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/124882/helleborus-%C3%97-hybridus/details",
+     "note": "Cultivation: mulch annually in autumn"
+    },
+    "status": "draft"
+   }
+  ],
+  "hemerocallis-stafford": [
+   {
+    "id": "hemerocallis-stafford-28b24c",
+    "task": "water",
+    "months": [],
+    "season": "spring",
+    "text": "Water young plants in dry spells; in a dry spring or early summer, watering helps it flower.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/hemerocallis/growing-guide",
+     "note": "Watering; Cultivation: Younger plants should be watered in dry spells | May need watering in spring to early summer in dry conditions to ensure flowering"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "hemerocallis-stafford-a2108c",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut each flower stem to the base once it has finished; remove dead leaves as needed.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/99494/hemerocallis-stafford/details",
+     "note": "Pruning; Pruning: Cut back flower stems after flowering has finished | Remove dead foliage as required"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "hemerocallis-stafford-f4f045",
+    "task": "stake",
+    "months": [],
+    "text": "Does not need staking: its stems are sturdy.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/hemerocallis/growing-guide",
+     "note": "Pruning and Training: Hemerocallis do not require training or staking"
+    },
+    "status": "draft",
+    "flags": [
+     "CATALOGUE_STAKING_PROVISIONAL"
+    ]
+   },
+   {
+    "id": "hemerocallis-stafford-837e49",
+    "task": "mulch",
+    "months": [],
+    "season": "spring",
+    "text": "Mulch around it in spring.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/hemerocallis/growing-guide",
+     "note": "Mulching: Applying a thick layer of mulch around plants in spring"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "hemerocallis-stafford-c3620a",
+    "task": "divide",
+    "months": [],
+    "text": "Lift and divide every three or four years.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/hemerocallis/growing-guide",
+     "note": "Caring for older plants: lifted and divided every three or four years"
+    },
+    "status": "draft"
+   }
+  ],
+  "heuchera-palace-purple": [
+   {
+    "id": "heuchera-palace-purple-575568",
+    "task": "plant",
+    "months": [],
+    "text": "Plant with the crown at or just above soil level: it rots if buried.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/heuchera/growing-guide",
+     "note": "How to plant: position plants at the same level they were previously growing, or slightly higher"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "heuchera-palace-purple-2f2d54",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water regularly through the first growing season, avoiding the leaves; later only in long dry spells.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/heuchera/growing-guide",
+     "note": "Watering; Watering: continue watering regularly for at least the first growing season | Established heucheras should only need watering during long dry spells"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "heuchera-palace-purple-7ca707",
+    "task": "deadhead",
+    "months": [],
+    "text": "Snip out dead or tatty leaves and faded flower stems.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/heuchera/growing-guide",
+     "note": "Pruning and Training: simply snip out any dead or tatty leaves and faded flower stems"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "heuchera-palace-purple-7f460d",
+    "task": "other",
+    "months": [],
+    "season": "spring",
+    "text": "Each spring, check it has not lifted; replant so the crown sits on the surface.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/heuchera/growing-guide",
+     "note": "Caring for older plants: Check plants every spring and if necessary replant so the crown is just sitting on the surface"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "heuchera-palace-purple-3c33e9",
+    "task": "divide",
+    "months": [],
+    "text": "Divide every three to four years.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/heuchera/growing-guide",
+     "note": "Caring for older plants: best divided every three to four years"
+    },
+    "status": "draft"
+   }
+  ],
+  "hydrangea-paniculata-little-lime": [
+   {
+    "id": "hydrangea-paniculata-little-lime-40a1d5",
+    "task": "plant",
+    "months": [],
+    "text": "Plant at the same depth as in its pot, and mulch, leaving a gap around the stems.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+     "note": "How to plant: Plant your hydrangea so that the surface of the compost in the pot is level with the surrounding soil"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "hydrangea-paniculata-little-lime-1a181b",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "In its first spring and summer, water when there has been no real rain for 7–10 days. Mature plants benefit in hot, dry spells.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+     "note": "Watering; Watering: no significant rain for 7-10 days | Even mature plants will benefit from watering during hot dry spells"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "hydrangea-paniculata-little-lime-a6ae33",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "In early spring, cut last year’s stems back to a pair of healthy buds.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+     "note": "Pruning Hydrangea paniculata and H. arborescens; Pruning Hydrangea paniculata and H. arborescens: Prune in early spring | Prune last year’s growth to the lowest pair of healthy buds"
+    },
+    "status": "draft"
+   }
+  ],
+  "hylotelephium-herbstfreude": [
+   {
+    "id": "hylotelephium-herbstfreude-52c036",
+    "task": "water",
+    "months": [],
+    "text": "Drought tolerant.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/522362/hylotelephium-%C3%97-mottramianum-herbstfreude/details",
+     "note": "Cultivation: A drought-tolerant plant"
+    },
+    "status": "draft",
+    "flags": [
+     "LOW_VALUE_OR_NEGATIVE_STATEMENT"
+    ]
+   },
+   {
+    "id": "hylotelephium-herbstfreude-60a0cc",
+    "task": "cut_back",
+    "months": [],
+    "season": "autumn",
+    "text": "Cut back after flowering, or leave the seedheads over winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/522362/hylotelephium-%C3%97-mottramianum-herbstfreude/details",
+     "note": "Pruning: leave seedheads overwinter"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   }
+  ],
+  "iberis-sempervirens-snowflake": [
+   {
+    "id": "iberis-sempervirens-snowflake-3cd68e",
+    "task": "prune",
+    "months": [],
+    "season": "spring",
+    "text": "Trim lightly after flowering to keep it compact.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/104665/iberis-sempervirens-snowflake/details",
+     "note": "Pruning: Trim lightly after flowering to maintain compactness"
+    },
+    "status": "draft"
+   }
+  ],
+  "iris-sibirica": [
+   {
+    "id": "iris-sibirica-65b3b5",
+    "task": "plant",
+    "months": [],
+    "text": "In drier soil, work plenty of well-rotted compost into the ground before you plant.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/141682/iris-silver-edge-sib/details",
+     "note": "Cultivation: dig in well-rotted organic matter before planting"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "iris-sibirica-978d5e",
+    "task": "cut_back",
+    "months": [],
+    "season": "autumn",
+    "text": "Cut down old flower stems after flowering, and remove dying leaves in autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/141682/iris-silver-edge-sib/details",
+     "note": "Pruning; Pruning: old flower stems can be cut down after flowering | Remove any dying foliage in autumn"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "iris-sibirica-fd0007",
+    "task": "mulch",
+    "months": [],
+    "season": "spring",
+    "text": "In drier soil, mulch each spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/141682/iris-silver-edge-sib/details",
+     "note": "Cultivation: apply as a mulch each spring"
+    },
+    "status": "draft"
+   }
+  ],
+  "knautia-macedonica": [
+   {
+    "id": "knautia-macedonica-764f1e",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut spent flower stems down after flowering.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/61000/knautia-macedonica/details",
+     "note": "Pruning: Spent flower stems can be cut down after flowering"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "knautia-macedonica-b82394",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "It tends to sprawl and may need support; put it in place in spring.",
+    "source": {
+     "label": "secondary source (catalogue admission evidence)",
+     "url": "https://www.gardenersworld.com/plants/knautia-macedonica/",
+     "note": "staking: It may need staking as it has a tendency to sprawl"
+    },
+    "status": "draft",
+    "flags": [
+     "SECONDARY_SOURCE",
+     "STAKING_CONFLICT_CATALOGUE_FALSE",
+     "CATALOGUE_STAKING_PROVISIONAL",
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   }
+  ],
+  "kniphofia-tawny-king": [
+   {
+    "id": "kniphofia-tawny-king-b13953",
+    "task": "plant",
+    "months": [],
+    "text": "Plant at the same depth as in its pot.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/kniphofia/growing-guide",
+     "note": "How to plant: Pot-grown plants should be positioned at the same depth they were in the original container"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "kniphofia-tawny-king-a670c3",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water thoroughly now and then in the first year; after that only in long dry spells. Never leave it in waterlogged soil.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/kniphofia/growing-guide",
+     "note": "Watering; Watering: During their first year, kniphofias will need the occasional thorough watering | Sitting in waterlogged soil can cause the roots to rot"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "kniphofia-tawny-king-cc35c5",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Cut old flower stems down after flowering. Leave the old leaves over winter and tidy them in mid-spring.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/115125/kniphofia-tawny-king/details",
+     "note": "Pruning; Pruning; Pruning and Training: Cut down old flower stems after flowering | old or dead leaves can be tidied up or removed in mid-spring | This should be left in place over winter to protect the crown"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "kniphofia-tawny-king-3befa6",
+    "task": "winter_protection",
+    "months": [],
+    "text": "Avoid soil that stays wet in winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/115125/kniphofia-tawny-king/details",
+     "note": "Cultivation: that isn’t too wet over winter"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "kniphofia-tawny-king-44b841",
+    "task": "divide",
+    "months": [],
+    "text": "Divide large, congested clumps every few years.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/kniphofia/growing-guide",
+     "note": "Caring for older plants: dig up the clump every few years and divide it"
+    },
+    "status": "draft"
+   }
+  ],
+  "lavandula-hidcote": [
+   {
+    "id": "lavandula-hidcote-4712de",
+    "task": "plant",
+    "months": [],
+    "text": "On heavy soil, plant on a low mound or ridge so the roots do not sit wet.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/lavender/growing-guide",
+     "note": "How to plant: If your soil is heavy, plant on a 20-30cm (8in-1ft) mound"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "lavandula-hidcote-911e0f",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water regularly in its first summer; after that it rarely needs watering.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/lavender/growing-guide",
+     "note": "Watering; Watering: Newly planted lavender should be watered regularly during its first summer | lavender is drought tolerant so rarely needs watering when grown in the ground"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "lavandula-hidcote-18b166",
+    "task": "prune",
+    "months": [],
+    "season": "summer",
+    "text": "Trim every year in late summer, just after flowering. Do not cut into old wood, and avoid autumn pruning in cold or wet areas.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/lavender/growing-guide",
+     "note": "Pruning and Training; Pruning; Pruning: it’s best to trim them annually in late summer, just after flowering has finished | Avoid cutting back into old wood | Avoid pruning in autumn in wet or cold regions"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "lavandula-hidcote-0140aa",
+    "task": "other",
+    "months": [],
+    "text": "Old plants become woody and straggly and are best replaced.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/lavender/growing-guide",
+     "note": "Pruning and Training: they are best replaced"
+    },
+    "status": "draft"
+   }
+  ],
+  "leucanthemum-becky": [
+   {
+    "id": "leucanthemum-becky-8f875a",
+    "task": "deadhead",
+    "months": [],
+    "season": "winter",
+    "text": "Deadhead regularly; cut the stems to the ground in winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/154281/leucanthemum-%C3%97-superbum-becky/details",
+     "note": "Pruning: deadhead regularly and then cut stems down to the ground in winter"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "leucanthemum-becky-0683bd",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "May need support: put it in place in spring, before the stems grow tall.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/154281/leucanthemum-%C3%97-superbum-becky/details",
+     "note": "Cultivation; When to stake perennials: plants may need support | Plant supports should be ideally inserted in spring"
+    },
+    "status": "draft"
+   }
+  ],
+  "linaria-purpurea": [
+   {
+    "id": "linaria-purpurea-ccbcd7",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut back after flowering if you do not want seedlings.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/10291/linaria-purpurea/details",
+     "note": "Pruning: After flowering, plants can be cut back to prevent self-seeding"
+    },
+    "status": "draft"
+   }
+  ],
+  "lupinus-gallery-blue": [
+   {
+    "id": "lupinus-gallery-blue-74f42c",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water regularly in the first summer; once established it rarely needs watering.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/lupins/growing-guide",
+     "note": "Watering; Watering: Newly planted lupins should be watered regularly during their first summer | Once established, they are reasonably drought tolerant"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "lupinus-gallery-blue-35b261",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut faded spikes to the base for a second flush.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/126531/lupinus-gallery-blue-gallery-series/details",
+     "note": "Pruning; Pruning and Training: deadhead to encourage a second flush of flowers | cut down the spent flower spikes to the base"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "lupinus-gallery-blue-47475a",
+    "task": "precaution",
+    "months": [],
+    "text": "All parts are poisonous: wear gloves.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/lupins/growing-guide",
+     "note": "Pruning and Training: All parts of lupins are poisonous"
+    },
+    "status": "draft",
+    "flags": [
+     "SAFETY_NOTE"
+    ]
+   },
+   {
+    "id": "lupinus-gallery-blue-66f8ea",
+    "task": "winter_protection",
+    "months": [],
+    "text": "Hardy in free-draining soil in a sunny spot.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/lupins/growing-guide",
+     "note": "Overwintering: Most lupins are hardy in a British winter if grown in free-draining soil in a sunny spot"
+    },
+    "status": "draft"
+   }
+  ],
+  "lupinus-the-governor": [
+   {
+    "id": "lupinus-the-governor-12d2b2",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water regularly in the first summer; once established it rarely needs watering.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/lupins/growing-guide",
+     "note": "Watering; Watering: Newly planted lupins should be watered regularly during their first summer | Once established, they are reasonably drought tolerant"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "lupinus-the-governor-c4cf2a",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Cut faded spikes to the base for a second flush.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/45712/lupinus-the-governor-band-of-nobles-series/details",
+     "note": "Pruning; Pruning and Training: deadhead to encourage a second flush of flowers | cut down the spent flower spikes to the base"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "lupinus-the-governor-0c9656",
+    "task": "precaution",
+    "months": [],
+    "text": "All parts are poisonous: wear gloves.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/lupins/growing-guide",
+     "note": "Pruning and Training: All parts of lupins are poisonous"
+    },
+    "status": "draft",
+    "flags": [
+     "SAFETY_NOTE"
+    ]
+   },
+   {
+    "id": "lupinus-the-governor-d21dde",
+    "task": "winter_protection",
+    "months": [],
+    "text": "Hardy in free-draining soil in a sunny spot.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/lupins/growing-guide",
+     "note": "Overwintering: Most lupins are hardy in a British winter if grown in free-draining soil in a sunny spot"
+    },
+    "status": "draft"
+   }
+  ],
+  "luzula-nivea": [
+   {
+    "id": "luzula-nivea-a2b07e",
+    "task": "water",
+    "months": [],
+    "text": "Needs reliably moist soil if it gets sun.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/10577/luzula-nivea/details",
+     "note": "Cultivation: tolerant of sun if soil remains reliably moist"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "luzula-nivea-2a132e",
+    "task": "prune",
+    "months": [],
+    "text": "No pruning needed.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/10577/luzula-nivea/details",
+     "note": "Pruning: No pruning required"
+    },
+    "status": "draft",
+    "flags": [
+     "LOW_VALUE_OR_NEGATIVE_STATEMENT"
+    ]
+   }
+  ],
+  "lychnis-coronaria": [
+   {
+    "id": "lychnis-coronaria-edb39a",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Deadhead to keep it flowering.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/518096/silene-coronaria/details",
+     "note": "Pruning: deadhead to prolong flowering"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   }
+  ],
+  "malva-sylvestris": [
+   {
+    "id": "malva-sylvestris-0aabe2",
+    "task": "prune",
+    "months": [],
+    "text": "No pruning needed.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/10799/malva-sylvestris/details",
+     "note": "Pruning: No pruning required"
+    },
+    "status": "draft",
+    "flags": [
+     "LOW_VALUE_OR_NEGATIVE_STATEMENT"
+    ]
+   }
+  ],
+  "nepeta-walkers-low": [
+   {
+    "id": "nepeta-walkers-low-75abd1",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "Trim after flowering to keep it compact and bring a second flush.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/55055/nepeta-racemosa-walkers-low/details",
+     "note": "Pruning: Trim after flowering to keep plants compact and to encourage a second flowering"
+    },
+    "status": "draft"
+   }
+  ],
+  "paeonia-duchesse-de-nemours": [
+   {
+    "id": "paeonia-duchesse-de-nemours-97a5ca",
+    "task": "plant",
+    "months": [],
+    "text": "Choose a sheltered spot.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/96414/paeonia-lactiflora-duchesse-de-nemours/details",
+     "note": "Cultivation: in a sheltered position"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "paeonia-duchesse-de-nemours-7df10a",
+    "task": "deadhead",
+    "months": [],
+    "season": "autumn",
+    "text": "Remove flowers as they fade; cut the plant back once the leaves die down in autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/96414/paeonia-lactiflora-duchesse-de-nemours/details",
+     "note": "Pruning: Remove dead flowers as they fade, then cut back plant after the foliage has died down in autumn"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "paeonia-duchesse-de-nemours-3aebbb",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "The heavy flowers may need support: put a frame in place in spring.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/96414/paeonia-lactiflora-duchesse-de-nemours/details",
+     "note": "Cultivation; When to stake perennials: May need support | Plant supports should be ideally inserted in spring"
+    },
+    "status": "draft",
+    "flags": [
+     "STAKING_CONFLICT_CATALOGUE_FALSE",
+     "CATALOGUE_STAKING_PROVISIONAL"
+    ]
+   }
+  ],
+  "penstemon-garnet": [
+   {
+    "id": "penstemon-garnet-a7b8f8",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water well until settled. Water deeply now and then rather than little and often.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/penstemons/growing-guide",
+     "note": "Watering; Watering: Water well until plants are established | Aim to water well and occasionally, rather than a little and often"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "penstemon-garnet-f0ed9d",
+    "task": "deadhead",
+    "months": [],
+    "season": "spring",
+    "text": "Deadhead after flowering. Leave the old stems over winter, then in spring cut down to just above the new shoots.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/46091/penstemon-andenken-an-friedrich-hahn/details",
+     "note": "Pruning; Pruning and Training: deadhead after flowering to maintain vigour | In April or May, check plants for new shoots at the base or along the stems"
+    },
+    "status": "draft",
+    "flags": [
+     "SEVERAL_TIMED_ACTIONS_IN_ONE_ITEM",
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "penstemon-garnet-58ff5b",
+    "task": "winter_protection",
+    "months": [],
+    "season": "autumn",
+    "text": "In cold areas, protect it over winter with a dry mulch.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/46091/penstemon-andenken-an-friedrich-hahn/details",
+     "note": "Cultivation: In cold areas, protect plant overwinter with a dry winter mulch"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "penstemon-garnet-23c7ae",
+    "task": "other",
+    "months": [],
+    "text": "After about five years it becomes woody; replace it or grow new plants from cuttings.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/penstemons/growing-guide",
+     "note": "Caring for older plants: After about five years, penstemons often need replacing"
+    },
+    "status": "draft"
+   }
+  ],
+  "philadelphus-manteau-dhermine": [
+   {
+    "id": "philadelphus-manteau-dhermine-1491bd",
+    "task": "prune",
+    "months": [],
+    "season": "summer",
+    "text": "Prune straight after flowering: remove dead or weak shoots and some of the oldest stems.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/91218/philadelphus-manteau-dhermine-d/details",
+     "note": "Pruning; When to prune; How to prune: pruning group 2 | Early-flowering shrubs are pruned after flowering | Where there are many stems remove some to ground level"
+    },
+    "status": "draft"
+   }
+  ],
+  "phlox-blue-paradise": [
+   {
+    "id": "phlox-blue-paradise-f0eb22",
+    "task": "deadhead",
+    "months": [],
+    "season": "autumn",
+    "text": "Deadhead to keep it flowering, then cut down to the base in late autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/50575/phlox-paniculata-blue-paradise/details",
+     "note": "Pruning: deadhead to prolong flowering then cut down to the base in late autumn"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "phlox-blue-paradise-ac7538",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "Stake as it grows taller, especially in an exposed spot.",
+    "source": {
+     "label": "secondary source (catalogue admission evidence)",
+     "url": "https://www.gardenersworld.com/plants/phlox-paniculata-blue-paradise/",
+     "note": "staking: Stake as they grow taller, particularly in exposed areas"
+    },
+    "status": "draft",
+    "flags": [
+     "SECONDARY_SOURCE",
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   }
+  ],
+  "phlox-subulata-emerald-cushion-blue": [
+   {
+    "id": "phlox-subulata-emerald-cushion-blue-a40060",
+    "task": "prune",
+    "months": [],
+    "text": "No pruning needed.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/75702/phlox-subulata-emerald-cushion-blue/details",
+     "note": "Pruning: No pruning required"
+    },
+    "status": "draft",
+    "flags": [
+     "LOW_VALUE_OR_NEGATIVE_STATEMENT"
+    ]
+   }
+  ],
+  "polemonium-caeruleum": [
+   {
+    "id": "polemonium-caeruleum-b6d1bf",
+    "task": "prune",
+    "months": [],
+    "season": "autumn",
+    "text": "No pruning needed; cut the leaves to the ground at the end of the season.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/13380/polemonium-caeruleum/details",
+     "note": "Pruning: Cut back foliage to ground level at the end of the season"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   }
+  ],
+  "polystichum-setiferum": [
+   {
+    "id": "polystichum-setiferum-ef7b8e",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water regularly in its first year, at the roots rather than over the crown; later only in long dry spells.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/types/ferns/growing-guide",
+     "note": "Watering; Watering: Water newly planted ferns regularly for at least their first year | direct the water to the roots and not onto the fronds or crown"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "polystichum-setiferum-315ea0",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Snip off dead or ragged fronds in spring, before the new ones unfurl.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/13490/polystichum-setiferum/details",
+     "note": "Pruning; Pruning and Training: Dead or damaged fronds may be removed as necessary | before the new crosiers (leaf buds) start to unfurl in spring"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "polystichum-setiferum-45d72d",
+    "task": "winter_protection",
+    "months": [],
+    "season": "winter",
+    "text": "Protect the crown from excessive winter wet.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/13490/polystichum-setiferum/details",
+     "note": "Cultivation: Protect crowns from excessive winter wet"
+    },
+    "status": "draft"
+   }
+  ],
+  "pulmonaria-blue-ensign": [
+   {
+    "id": "pulmonaria-blue-ensign-af5ee2",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Remove the old leaves after flowering.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/90767/pulmonaria-blue-ensign/details",
+     "note": "Pruning: Remove old leaves after flowering"
+    },
+    "status": "draft"
+   }
+  ],
+  "rosa-bonica": [
+   {
+    "id": "rosa-bonica-e26e3d",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water regularly for the first few years, especially in summer.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/roses/growing-guide",
+     "note": "Watering: new roses should be watered regularly, especially in summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "rosa-bonica-41fe47",
+    "task": "deadhead",
+    "months": [],
+    "season": "winter",
+    "text": "Deadhead after flowering. In late winter, remove dead, weak or damaged shoots and cut strong shoots back by about a third.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/roses/ground-cover/pruning-guide",
+     "note": "When to prune groundcover roses; Shrub-type groundcover roses: it is beneficial to the plant if you can deadhead after flowering | Reduce strong shoots by about one-third"
+    },
+    "status": "draft",
+    "flags": [
+     "SEVERAL_TIMED_ACTIONS_IN_ONE_ITEM",
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "rosa-bonica-15db63",
+    "task": "feed",
+    "months": [],
+    "season": "spring",
+    "text": "Feed and mulch in late winter or early spring, and feed again in early summer.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/96430/rosa-bonica-meidomonac-gc/details",
+     "note": "Cultivation: apply a balanced fertiliser and mulch in late winter or early spring and a balanced fertiliser again in early summer"
+    },
+    "status": "draft"
+   }
+  ],
+  "rosa-the-fairy": [
+   {
+    "id": "rosa-the-fairy-7508ce",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water regularly for the first few years, especially in summer.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/roses/growing-guide",
+     "note": "Watering: new roses should be watered regularly, especially in summer"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "rosa-the-fairy-61c9d1",
+    "task": "deadhead",
+    "months": [],
+    "season": "winter",
+    "text": "Deadhead in summer. In late winter, remove twiggy growth and cut the main stems back by about a third.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/roses/small-bush/pruning-guide",
+     "note": "When to prune Patio, Polyantha and Miniature roses; Patio and Polyantha roses: Deadheading is carried out in summer after flowering | the main stems should be reduced by about one third"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "rosa-the-fairy-994d23",
+    "task": "feed",
+    "months": [],
+    "season": "spring",
+    "text": "Feed and mulch in late winter or early spring, and feed again in early summer.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/84140/rosa-the-fairy-poly/details",
+     "note": "Cultivation: apply a balanced fertiliser and mulch in late winter or early spring and a balanced fertiliser again in early summer"
+    },
+    "status": "draft"
+   }
+  ],
+  "rudbeckia-goldsturm": [
+   {
+    "id": "rudbeckia-goldsturm-37c3f1",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Copes with drought once established. In prolonged dry spells, water deeply now and then.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/44596/rudbeckia-fulgida-var-sullivantii-goldsturm/details",
+     "note": "Cultivation; Rudbeckias in borders: Able to tolerate drought once established | Aim to water well and occasionally"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "rudbeckia-goldsturm-063071",
+    "task": "deadhead",
+    "months": [],
+    "season": "autumn",
+    "text": "Deadhead regularly. Cut back in autumn, or leave the stems and seedheads for winter structure.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/44596/rudbeckia-fulgida-var-sullivantii-goldsturm/details",
+     "note": "Pruning; Pruning: deadhead regularly | stems and seedheads persist well and can provide structure in winter"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "rudbeckia-goldsturm-3c009f",
+    "task": "stake",
+    "months": [],
+    "text": "Does not need staking.",
+    "source": {
+     "label": "secondary source (catalogue admission evidence)",
+     "url": "https://www.gardenersworld.com/plants/rudbeckia-fulgida-var-sullivantii-goldsturm/",
+     "note": "staking: It's short enough not to need staking"
+    },
+    "status": "draft",
+    "flags": [
+     "SECONDARY_SOURCE"
+    ]
+   },
+   {
+    "id": "rudbeckia-goldsturm-6922be",
+    "task": "winter_protection",
+    "months": [],
+    "text": "Hardy; no winter protection needed.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/rudbeckia/growing-guide",
+     "note": "Overwintering: Hardy rudbeckias grown in open ground should not need any protection"
+    },
+    "status": "draft"
+   }
+  ],
+  "salvia-amistad": [
+   {
+    "id": "salvia-amistad-5c9e15",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water well after planting and in dry spells in its first season; it dislikes soil that stays wet.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/salvia/growing-guide",
+     "note": "Beds and borders; Beds and borders: watering in prolonged dry spells in their first growing season | they dislike continually wet soil"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "salvia-amistad-4d2eb7",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Remove flower spikes as they fade to keep it flowering.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/307058/salvia-amistad/details",
+     "note": "Pruning: Remove flower spikes as they fade to prolong flowering"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "salvia-amistad-acdfff",
+    "task": "winter_protection",
+    "months": [],
+    "season": "autumn",
+    "text": "Needs a sheltered, sunny, well-drained spot to survive winter outdoors; may survive mild winters, otherwise overwinter it under cover.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/307058/salvia-amistad/details",
+     "note": "Cultivation; Tender salvias: Needs a sheltered position but usually overwinters if given full sun and good drainage | Some, such as Salvia ‘Amistad’, may survive outdoors in mild winters or sheltered sites"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   }
+  ],
+  "salvia-caradonna": [
+   {
+    "id": "salvia-caradonna-c0e255",
+    "task": "water",
+    "months": [],
+    "season": "summer",
+    "text": "Water in prolonged dry spells in its first season; then let it dry out a little between waterings.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/salvia/growing-guide",
+     "note": "Beds and borders; Beds and borders: watering in prolonged dry spells in their first growing season | Allow established plants to dry out a bit between waterings"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "salvia-caradonna-bd600a",
+    "task": "cut_back",
+    "months": [],
+    "season": "summer",
+    "text": "When the first flowers fade in midsummer, cut back near the ground for a second flush. In a cold or exposed garden, leave the autumn cut until spring.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/salvia/growing-guide",
+     "note": "3 Border salvias; 3 Border salvias: cut back these salvias, such as Salvia nemorosa and S. × sylvestris, to near ground level | In this case delay pruning until spring"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "salvia-caradonna-4d7f6d",
+    "task": "mulch",
+    "months": [],
+    "season": "spring",
+    "text": "Mulch in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/194596/salvia-nemorosa-caradonna/details",
+     "note": "Cultivation: mulch in spring"
+    },
+    "status": "draft"
+   }
+  ],
+  "sarcococca-hookeriana-var-humilis": [
+   {
+    "id": "sarcococca-hookeriana-var-humilis-04e24e",
+    "task": "prune",
+    "months": [],
+    "season": "spring",
+    "text": "Prune, if needed, straight after flowering: remove dead, damaged or crowded shoots.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/96875/sarcococca-hookeriana-var-humilis/details",
+     "note": "Pruning; How to prune evergreen shrubs: pruning group 8 | Pruning group 8) Timing: Prune immediately after flowering"
+    },
+    "status": "draft"
+   }
+  ],
+  "scabiosa-butterfly-blue": [
+   {
+    "id": "scabiosa-butterfly-blue-39d7d9",
+    "task": "plant",
+    "months": [],
+    "text": "Avoid soil that stays wet in winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/140073/scabiosa-butterfly-blue/details",
+     "note": "Cultivation: protect from winter wet"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "scabiosa-butterfly-blue-c2a487",
+    "task": "deadhead",
+    "months": [],
+    "season": "autumn",
+    "text": "Deadhead to keep it flowering; cut the stems down in autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/140073/scabiosa-butterfly-blue/details",
+     "note": "Pruning: deadhead to prolong flowering, cut down stems in autumn"
+    },
+    "status": "draft",
+    "flags": [
+     "TASK_CHECK"
+    ]
+   }
+  ],
+  "stachys-byzantina-silver-carpet": [
+   {
+    "id": "stachys-byzantina-silver-carpet-67b212",
+    "task": "plant",
+    "months": [],
+    "text": "Avoid soil that stays wet in winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/94455/stachys-byzantina-silver-carpet/details",
+     "note": "Cultivation: protection from excessive winter wet"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "stachys-byzantina-silver-carpet-0b8cf3",
+    "task": "prune",
+    "months": [],
+    "text": "No pruning needed.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/94455/stachys-byzantina-silver-carpet/details",
+     "note": "Pruning: No pruning required"
+    },
+    "status": "draft",
+    "flags": [
+     "LOW_VALUE_OR_NEGATIVE_STATEMENT"
+    ]
+   }
+  ],
+  "syringa-meyeri-palibin": [
+   {
+    "id": "syringa-meyeri-palibin-514be5",
+    "task": "prune",
+    "months": [],
+    "season": "spring",
+    "text": "No routine pruning. Straight after flowering, remove damaged, crowded or crossing shoots.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/202850/syringa-meyeri-palibin/details",
+     "note": "Pruning; How to lightly prune; When to lightly prune: pruning group 1 | No routine pruning necessary | lilac ( Syringa) should be pruned immediately after flowering"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "syringa-meyeri-palibin-1ef19c",
+    "task": "mulch",
+    "months": [],
+    "season": "spring",
+    "text": "Mulch it if it grows in full sun.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/202850/syringa-meyeri-palibin/details",
+     "note": "Cultivation: appreciates mulching when planted in full sun"
+    },
+    "status": "draft"
+   }
+  ],
+  "taxus-baccata-topiary": [
+   {
+    "id": "taxus-baccata-topiary-7974c8",
+    "task": "water",
+    "months": [],
+    "text": "Copes with dry soil once established.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/18001/taxus-baccata/details",
+     "note": "Cultivation: Will tolerate exposure, dry soils"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "taxus-baccata-topiary-671acb",
+    "task": "prune",
+    "months": [],
+    "season": "summer",
+    "text": "Clip as needed to keep its shape.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/18001/taxus-baccata/details",
+     "note": "Pruning: can be trimmed and shaped when required"
+    },
+    "status": "draft"
+   }
+  ],
+  "thalictrum-delavayi": [
+   {
+    "id": "thalictrum-delavayi-d03118",
+    "task": "cut_back",
+    "months": [],
+    "season": "autumn",
+    "text": "Cut the stems down once flowering is over.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/18077/thalictrum-delavayi/details",
+     "note": "Pruning: Cut down stems once flowering is over"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "thalictrum-delavayi-86329e",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "May need support: put it in place in spring, before the stems grow tall.",
+    "source": {
+     "label": "RHS growing guide; RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/18077/thalictrum-delavayi/details",
+     "note": "Cultivation; When to stake perennials: May need staking | Plant supports should be ideally inserted in spring"
+    },
+    "status": "draft",
+    "flags": [
+     "CATALOGUE_STAKING_PROVISIONAL"
+    ]
+   },
+   {
+    "id": "thalictrum-delavayi-74ddb8",
+    "task": "stake",
+    "months": [],
+    "text": "Staking matters most in an exposed spot.",
+    "source": {
+     "label": "secondary source (catalogue admission evidence)",
+     "url": "https://www.hardysplants.co.uk/products/thalictrum-delavayi",
+     "note": "staking: staking may be needed in exposed spots"
+    },
+    "status": "draft",
+    "flags": [
+     "SECONDARY_SOURCE",
+     "CATALOGUE_STAKING_PROVISIONAL"
+    ]
+   }
+  ],
+  "verbascum-chaixii-album": [
+   {
+    "id": "verbascum-chaixii-album-db1638",
+    "task": "water",
+    "months": [],
+    "text": "Drought tolerant.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/78507/verbascum-chaixii-album/details",
+     "note": "Cultivation: drought-tolerant plant"
+    },
+    "status": "draft",
+    "flags": [
+     "LOW_VALUE_OR_NEGATIVE_STATEMENT"
+    ]
+   },
+   {
+    "id": "verbascum-chaixii-album-5271f6",
+    "task": "deadhead",
+    "months": [],
+    "season": "summer",
+    "text": "Remove faded flower spikes.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/78507/verbascum-chaixii-album/details",
+     "note": "Pruning: Remove faded flower spikes"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   },
+   {
+    "id": "verbascum-chaixii-album-a65cc6",
+    "task": "stake",
+    "months": [],
+    "season": "spring",
+    "text": "In rich soil it grows large and needs support; in poor soil it usually stands unaided.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/78507/verbascum-chaixii-album/details",
+     "note": "Cultivation: In fertile soils, it grows large and needs support"
+    },
+    "status": "draft",
+    "flags": [
+     "SEASON_NOT_IN_SOURCE_QUOTE"
+    ]
+   }
+  ],
+  "verbena-bonariensis": [
+   {
+    "id": "verbena-bonariensis-5797c0",
+    "task": "deadhead",
+    "months": [],
+    "season": "spring",
+    "text": "Leave the stems over winter; cut down in spring as new growth starts. Deadhead in autumn if you do not want seedlings.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/42079/verbena-bonariensis/details",
+     "note": "Pruning; Pruning: Cut down in spring as new growth emerges from the base | deadhead in autumn if seed is not required"
+    },
+    "status": "draft",
+    "flags": [
+     "SEVERAL_TIMED_ACTIONS_IN_ONE_ITEM",
+     "TASK_CHECK"
+    ]
+   },
+   {
+    "id": "verbena-bonariensis-206757",
+    "task": "winter_protection",
+    "months": [],
+    "season": "autumn",
+    "text": "In cold areas, protect it with a dry winter mulch.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/42079/verbena-bonariensis/details",
+     "note": "Cultivation: In cold areas, protect with a dry winter mulch"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "verbena-bonariensis-0caf30",
+    "task": "spread_control",
+    "months": [],
+    "text": "Self-seeds freely; pull out unwanted seedlings.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/42079/verbena-bonariensis/details",
+     "note": "Cultivation: prolific self-seeding"
+    },
+    "status": "draft"
+   }
+  ],
+  "veronica-longifolia": [
+   {
+    "id": "veronica-longifolia-9aed72",
+    "task": "cut_back",
+    "months": [],
+    "season": "autumn",
+    "text": "Cut down once flowering has finished.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/18847/veronica-longifolia/details",
+     "note": "Pruning: Cut down once flowering finished"
+    },
+    "status": "draft"
+   }
+  ]
+ }
+}
