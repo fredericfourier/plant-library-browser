@@ -8,10 +8,10 @@ on:
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
+# Least privilege: the workflow and the build job (which also runs for pull requests) can only read the
+# repository; only the deploy job, which never runs for pull requests, gets the Pages deployment permissions.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: ${{ github.event_name == 'pull_request' && format('pages-check-{0}', github.ref) || 'pages' }}
@@ -20,6 +20,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -35,8 +37,6 @@ jobs:
           rm -rf _site/data/care-source
           find _site -name '__pycache__' -prune -exec rm -rf {} +
           du -sh _site
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
@@ -45,11 +45,17 @@ jobs:
   deploy:
     if: github.event_name != 'pull_request'
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
+      # Reads the repository's Pages settings, which needs Pages permission, so it runs here rather than in the build job.
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
