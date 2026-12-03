@@ -38,6 +38,7 @@ jobs:
           python3 tools/test_e3_v12_additions.py
           python3 tools/test_illustration_status.py
           python3 tools/test_browser_availability.py
+          python3 tools/test_publish_catalogue.py
       - name: Plant care data and engine snapshots
         run: |
           python3 tools/care_tool.py check

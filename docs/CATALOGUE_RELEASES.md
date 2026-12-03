@@ -28,7 +28,27 @@ or press **Revert** on the merged export PR when that PR changed only catalogue 
 
 1. The new catalogue version is created in Border Designer (a delta, as today) and exported to this repository by a PR into `main` that changes only catalogue files. Review it in the browser after merging.
 2. A small publish PR adds a row to the table above (version, commit of the reviewed export, date, one-line description, records changed compared with the previous tag, previous tag, both SHA-256 values). The owner reviews and merges it.
-3. The owner creates the tag on GitHub: **Releases > Draft a new release > Choose a tag**, type `catalogue-<version>` (the `catalogue.version` in `data/plants.json`), set **Target** to the commit in the table, paste the row as the description, **Publish release**. (Claude prepares the text; this session cannot create tags.)
+3. The owner runs the **Publish catalogue** workflow (below). It creates the annotated tag and the GitHub release; nobody creates tags or releases by hand.
+
+### Run the Publish catalogue workflow
+
+On GitHub: **Actions > Publish catalogue > Run workflow**, branch `main`, then fill in:
+- `tag`: `catalogue-<version>`, where `<version>` is `catalogue.version` in `data/plants.json` (for example `catalogue-1.5.0-candidate`).
+- `target_commit`: the full 40-character SHA of the commit named in the release-log row (the log shows the short form; copy the full SHA from the commit page).
+
+The workflow uses only the built-in `GITHUB_TOKEN` (`contents: write`); there are no personal access tokens or other secrets. It stops, changes nothing and reports the problem unless all of these hold: the commit exists and is reachable from `main`; the tag is named `catalogue-<version>`; `data/plants.json` at the commit has that version; the release log on current `main` has exactly one row for the tag; that row's commit and `plants.json` SHA-256 match the target commit, and its final column (Border Designer source file SHA-256) equals `catalogue.engineCatalogueRef.fileSha256` in `data/plants.json` at that commit (missing or malformed values also fail); the tag exists neither locally nor on the remote; and no GitHub release exists for it. It never corrects a mismatch or writes a missing log row: fix the cause (usually a publish PR) and run it again.
+
+When the checks pass it creates an annotated tag on exactly that commit, pushes only that tag (no force), creates the release from that tag with the release-log row as its description (marked **pre-release** when the version is a candidate, such as `1.5.0-candidate`), and checks that the remote tag resolves to the commit and the release exists. A tag is never moved, overwritten or deleted.
+
+To rehearse without publishing, run `python3 tools/publish_catalogue.py --tag <tag> --target <sha> --dry-run` in a checkout (full history; `origin/main` must exist). It performs the same checks and prints the release text.
+
+### Publish the outstanding baseline version
+
+The baseline row (`catalogue-1.5.0-candidate`, commit f615b51) is already in the log. Run the workflow with `tag` = `catalogue-1.5.0-candidate` and `target_commit` = `f615b514b6255760a794fae8101d0804bf552407`. It is published as a pre-release.
+
+### If the tag was created but the release was not
+
+The workflow reports this case explicitly (the job fails with "RECOVERY"). The tag is correct: leave it. Do not delete it, move it or re-run the workflow (a re-run refuses, because the tag now exists). Instead open **Releases > Draft a new release**, choose the **existing** tag, paste the table header and the matching log row as the description, tick **pre-release** for a candidate version, and publish. Then confirm the release lists the tag and that the tag's commit equals the log row's commit. If the workflow failed before pushing the tag, nothing exists and it can simply be run again after fixing the reported problem.
 
 Keep catalogue, care, artwork and snapshot changes in separate PRs, so restoring the catalogue can never undo care or artwork work.
 
