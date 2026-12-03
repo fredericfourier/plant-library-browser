@@ -5,7 +5,7 @@ Serves a throwaway 4-plant site (copy of the real index.html + synthetic data/im
   both | botanical only | watercolour only | neither.
 Skipped (not failed) when Playwright/Chromium is unavailable. Nothing real is read apart from index.html.
 """
-import functools, http.server, json, shutil, tempfile, threading, unittest
+import functools, http.server, json, os, shutil, tempfile, threading, unittest
 from pathlib import Path
 
 from PIL import Image
@@ -61,7 +61,8 @@ class Availability(unittest.TestCase):
         threading.Thread(target=cls.srv.serve_forever, daemon=True).start()
         cls.pw = sync_playwright().start()
         try:
-            exe = next((str(c) for c in sorted(Path("/opt/pw-browsers").glob("chromium-*/chrome-linux/chrome"))), None)
+            cands = [os.environ.get("CHROMIUM_EXE"), "/opt/pw-browsers/chromium"] + [str(c) for c in sorted(Path("/opt/pw-browsers").glob("chromium-*/chrome-linux*/chrome"))]
+            exe = next((c for c in cands if c and Path(c).is_file()), None)
             cls.browser = cls.pw.chromium.launch(executable_path=exe) if exe else cls.pw.chromium.launch()
         except Exception as e:  # pragma: no cover
             cls.pw.stop(); cls.srv.shutdown()

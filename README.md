@@ -6,6 +6,9 @@ Public browser for the Border Designer plant library.
 
 The browser loads `data/plants.json` live at runtime. The private Border Designer repository remains the canonical source (E3 catalogue; `data/plants.json` is a generated export, never edited by hand: `python3 tools/check_catalogue_sync.py` fails on drift; see its `catalogue` manifest for version and checksum). `light` means what the plant TOLERATES; optional `preferredLight` is a provisional PREFERENCE; this public repository contains the published browser copy used for cross-device access.
 
+## Plant care and engine availability
+Care notes live in `data/care.json` (separate from the generated `plants.json`) and are reviewed in the browser (detail view, **Care review**); engine eligibility for Preview and Live comes from snapshots in `data/engine/`. Both are informational. See `docs/PLANT_CARE.md`.
+
 ## Watercolour convention
 Production assets are expected at:
 
