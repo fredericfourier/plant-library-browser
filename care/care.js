@@ -17,6 +17,12 @@
   const FLAGS = { SEASON_NOT_IN_SOURCE_QUOTE: "Season not in the source quote", SECONDARY_SOURCE: "Secondary source", STAKING_CONFLICT_CATALOGUE_FALSE: "Conflicts with the catalogue staking flag",
     CATALOGUE_STAKING_PROVISIONAL: "Catalogue staking value is provisional", LOW_VALUE_OR_NEGATIVE_STATEMENT: "Low value or negative statement", SAFETY_NOTE: "Safety note: check wording",
     SEVERAL_TIMED_ACTIONS_IN_ONE_ITEM: "Several timed actions: consider splitting", TASK_CHECK: "Task type guessed: check", DUPLICATE_TEXT: "Repeats another item for this plant" };
+  const FLAG_HELP = { SEASON_NOT_IN_SOURCE_QUOTE: "The season was inferred; the cited source text does not state it. Check it or leave the months empty.", SECONDARY_SOURCE: "Rests partly on a non-RHS source. Replace with a primary source or drop it.",
+    STAKING_CONFLICT_CATALOGUE_FALSE: "This item says the plant may need support but the catalogue says it does not (requiresStaking is false). Resolve before approval.", CATALOGUE_STAKING_PROVISIONAL: "The catalogue staking value is itself provisional, so it cannot settle the question.",
+    LOW_VALUE_OR_NEGATIVE_STATEMENT: "States that nothing is needed; consider deleting it.", SAFETY_NOTE: "Safety wording (toxic or irritant): verify before approving.", SEVERAL_TIMED_ACTIONS_IN_ONE_ITEM: "Mixes several tasks or times in one item; consider splitting.",
+    TASK_CHECK: "The task type was guessed from the wording; check it.", DUPLICATE_TEXT: "Exact repeat of another item for this plant." };
+  const BLOCKING = ["STAKING_CONFLICT_CATALOGUE_FALSE"];   // approval is refused while one of these flags is present (tools/care_tool.py BLOCKING_FLAGS)
+  const blockedBy = it => (it.flags || []).filter(f => BLOCKING.includes(f));
   const EXPLAIN = "Eligible plants may be considered by the engine; they are not guaranteed to appear in a design.";
   const S = { care: null, baseSha: null, edit: false, dirty: false, editing: null, plants: [], catalogueSha: null, snaps: {}, filters: { care: "", engine: "" }, view: "attention", confirm: null };
   const PC = window.PlantCare = { state: S, now: () => new Date() };
@@ -40,6 +46,7 @@
   const contentHash = it => sha256(hashInput(it));
   PC.contentHash = contentHash;
   const status = it => it._invalid ? "invalid" : it.status;
+  const hasBlocking = it => blockedBy(it).length > 0;
   const needsAttention = it => it.status === "draft" ? !!(it.flags && it.flags.length) : !!it._invalid;
 
   /* ---- loading ---- */
@@ -57,7 +64,7 @@
       if (d && d.baseSha && d.baseSha === S.baseSha && d.doc) { S.care = d.doc; S.dirty = true; }
     } catch (e) { /* storage unavailable: edits live only until the page is closed */ }
     for (const [, it] of allItems()) {            // an approval only counts while its hash matches the content
-      if (it.status === "approved") { try { it._invalid = (await contentHash(it)) !== it.approvedHash; } catch (e) { it._invalid = true; } }
+      if (it.status === "approved") { try { it._invalid = (await contentHash(it)) !== it.approvedHash || hasBlocking(it); } catch (e) { it._invalid = true; } }
     }
   }
   function persist() {
@@ -94,7 +101,7 @@
           else if ((PC.now() - Date.parse(doc.retrievedAt)) / 864e5 > MAX_AGE_DAYS) sn.why = "The " + label + " snapshot is more than " + MAX_AGE_DAYS + " days old.";
           else sn = { env, label, ok: true, doc };
         }
-      } catch (e) { /* missing or unreadable: stays Unknown */ }
+      } catch (e) { sn.why = "The " + label + " snapshot could not be read (not valid JSON)."; }
       S.snaps[env] = sn;
     }
   }
@@ -124,7 +131,8 @@
   PC.cardHtml = function (p) {
     const a = itemsOf(p.id), dr = a.filter(i => status(i) !== "approved").length;
     const care = a.length ? '<span class="pcCare' + (dr ? " hasDraft" : "") + '" title="' + a.length + " care item(s), " + (a.length - dr) + " approved, " + dr + ' draft">Care ' + a.length + (dr ? " · " + dr + " draft" : "") + "</span>" : "";
-    const eng = ENVS.map(([env, label]) => { const e = engineFor(p, env); return '<span class="pcEg" title="' + esc(label + " engine: " + ENG_TEXT[e.st]) + '"><b>' + label[0] + '</b><i class="pcDot ' + DOT[e.st] + '"></i><span class="pcSr">' + esc(label + " engine: " + ENG_TEXT[e.st]) + "</span></span>"; }).join("");
+    const eng = ENVS.map(([env, label]) => { const e = engineFor(p, env), sn = S.snaps[env], tip = label + " engine: " + ENG_TEXT[e.st] + (e.st === "unknown" ? ". " + e.why : e.st === "conditional" ? " (" + e.r.conditions.eligible + " of " + e.r.conditions.total + " conditions)" : "") + (sn && sn.ok ? ". Snapshot " + sn.doc.retrievedAt.slice(0, 10) + ", commit " + sn.doc.build.commit.slice(0, 7) : "") + ". Eligible plants may be considered by the engine; they are not guaranteed to appear in a design.";
+      return '<span class="pcEg" role="img" aria-label="' + esc(label + " engine: " + ENG_TEXT[e.st]) + '" title="' + esc(tip) + '"><i class="pcDot ' + DOT[e.st] + '"></i><b>' + label + "</b></span>"; }).join("");
     return '<div class="pcRow">' + care + '<span class="pcEng">' + eng + "</span></div>";
   };
   PC.statsText = function () {
@@ -146,10 +154,10 @@
     if (S.editing === it.id) return formHtml(it, pid);
     const st = status(it), src = it.source || {};
     const link = src.url ? '<a target="_blank" rel="noopener" href="' + esc(src.url) + '"' + (src.note ? ' title="' + esc(src.note) + '"' : "") + ">" + esc(src.label) + " ↗</a>" : esc(src.label) + " (no link)";
-    const flags = it.status === "draft" && it.flags ? '<div class="pcFlags">' + it.flags.map(f => '<span class="pcFlag">' + esc(FLAGS[f] || f) + "</span>").join("") + "</div>" : "";
+    const flags = it.status === "draft" && it.flags ? '<div class="pcFlags">' + it.flags.map(f => '<span class="pcFlag' + (BLOCKING.includes(f) ? " blocking" : "") + '" title="' + esc(FLAG_HELP[f] || f) + '">' + esc(FLAGS[f] || f) + "</span>").join("") + "</div>" : "";
     const acts = S.edit ? '<div class="pcActs"><button type="button" class="pcBtn" data-act="edit" data-id="' + esc(it.id) + '">Edit</button>' +
-      (it.status === "approved" && !it._invalid ? '<button type="button" class="pcBtn" data-act="draft" data-id="' + esc(it.id) + '">Return to draft</button>' : '<button type="button" class="pcBtn primary" data-act="approve" data-id="' + esc(it.id) + '">Approve</button>') +
-      (it.status === "draft" || it._invalid ? '<button type="button" class="pcBtn" data-act="delete" data-id="' + esc(it.id) + '">' + (S.confirm === it.id ? "Confirm delete" : "Delete") + "</button>" : "") + "</div>" : "";
+      (it.status === "approved" && !it._invalid ? '<button type="button" class="pcBtn" data-act="draft" data-id="' + esc(it.id) + '">Return to draft</button>' : hasBlocking(it) ? '<button type="button" class="pcBtn" disabled title="Resolve the catalogue conflict first (Edit)">Approve</button>' : '<button type="button" class="pcBtn primary" data-act="approve" data-id="' + esc(it.id) + '">Approve</button>') +
+      (it.status === "draft" || it._invalid ? '<button type="button" class="pcBtn" data-act="delete" data-id="' + esc(it.id) + '">' + (S.confirm === it.id ? "Confirm delete" : "Delete") + "</button>" : "") + "</div>" + (hasBlocking(it) ? '<div class="pcNote warn">Cannot be approved yet: it conflicts with the catalogue. Edit it so the wording agrees with the catalogue (or after the catalogue is corrected) and tick "conflict resolved".</div>' : "") : "";
     return '<li class="pcItem ' + st + '" data-item="' + esc(it.id) + '"><div class="pcItemTop"><b>' + esc((TASKS[it.task] || [it.task])[0]) + '</b><span class="pcWhen">' + esc(timing(it)) + '</span><span class="pcBadge ' + st + '">' +
       (st === "approved" ? "Approved " + esc(it.approvedOn || "") : st === "invalid" ? "Approval void: edited" : "Draft") + "</span></div><p>" + esc(it.text) + '</p><div class="pcSrc">Source: ' + link + "</div>" + flags + acts + "</li>";
   }
@@ -157,10 +165,11 @@
     const src = it.source || {};
     return '<li class="pcItem editing"><form id="careForm" data-id="' + esc(it.id) + '" data-pid="' + esc(pid || "") + '" onsubmit="return false">' +
       '<div class="pcGrid"><label>Task<select name="task">' + Object.entries(TASKS).map(([k, v]) => '<option value="' + k + '"' + (it.task === k ? " selected" : "") + ">" + v[0] + "</option>").join("") + "</select></label>" +
-      '<label>Season hint (optional)<select name="season"><option value="">None</option>' + SEASONS.map(s => '<option value="' + s + '"' + (it.season === s ? " selected" : "") + ">" + s + "</option>").join("") + "</select></label></div>" +
-      '<fieldset class="pcMonths"><legend>Months (leave empty if not season-specific)</legend>' + MONTHS.map((m, i) => '<label><input type="checkbox" name="m" value="' + (i + 1) + '"' + ((it.months || []).includes(i + 1) ? " checked" : "") + ">" + m + "</label>").join("") + "</fieldset>" +
+      '<label>Season hint (only while no months are chosen)<select name="season"' + ((it.months || []).length ? " disabled" : "") + '><option value="">None</option>' + SEASONS.map(s => '<option value="' + s + '"' + (!(it.months || []).length && it.season === s ? " selected" : "") + ">" + s + "</option>").join("") + "</select></label></div>" +
+      '<fieldset class="pcMonths"><legend>Months (choose these to be precise; empty = not season-specific)</legend>' + MONTHS.map((m, i) => '<label><input type="checkbox" name="m" value="' + (i + 1) + '"' + ((it.months || []).includes(i + 1) ? " checked" : "") + ">" + m + "</label>").join("") + "</fieldset>" +
       '<label>Practical guidance<textarea name="text" rows="3">' + esc(it.text) + "</textarea></label>" +
       '<div class="pcGrid"><label>Source name<input name="label" value="' + esc(src.label) + '" placeholder="e.g. RHS plant profile"></label><label>Source link<input name="url" value="' + esc(src.url) + '" placeholder="https://…"></label></div>' +
+      (hasBlocking(it) ? '<label class="pcResolve"><input type="checkbox" name="resolved"> Conflict resolved: the wording now agrees with the catalogue staking value, or the catalogue is being corrected</label>' : "") +
       '<div class="pcNote" id="careErr" role="alert"></div><div class="pcActs"><button type="button" class="pcBtn primary" data-act="save" data-id="' + esc(it.id) + '">Save</button><button type="button" class="pcBtn" data-act="cancel">Cancel</button></div>' +
       (it.status === "approved" ? '<div class="pcNote">Saving a change to an approved item returns it to draft.</div>' : "") + "</form></li>";
   }
@@ -202,7 +211,7 @@
   const today = () => PC.now().toISOString().slice(0, 10);
   function readForm() {
     const f = $("#careForm"), v = n => f.elements[n].value, months = [...f.querySelectorAll('input[name="m"]:checked')].map(x => +x.value);
-    return { task: v("task"), season: v("season") || undefined, months, text: nfc(v("text")), source: { label: nfc(v("label")), ...(nfc(v("url")) ? { url: nfc(v("url")) } : {}) } };
+    return { task: v("task"), season: months.length ? undefined : (v("season") || undefined), resolved: !!(f.elements.resolved && f.elements.resolved.checked), months, text: nfc(v("text")), source: { label: nfc(v("label")), ...(nfc(v("url")) ? { url: nfc(v("url")) } : {}) } };
   }
   async function act(a, id, pid) {
     const [owner, it] = find(id);
@@ -225,12 +234,14 @@
         const before = it.status === "approved" ? hashInput(it) : null;
         Object.assign(it, { task: v.task, months: v.months, text: v.text, source: { ...v.source, ...(it.source && it.source.note ? { note: it.source.note } : {}) } });
         if (v.season) it.season = v.season; else delete it.season;
+        if (v.resolved) { it.flags = (it.flags || []).filter(x => !BLOCKING.includes(x)); if (!it.flags.length) delete it.flags; }
         if (before !== null && before !== hashInput(it)) { it.status = "draft"; delete it.approvedHash; delete it.approvedOn; delete it._invalid; toast("Edited: the approval was removed and the item is a draft again"); }
       }
       S.editing = null; return changed();
     }
     if (!it) return;
     if (a === "approve") {
+      if (hasBlocking(it)) { toast("Resolve the catalogue conflict before approving"); return; }
       if (!nfc(it.text) || !nfc((it.source || {}).label)) { toast("Add guidance text and a source name before approving"); return; }
       try { it.approvedHash = await contentHash(it); } catch (e) { toast(e.message); return; }
       it.status = "approved"; it.approvedOn = today(); delete it._invalid; toast("Approved"); return changed();
@@ -259,7 +270,7 @@
   /* ---- review dialog ---- */
   function renderReview() {
     const its = allItems(), plants = S.plants, withCare = Object.values(S.care.plants).filter(a => a.length).length, dr = its.filter(([, i]) => status(i) !== "approved"), att = its.filter(([, i]) => needsAttention(i));
-    $("#careSum").textContent = withCare + " plants have care information, " + (plants.length - withCare) + " have none. " + its.length + " items: " + (its.length - dr.length) + " approved, " + dr.length + " draft, " + att.length + " need attention.";
+    $("#careSum").textContent = withCare + " plants have care information, " + (plants.length - withCare) + (plants.length - withCare === 1 ? " has none. " : " have none. ") + its.length + " items: " + (its.length - dr.length) + " approved, " + dr.length + " draft, " + att.length + " need attention.";
     const sel = { attention: att, drafts: dr, approved: its.filter(([, i]) => status(i) === "approved") }[S.view];
     $("#careView").value = S.view;
     const byPlant = new Map(); for (const [pid, it] of sel) { if (!byPlant.has(pid)) byPlant.set(pid, []); byPlant.get(pid).push(it); }
@@ -289,6 +300,10 @@
       const d = document.createElement("dialog"); d.id = "careDlg"; d.innerHTML = '<div class="dh"><div><h2>Care review</h2><div class="meta" id="careSum"></div></div><button class="close" id="careClose" aria-label="Close">×</button></div><div class="dc"><div class="pcHead"><label class="pcView">Show <select id="careView"><option value="attention">Records needing attention</option><option value="drafts">All drafts</option><option value="approved">Approved</option></select></label><span id="careRevTools"></span></div><div class="pcNote">Approval is always per item. Draft text is working material and is never used in customer PDFs.</div><div id="careList"></div><div id="careGeneral"></div></div>';
       document.body.appendChild(d); $("#careClose").onclick = () => d.close(); $("#careView").onchange = e => { S.view = e.target.value; renderReview(); };
     }
+    document.addEventListener("change", e => {
+      const f = e.target.closest && e.target.closest("#careForm"); if (!f || !e.target.matches('input[name="m"]')) return;
+      const any = f.querySelector('input[name="m"]:checked'); f.elements.season.disabled = !!any; if (any) f.elements.season.value = "";
+    });
     document.addEventListener("click", e => {
       const t = e.target.closest("[data-act]"); if (t && (t.closest("#careBox") || t.closest("#careDlg"))) { if (t.type === "checkbox" && t.dataset.act === "edit-mode") { /* handled on click below */ } act(t.dataset.act, t.dataset.id, t.dataset.pid); return; }
       const o = e.target.closest("[data-open]"); if (o && o.closest("#careDlg")) { e.preventDefault(); $("#careDlg").close(); window.openPlant(o.dataset.open, [o.dataset.open]); }

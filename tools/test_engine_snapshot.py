@@ -76,6 +76,13 @@ class Repository(unittest.TestCase):
         for env in E.ENVS:
             f = REPO / 'data/engine' / f'{env}.json'
             if f.is_file(): self.assertEqual(E.validate(json.loads(f.read_text()), IDS, env), [])
+        self.assertEqual(sorted(p.name for p in (REPO / 'data/engine').iterdir() if p.name not in ('preview.json', 'live.json')), ['README.md'])
+
+    def test_test_fixtures_are_confined_to_tests(self):
+        """The sample snapshots (commit c4253022ab, plant ids p-alpha...) exist only inside tools/test_care_ui.py's temporary site. Nothing shipped may contain them."""
+        for f in ['index.html', 'care/care.js', 'care/care.css', 'data/care.json', 'data/engine/README.md'] + [f'data/engine/{e}.json' for e in E.ENVS if (REPO / f'data/engine/{e}.json').is_file()]:
+            t = (REPO / f).read_text(); self.assertNotIn('c4253022ab', t, f); self.assertNotIn('p-alpha', t, f)
+        self.assertNotIn('data/engine', (REPO / 'tools/test_care_ui.py').read_text().replace("(root / 'data/engine')", '').replace("root / f'data/engine/", '').replace("(self.tmp", ''))  # the UI test writes only under its temp root
 
 
 if __name__ == '__main__':

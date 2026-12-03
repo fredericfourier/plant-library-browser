@@ -24,6 +24,7 @@ SEASONS = ('spring', 'summer', 'autumn', 'winter')
 STATUSES = ('draft', 'approved')
 DATE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
 HASH = re.compile(r'^[0-9a-f]{64}$')
+BLOCKING_FLAGS = ('STAKING_CONFLICT_CATALOGUE_FALSE',)   # an item with one of these cannot be approved until the conflict is resolved (flag removed in the browser); keep in step with care/care.js BLOCKING
 ITEM_KEYS = {'id', 'task', 'months', 'season', 'text', 'source', 'status', 'approvedHash', 'approvedOn', 'flags'}
 
 
@@ -82,6 +83,7 @@ def validate(doc, ids):
             m = it.get('months')
             if not isinstance(m, list) or any(type(x) is not int or not 1 <= x <= 12 for x in m) or len(set(m)) != len(m): errs.append(f'{w}: months must be a list of distinct integers 1-12 (empty if not season-specific)')
             if it.get('season') is not None and it.get('season') not in SEASONS: errs.append(f'{w}: season must be one of {SEASONS} when present')
+            if it.get('season') and isinstance(m, list) and m: errs.append(f'{w}: season is only a hint while months are empty; remove it when months are set')
             if not isinstance(it.get('text'), str) or not nfc(it.get('text')): errs.append(f'{w}: text is required')
             s = it.get('source')
             if not isinstance(s, dict) or not nfc(s.get('label')): errs.append(f'{w}: source.label is required')
@@ -94,13 +96,20 @@ def validate(doc, ids):
                 if not HASH.match(str(it.get('approvedHash') or '')): errs.append(f'{w}: approved item needs approvedHash')
                 elif it['approvedHash'] != content_hash(it): errs.append(f'{w}: approvedHash does not match the content (edited after approval; return it to draft)')
                 if not DATE.match(str(it.get('approvedOn') or '')): errs.append(f'{w}: approved item needs approvedOn (YYYY-MM-DD)')
+                if set(it.get('flags') or []) & set(BLOCKING_FLAGS): errs.append(f'{w}: approved item still has an unresolved catalogue conflict flag')
             elif st == 'draft' and ('approvedHash' in it or 'approvedOn' in it): errs.append(f'{w}: a draft must not carry approvedHash or approvedOn')
             if 'flags' in it and (not isinstance(it['flags'], list) or not all(isinstance(f, str) for f in it['flags'])): errs.append(f'{w}: flags must be a list of strings')
     return errs
 
 
-def load_care(path=CARE):
-    return json.loads(Path(path).read_text(encoding='utf-8'))
+def approved_items(doc):
+    """The only items a customer-facing export may use: status approved AND approvedHash equal to the content hash AND no unresolved conflict. Drafts, void approvals and
+    flagged conflicts are excluded. (No export exists yet; a later phase must use this and nothing else.)"""
+    return {i: it for i, it in all_items(doc).items() if it.get('status') == 'approved' and it.get('approvedHash') == content_hash(it) and not set(it.get('flags') or []) & set(BLOCKING_FLAGS)}
+
+
+def load_care(path=None):
+    return json.loads(Path(path or CARE).read_text(encoding='utf-8'))
 
 
 def all_items(doc):

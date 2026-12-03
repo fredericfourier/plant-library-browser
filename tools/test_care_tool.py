@@ -68,6 +68,10 @@ class Validate(unittest.TestCase):
         }
         for want, d in cases.items():
             e = ' | '.join(self.errs(d)); self.assertIn(want.strip(), e, want)
+        e = ' | '.join(self.errs(doc([item(season='spring', months=[3])]))); self.assertIn('season is only a hint', e)
+        self.assertEqual(self.errs(doc([item(season='spring', months=[])])), [])
+        it = approved(flags=['STAKING_CONFLICT_CATALOGUE_FALSE']); self.assertIn('unresolved catalogue conflict', ' '.join(self.errs(doc([it]))))
+        self.assertEqual(self.errs(doc([approved(flags=['SAFETY_NOTE'])])), [])      # other flags do not block
         d = doc([approved()]); d['plants']['not-a-plant'] = [item(id='y-1')]; self.assertIn('unknown plant id', ' '.join(self.errs(d)))
         self.assertTrue(self.errs(dict(schema='x', general=[], plants={})))
 
@@ -76,6 +80,24 @@ class Validate(unittest.TestCase):
         self.assertIn('does not match the content', ' '.join(self.errs(doc([it]))))
         it = approved(); it['months'] = [5]
         self.assertIn('does not match the content', ' '.join(self.errs(doc([it]))))
+
+
+class ExportGate(unittest.TestCase):
+    """No customer-facing export exists in this repository. approved_items is the only function a later export may use."""
+
+    def test_only_valid_approved_items_pass(self):
+        good = approved(id='ok'); void = approved(id='void'); void['text'] = 'edited after approval'; blocked = approved(id='blocked'); blocked['flags'] = ['STAKING_CONFLICT_CATALOGUE_FALSE']
+        d = doc([item(id='draft'), good, void, blocked, item(id='flagged', flags=['SAFETY_NOTE'])], general=[approved(id='gen-ok'), item(id='gen-draft')])
+        self.assertEqual(sorted(T.approved_items(d)), ['gen-ok', 'ok'])
+
+    def test_committed_file_exports_nothing_unapproved(self):
+        d = json.loads((REPO / 'data/care.json').read_text()); got = T.approved_items(d)
+        self.assertTrue(all(i['status'] == 'approved' and i['approvedHash'] == T.content_hash(i) for i in got.values()))
+        self.assertEqual(len(got), T.counts(d)['approved'])
+
+    def test_nothing_else_publishes_care_data(self):
+        for f in ('tools/build_illustrations_zip.py',): self.assertNotIn('care', (REPO / f).read_text().lower(), f)     # the downloadable ZIP carries no care data
+        self.assertEqual(sorted(p.name for p in (REPO / 'tools').glob('*export*')), [])
 
 
 class Committed(unittest.TestCase):
@@ -128,6 +150,18 @@ class Workflow(unittest.TestCase):
         self.apply(self.download(m))
         out = json.loads(T.CARE.read_text()); self.assertEqual([i['status'] for i in out['plants']['salvia-caradonna']], ['approved', 'approved'])
         self.assertNotIn('baseSha256', out); self.assertEqual((self.tmp / 'data/plants.json').read_bytes(), self.plants_before)
+
+    def test_reimport_never_touches_approved_items(self):
+        tmp = Path(tempfile.mkdtemp()); (tmp / 'data').mkdir(); shutil.copy(REPO / 'data/plants.json', tmp / 'data/plants.json')
+        old = (T.CARE, T.PLANTS); T.CARE = tmp / 'data/care.json'; T.PLANTS = tmp / 'data/plants.json'
+        try:
+            class A: csv = str(REPO / 'data/care-source/care_items_triage_2026-12-03.csv')
+            T.cmd_import(A); d = json.loads(T.CARE.read_text()); it = d['plants']['salvia-caradonna'][0]
+            if it.get('flags'): it['flags'] = [f for f in it['flags'] if f != 'STAKING_CONFLICT_CATALOGUE_FALSE']
+            it['status'] = 'approved'; it['approvedOn'] = '2026-12-03'; it['approvedHash'] = T.content_hash(it); T.CARE.write_text(T.dump(d))
+            T.cmd_import(A); again = json.loads(T.CARE.read_text()); self.assertEqual(again, json.loads(T.dump(d)))     # nothing overwritten, nothing duplicated
+            self.assertEqual(T.counts(again)['approved'], 1)
+        finally: T.CARE, T.PLANTS = old; shutil.rmtree(tmp, True)
 
     def test_stale_download_refused(self):
         with self.assertRaises(SystemExit) as c: self.apply(self.download(lambda d: None, base='0' * 64))

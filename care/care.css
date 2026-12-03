@@ -1,7 +1,7 @@
 /* Plant care and engine availability: reuses the Plant Browser variables (--line, --muted, --accent, --accent-soft, --card). */
 .pcRow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;min-height:18px;font-size:11px;color:var(--muted)}
 .pcCare{white-space:nowrap}.pcCare.hasDraft{color:#8a5a14}
-.pcEng{display:inline-flex;gap:8px;margin-left:auto}.pcEg{display:inline-flex;align-items:center;gap:3px;font-weight:650;font-size:10px;letter-spacing:.03em}
+.pcEng{display:inline-flex;gap:5px;margin-left:auto}.pcRow{flex-wrap:wrap}.pcEg{display:inline-flex;align-items:center;gap:4px;font-weight:650;font-size:10.5px;padding:1px 7px 1px 5px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:help}.pcEg b{font-weight:650}
 .pcDot{display:inline-block;width:9px;height:9px;border-radius:50%;border:1.5px solid #8b968d;box-sizing:border-box;flex:none}
 .pcDot.yes{background:var(--accent);border-color:var(--accent)}.pcDot.part{background:linear-gradient(90deg,var(--accent) 50%,transparent 50%);border-color:var(--accent)}
 .pcDot.no{background:transparent;border-color:#a9b1aa}.pcDot.unk{background:#e4e6e0;border-style:dashed}
@@ -28,3 +28,6 @@
 #careDlg{width:min(850px,96vw)}.pcView select{margin-left:4px}.pcRev{margin:8px 0}
 @media(max-width:650px){.pcGrid{grid-template-columns:1fr}.pcBadge{margin-left:0}}
 .pcRev h4 a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}.pcRev h4 a:hover{color:var(--accent)}
+.pcFlag.blocking{background:#fde8e4;border-color:#d98b7e;color:#8f2a1a}.pcNote.warn{color:#8f2a1a}.pcBtn:disabled{opacity:.5;cursor:not-allowed}.pcResolve{display:flex!important;grid-template-columns:none!important;gap:8px;align-items:flex-start;font-weight:500!important;color:var(--ink)!important}
+@media(max-width:650px){.pcBtn{min-height:38px;padding:8px 12px}.pcToggle{min-height:32px}#careForm .pcMonths label{min-height:32px;min-width:52px}.pcItem{overflow-wrap:anywhere}#careDlg .dc{padding:12px}.pcView select{max-width:100%}}
+#careForm .pcMonths label{align-items:center}#careForm .pcMonths input{margin:0}

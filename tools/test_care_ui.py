@@ -42,14 +42,18 @@ def care_doc():
         'p-gamma': [bad]})                                                                        # approval does not match the content: void
 
 
-def make_site(root, snaps=None, care=True):
+def make_site(root, snaps=None, care=True, conflict=False, raw=None):
     (root / 'data/engine').mkdir(parents=True); (root / 'assets/plant-watercolours').mkdir(parents=True)
     shutil.copy(REPO / 'index.html', root / 'index.html'); shutil.copytree(REPO / 'care', root / 'care')
     plants = [dict(id=i, botanicalName=f'Plantus {i[2:]}', commonName=i[2:], type='perennial', heightCm=60, spreadCm=40, light=['full_sun'], description='d') for i in IDS]
     (root / 'data/plants.json').write_text(json.dumps(dict(schemaVersion=8, updated='2026-12-01', catalogue=dict(version='t', sharedDataSha256=CAT), plants=plants)))
     (root / 'data/botanical-verification.json').write_text(json.dumps(dict(plants={}))); (root / 'data/additions.json').write_text(json.dumps(dict(batches=[])))
     (root / 'assets/plant-watercolours/manifest.json').write_text(json.dumps(dict(schemaVersion=1, assets={})))
-    if care: (root / 'data/care.json').write_text(T.dump(care_doc()))
+    if care:
+        cd = care_doc()
+        if conflict: cd['plants']['p-delta'] = [dict(id='p-delta-1', task='stake', months=[], season='spring', text='May need support; put it in place in spring.', source=dict(label='RHS growing guide', url='https://www.rhs.org.uk/y'), status='draft', flags=['STAKING_CONFLICT_CATALOGUE_FALSE', 'CATALOGUE_STAKING_PROVISIONAL'])]
+        (root / 'data/care.json').write_text(T.dump(cd))
+    for name, text in (raw or {}).items(): (root / f'data/engine/{name}.json').write_text(text)
     for env, d in (snaps or {}).items(): (root / f'data/engine/{env}.json').write_text(json.dumps(d))
 
 
@@ -75,8 +79,8 @@ class UI(unittest.TestCase):
         cls.browser.close(); cls.pw.stop()
         for srv, tmp in cls.sites: srv.shutdown(); shutil.rmtree(tmp, True)
 
-    def open(self, snaps=None, care=True, view=None):
-        tmp = Path(tempfile.mkdtemp()); make_site(tmp, snaps, care)
+    def open(self, snaps=None, care=True, view=None, conflict=False, raw=None):
+        tmp = Path(tempfile.mkdtemp()); make_site(tmp, snaps, care, conflict, raw)
         srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(tmp))); threading.Thread(target=srv.serve_forever, daemon=True).start()
         self.sites.append((srv, tmp)); self.tmp = tmp
         pg = self.browser.new_page(viewport=view or {'width': 1300, 'height': 900}, accept_downloads=True); self.errors = []
@@ -89,7 +93,7 @@ class UI(unittest.TestCase):
     def names(self): return sorted(self.page.eval_on_selector_all('.card .bot', 'e=>e.map(x=>x.textContent)'))
 
     def dots(self, pid):
-        return self.page.eval_on_selector_all(f'.card[data-id="{pid}"] .pcEg', 'e=>e.map(x=>x.title)')
+        return self.page.eval_on_selector_all(f'.card[data-id="{pid}"] .pcEg', 'e=>e.map(x=>x.getAttribute("aria-label"))')
 
     def open_plant(self, pid):
         self.page.click(f'.card[data-id="{pid}"] .bot'); self.page.wait_for_selector('#careBox .pcSec')
@@ -125,6 +129,18 @@ class UI(unittest.TestCase):
         self.assertIn('more than 30 days old', txt); self.assertIn('not valid', txt)
         self.page.close(); self.open({'preview': snapshot('preview', cat='cd' * 32)}); self.open_plant('p-alpha'); self.assertIn('different catalogue version', self.page.inner_text('#careBox'))
         self.page.close(); self.open({'preview': snapshot('live')}); self.assertEqual(self.dots('p-alpha')[0], 'Preview engine: Unknown')   # a Live snapshot cannot stand in for Preview
+
+    def test_card_indicator_is_labelled_and_tooltip_explains(self):
+        self.open({'preview': snapshot('preview'), 'live': snapshot('live')})
+        eg = self.page.locator('.card[data-id="p-beta"] .pcEg'); self.assertEqual(eg.all_inner_texts(), ['Preview', 'Live'])      # words, not letters
+        tip = eg.first.get_attribute('title'); self.assertIn('Eligible in some conditions (7 of 9 conditions)', tip); self.assertIn('Snapshot ' + stamp(1)[:10], tip); self.assertIn('commit c425302', tip)
+        self.assertIn('not guaranteed to appear in a design', tip)
+        dots = self.page.eval_on_selector_all('.card[data-id="p-alpha"] .pcDot, .card[data-id="p-beta"] .pcDot, .card[data-id="p-gamma"] .pcDot, .card[data-id="p-eps"] .pcDot', 'e=>e.map(x=>x.className)')
+        self.assertEqual(len(set(dots)), 4)   # eligible, some conditions, not eligible, unknown look different (shape as well as colour)
+
+    def test_malformed_and_empty_snapshot_files_show_unknown(self):
+        self.open(raw={'preview': 'not json {', 'live': ''})
+        self.assertEqual(self.dots('p-alpha'), ['Preview engine: Unknown', 'Live engine: Unknown']); self.open_plant('p-alpha'); self.assertIn('could not be read', self.page.inner_text('#careBox'))
 
     # ---- care ----
     def test_care_filters_card_counts_and_states(self):
@@ -176,6 +192,88 @@ class UI(unittest.TestCase):
             self.assertEqual(T.validate(out, set(IDS)), []); self.assertNotIn('baseSha256', out)
         finally: T.CARE, T.PLANTS = old; T.plant_ids = real
 
+    # ---- editor: season hint vs months ----
+    def edit_first(self, pid, idx=0):
+        self.open_plant(pid); self.page.click('#careBox [data-act=edit-mode]'); self.page.locator('#careBox [data-act=edit]').nth(idx).click()
+
+    def test_season_hint_and_months_never_combine_and_months_are_preserved(self):
+        self.open(); self.edit_first('p-alpha')                                     # p-alpha-1: season summer, months empty
+        sel = self.page.locator('#careForm select[name=season]'); self.assertEqual(sel.input_value(), 'summer'); self.assertFalse(sel.is_disabled())
+        self.page.check('#careForm input[name=m][value="5"]'); self.assertTrue(sel.is_disabled()); self.assertEqual(sel.input_value(), '')   # choosing a month replaces the hint
+        self.page.uncheck('#careForm input[name=m][value="5"]'); self.assertFalse(sel.is_disabled())
+        self.page.check('#careForm input[name=m][value="5"]'); self.page.check('#careForm input[name=m][value="6"]'); self.page.click('#careBox [data-act=save]')
+        txt = self.page.inner_text('#careBox'); self.assertIn('May–Jun', txt); self.assertNotIn('months not set', txt)
+        self.page.click('#careBox [data-act=edit]'); self.assertEqual(self.page.eval_on_selector_all('#careForm input[name=m]:checked', 'e=>e.map(x=>+x.value)'), [5, 6])   # reopened with the same months
+        self.assertTrue(self.page.locator('#careForm select[name=season]').is_disabled()); self.page.click('#careBox [data-act=cancel]')
+        with self.page.expect_download() as dl: self.page.click('#careBox [data-act=download]')
+        f = self.tmp / 'd.json'; dl.value.save_as(str(f)); it = json.loads(f.read_text())['plants']['p-alpha'][0]; self.assertEqual(it['months'], [5, 6]); self.assertNotIn('season', it)
+
+    def test_saving_an_approved_item_without_changes_keeps_the_approval_and_its_months(self):
+        self.open(); self.edit_first('p-beta')                                      # p-beta-ok: approved, months Mar-Apr
+        self.assertEqual(self.page.eval_on_selector_all('#careForm input[name=m]:checked', 'e=>e.map(x=>+x.value)'), [3, 4])
+        self.page.click('#careBox [data-act=save]'); self.assertEqual(self.page.locator('#careBox .pcBadge.approved').count(), 1); self.assertIn('Mar–Apr', self.page.inner_text('#careBox'))
+
+    # ---- approval integrity ----
+    def test_editing_any_approved_field_voids_the_approval(self):
+        edits = {'task': lambda pg: pg.select_option('#careForm select[name=task]', 'prune'), 'months': lambda pg: pg.check('#careForm input[name=m][value="9"]'),
+                 'text': lambda pg: pg.fill('#careForm textarea[name=text]', 'Different wording.'), 'source name': lambda pg: pg.fill('#careForm input[name=label]', 'Another source'),
+                 'source link': lambda pg: pg.fill('#careForm input[name=url]', 'https://example.org/other'), 'season hint': lambda pg: pg.select_option('#careForm select[name=season]', 'winter')}
+        for field, do in edits.items():
+            with self.subTest(field=field):
+                if getattr(self, 'page', None): self.page.close(); self.page = None
+                self.open(); self.edit_first('p-alpha')
+                self.page.click('#careBox [data-act=cancel]'); self.page.click('#careBox [data-act=approve]'); self.page.wait_for_selector('#careBox .pcBadge.approved')
+                self.page.click('#careBox [data-act=edit]'); do(self.page); self.page.click('#careBox [data-act=save]')
+                self.assertEqual(self.page.locator('#careBox .pcBadge.approved').count(), 0, field); self.assertIn('Draft', self.page.inner_text('#careBox'))
+
+    def test_download_apply_reload_keeps_valid_approvals_and_tampering_voids_them(self):
+        self.open(); self.open_plant('p-alpha'); self.page.click('#careBox [data-act=edit-mode]'); self.page.click('#careBox [data-act=approve]'); self.page.wait_for_selector('#careBox .pcBadge.approved')
+        with self.page.expect_download() as dl: self.page.click('#careBox [data-act=download]')
+        f = self.tmp / 'dl.json'; dl.value.save_as(str(f))
+        old = (T.CARE, T.PLANTS, T.plant_ids); T.CARE = self.tmp / 'data/care.json'; T.PLANTS = self.tmp / 'data/plants.json'; T.plant_ids = lambda: set(IDS)
+        try:
+            class A: pass
+            a = A(); a.file = str(f); a.allow_stale = False; T.cmd_apply(a)
+        finally: T.CARE, T.PLANTS, T.plant_ids = old
+        self.page.evaluate('localStorage.clear()'); self.page.reload(); self.page.wait_for_selector('.card'); self.assertNotIn('unsaved', self.page.inner_text('#stats'))
+        self.open_plant('p-alpha'); self.assertEqual(self.page.locator('#careBox .pcBadge.approved').count(), 1)                       # reload from the repository file: still approved
+        doc = json.loads((self.tmp / 'data/care.json').read_text()); doc['plants']['p-alpha'][0]['text'] = 'Edited by hand after approval.'; (self.tmp / 'data/care.json').write_text(json.dumps(doc))
+        self.page.evaluate('localStorage.clear()'); self.page.reload(); self.page.wait_for_selector('.card'); self.open_plant('p-alpha')
+        self.assertIn('Approval void: edited', self.page.inner_text('#careBox')); self.assertEqual(self.page.locator('#careBox .pcBadge.approved').count(), 0)
+        self.assertEqual(self.page.inner_text('.card[data-id="p-alpha"] .pcCare'), 'Care 1 · 1 draft')                                  # a void approval counts as a draft
+
+    # ---- conflicts cannot be approved by accident ----
+    def test_catalogue_conflict_blocks_approval_until_resolved(self):
+        self.open(conflict=True); self.open_plant('p-delta'); self.page.click('#careBox [data-act=edit-mode]')
+        self.assertIn('Conflicts with the catalogue staking flag', self.page.inner_text('#careBox')); self.assertIn('Catalogue staking value is provisional', self.page.inner_text('#careBox'))
+        self.assertEqual(self.page.locator('#careBox [data-act=approve]').count(), 0); self.assertTrue(self.page.locator('#careBox button:has-text("Approve")').is_disabled())
+        self.assertIn('Cannot be approved yet', self.page.inner_text('#careBox'))
+        self.page.click('#careBox [data-act=edit]'); self.page.click('#careBox [data-act=save]')                                 # saving without resolving keeps the block
+        self.assertEqual(self.page.locator('#careBox [data-act=approve]').count(), 0)
+        self.page.click('#careBox [data-act=edit]'); self.page.check('#careForm input[name=resolved]'); self.page.click('#careBox [data-act=save]')
+        self.assertNotIn('Conflicts with the catalogue', self.page.inner_text('#careBox')); self.assertIn('Catalogue staking value is provisional', self.page.inner_text('#careBox'))   # only the blocking flag is cleared
+        self.page.click('#careBox [data-act=approve]'); self.page.wait_for_selector('#careBox .pcBadge.approved')
+
+    def test_review_flags_visible_and_approval_only_per_item(self):
+        self.open(conflict=True); self.page.click('#careReviewBtn'); self.page.wait_for_selector('#careList .pcItem')
+        self.assertIn('Season not in the source quote', self.page.inner_text('#careList')); self.assertIn('Conflicts with the catalogue staking flag', self.page.inner_text('#careList'))
+        self.assertTrue(self.page.locator('#careList .pcFlag[title]').first.get_attribute('title'))                               # each flag explains itself
+        self.page.click('#careDlg [data-act=edit-mode]'); n = self.page.locator('#careList .pcItem').count()
+        self.assertEqual(self.page.locator('#careList [data-act=approve]').count() + self.page.locator('#careList button:disabled').count(), n)
+        self.assertEqual(self.page.locator('#careDlg button', has_text='all').count(), 0)
+
+    # ---- mobile ----
+    def test_mobile_editor_and_review_fit_the_screen(self):
+        pg = self.open(view={'width': 360, 'height': 780}, conflict=True); self.open_plant('p-alpha'); pg.click('#careBox [data-act=edit-mode]'); pg.click('#careBox [data-act=edit]')
+        inside = "[...document.querySelectorAll('%s')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.right>%d||r.left<0)}).map(e=>e.tagName+'.'+e.className)"
+        self.assertEqual(pg.evaluate(inside % ('#dlg *', 361)), [])
+        self.assertEqual(pg.evaluate("[...document.querySelectorAll('#careForm button, #careForm input[type=checkbox], #careForm select')].filter(e=>e.getBoundingClientRect().height<20).length"), 0)
+        self.assertEqual(pg.evaluate("[...document.querySelectorAll('#careForm .pcBtn')].filter(e=>e.getBoundingClientRect().height<36).length"), 0)
+        pg.click('#careBox [data-act=cancel]'); pg.keyboard.press('Escape'); pg.click('#careReviewBtn'); pg.wait_for_selector('#careList .pcItem'); pg.click('#careDlg [data-act=edit-mode]')
+        self.assertEqual(pg.evaluate(inside % ('#careDlg *', 361)), []); self.assertLessEqual(pg.evaluate('document.documentElement.scrollWidth'), 361)
+        self.assertEqual(pg.evaluate("[...document.querySelectorAll('#careDlg .pcItem, #careDlg p')].filter(e=>e.scrollWidth>e.clientWidth+1).length"), 0)       # no text overflow
+        pg.screenshot(path=str(self.tmp / 'mobile-review.png'))
+
     def test_unsaved_edits_survive_reload_and_can_be_discarded(self):
         pg = self.open(); self.open_plant('p-alpha'); self.page.click('#careBox [data-act=edit-mode]'); self.page.click('#careBox [data-act=approve]'); self.page.wait_for_selector('#careBox .pcBadge.approved')
         pg.reload(); pg.wait_for_selector('.card'); self.assertIn('unsaved care edits', pg.inner_text('#stats'))
@@ -191,3 +289,4 @@ class UI(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
