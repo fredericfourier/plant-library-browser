@@ -1,0 +1,17 @@
+name: Development branch changed
+
+# Signal only. A push to dev runs this; "Deploy Plant Library Browser" (pages.yml, on main) then rebuilds the
+# Pages site with main at the root and dev at /dev/. Nothing is built or deployed from here.
+
+on:
+  push:
+    branches: ["dev"]
+
+permissions:
+  contents: read
+
+jobs:
+  signal:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "dev changed at ${{ github.sha }}; the Pages workflow on main will rebuild /dev/"
