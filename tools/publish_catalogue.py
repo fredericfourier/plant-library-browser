@@ -23,6 +23,7 @@ import tempfile
 
 TAG_RE = re.compile(r"^catalogue-(?P<version>[0-9]+\.[0-9]+\.[0-9]+(?:-[0-9A-Za-z][0-9A-Za-z.]*)?)$")
 SHA_RE = re.compile(r"^[0-9a-f]{40}$")
+SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 LOG_PATH = "docs/CATALOGUE_RELEASES.md"
 PLANTS_PATH = "data/plants.json"
 
@@ -65,7 +66,7 @@ def parse_log_row(log_text, tag):
 
 
 def validate(repo, tag, target, main_ref, remote_tag_exists, release_exists):
-    """Run all eight checks. Returns a dict with release text and flags. Raises CheckFailed."""
+    """Run all nine checks. Returns a dict with release text and flags. Raises CheckFailed."""
     m = TAG_RE.match(tag)
     if not m:  # check 3
         raise CheckFailed("tag %r does not match catalogue-<version>, e.g. catalogue-1.5.0 or catalogue-1.5.0-candidate" % tag)
@@ -94,7 +95,7 @@ def validate(repo, tag, target, main_ref, remote_tag_exists, release_exists):
     except CheckFailed:
         raise CheckFailed("%s does not exist on %s" % (LOG_PATH, main_ref))
     header, row, cells = parse_log_row(log_text, tag)
-    # 6 commit and SHA-256 match
+    # 6 commit and plants.json SHA-256 match
     if len(cells) < 8:
         raise CheckFailed("release-log row for `%s` has %d columns, expected 8" % (tag, len(cells)))
     row_commit = cells[1].strip("`").lower()
@@ -104,6 +105,19 @@ def validate(repo, tag, target, main_ref, remote_tag_exists, release_exists):
     actual_sha = hashlib.sha256(plants_bytes).hexdigest()
     if row_sha != actual_sha:
         raise CheckFailed("release-log plants.json SHA-256 %s does not match %s at target (%s)" % (row_sha, PLANTS_PATH, actual_sha))
+    # 6b Border Designer source catalogue checksum (final column) matches plants.json at target
+    plants_obj = json.loads(plants_bytes)
+    ref = plants_obj["catalogue"].get("engineCatalogueRef")
+    src_sha = ref.get("fileSha256") if isinstance(ref, dict) else None
+    if src_sha is None:
+        raise CheckFailed("%s at %s has no catalogue.engineCatalogueRef.fileSha256" % (PLANTS_PATH, target))
+    if not isinstance(src_sha, str) or not SHA256_RE.match(src_sha):
+        raise CheckFailed("catalogue.engineCatalogueRef.fileSha256 at %s is malformed: %r" % (target, src_sha))
+    row_src = cells[7].strip("`").lower()
+    if not SHA256_RE.match(row_src):
+        raise CheckFailed("release-log source file SHA-256 %r for `%s` is malformed" % (cells[7], tag))
+    if row_src != src_sha:
+        raise CheckFailed("release-log Border Designer source file SHA-256 %s does not match catalogue.engineCatalogueRef.fileSha256 %s at target" % (row_src, src_sha))
     # 7 tag absent locally and remotely
     if git(repo, "rev-parse", "-q", "--verify", "refs/tags/" + tag, check=False).returncode == 0:
         raise CheckFailed("tag %s already exists locally; it is never moved or overwritten" % tag)

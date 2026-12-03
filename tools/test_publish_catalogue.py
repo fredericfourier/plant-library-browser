@@ -13,18 +13,26 @@ def run(repo, *a):
     return subprocess.run(["git", "-C", repo, *a], check=True, capture_output=True, text=True).stdout.strip()
 
 
-def row(tag, commit, sha):
-    return "| `%s` | %s | 2026-12-03 | test | baseline | none | `%s` | `abc` |\n" % (tag, commit, sha)
+SRC = "1043f2876d872f422036466093b02a2cbe0b68b8c71b9388ee1059aebf818e22"
+
+
+def row(tag, commit, sha, src=SRC):
+    return "| `%s` | %s | 2026-12-03 | test | baseline | none | `%s` | `%s` |\n" % (tag, commit, sha, src)
 
 
 class Fixture:
-    def __init__(self, version="1.5.0-candidate"):
+    def __init__(self, version="1.5.0-candidate", ref="default"):
         self.dir = tempfile.mkdtemp()
         d = self.dir
         run(d, "init", "-q", "-b", "main")
         run(d, "config", "user.email", "t@example.com"); run(d, "config", "user.name", "t")
         os.makedirs(os.path.join(d, "data")); os.makedirs(os.path.join(d, "docs"))
-        self.plants = json.dumps({"catalogue": {"version": version}, "plants": []}).encode()
+        cat = {"version": version}
+        if ref == "default":
+            cat["engineCatalogueRef"] = {"path": "x.json", "fileSha256": SRC}
+        elif ref is not None:
+            cat["engineCatalogueRef"] = ref
+        self.plants = json.dumps({"catalogue": cat, "plants": []}).encode()
         open(os.path.join(d, "data/plants.json"), "wb").write(self.plants)
         open(os.path.join(d, "x"), "w").write("1")
         run(d, "add", "-A"); run(d, "commit", "-qm", "export")
@@ -99,6 +107,24 @@ class T(unittest.TestCase):
         run(fx.dir, "switch", "-qc", "other")
         fx.write_log(row(fx.tag, fx.target[:7], fx.sha)); run(fx.dir, "switch", "-q", "main")
         self.fails(fx, "no release-log row")
+
+    def test_source_checksum_match_passes(self):
+        fx = Fixture(); self.assertEqual(fx.check()["tag"], fx.tag)
+
+    def test_source_checksum_mismatch(self):
+        fx = Fixture(); fx.write_log(row(fx.tag, fx.target[:7], fx.sha, "0" * 64))
+        self.fails(fx, "source file SHA-256")
+
+    def test_source_checksum_missing_in_plants(self):
+        for ref in (None, {"path": "x.json"}):
+            fx = Fixture(ref=ref); self.fails(fx, "has no catalogue.engineCatalogueRef.fileSha256")
+
+    def test_source_checksum_malformed_in_plants(self):
+        fx = Fixture(ref={"path": "x", "fileSha256": "abc"}); self.fails(fx, "malformed")
+
+    def test_source_checksum_malformed_in_log(self):
+        fx = Fixture(); fx.write_log(row(fx.tag, fx.target[:7], fx.sha, "abc"))
+        self.fails(fx, "malformed")
 
     def test_tag_exists_locally(self):
         fx = Fixture(); run(fx.dir, "tag", fx.tag, fx.target); self.fails(fx, "locally")
