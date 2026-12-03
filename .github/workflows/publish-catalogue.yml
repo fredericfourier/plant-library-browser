@@ -1,0 +1,53 @@
+name: Publish catalogue
+
+# Manually triggered. Creates an annotated tag catalogue-<version> on the given commit and a
+# GitHub release for it, after validating everything (tools/publish_catalogue.py).
+# Uses only the built-in GITHUB_TOKEN; no personal access tokens or other secrets.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag, e.g. catalogue-1.5.0-candidate'
+        required: true
+        type: string
+      target_commit:
+        description: 'Full 40-character commit SHA on main (must match the release log row)'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-catalogue
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    # Always run the workflow definition and release log from main.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main with full history and tags
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          fetch-tags: true
+      - name: Validate (no changes made)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          TARGET: ${{ inputs.target_commit }}
+        run: python3 tools/publish_catalogue.py --tag "$TAG" --target "$TARGET" --dry-run
+      - name: Create annotated tag, push only that tag, create release, verify
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          TARGET: ${{ inputs.target_commit }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: python3 tools/publish_catalogue.py --tag "$TAG" --target "$TARGET" --publish
