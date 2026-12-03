@@ -1,24 +1,8 @@
 name: Deploy Plant Library Browser
 
-# One GitHub Pages site, two versions of the same browser:
-#   main -> the Published Browser at the site root (unchanged address)
-#   dev  -> the Development Browser at /dev/ (banner + noindex added at build time; the dev branch itself is not modified)
-# Every deployment builds BOTH from their branch heads, so a dev change never replaces the root with dev content and a
-# main change never drops /dev/. The deploy job always runs on main (push to main, or workflow_run, which GitHub runs
-# from the default branch), so the github-pages environment needs no extra branch permission.
-# Pull requests build the same artifact without deploying, as a check. See docs/PUBLISH_AND_RESTORE.md.
-
 on:
   push:
     branches: ["main"]
-  workflow_run:
-    workflows: ["Development branch changed"]
-    branches: ["dev"]
-    types: [completed]
-  pull_request:
-    paths:
-      - '.github/workflows/pages.yml'
-      - '.github/workflows/dev-changed.yml'
   workflow_dispatch:
 
 permissions:
@@ -27,63 +11,26 @@ permissions:
   id-token: write
 
 concurrency:
-  group: ${{ github.event_name == 'pull_request' && format('pages-check-{0}', github.ref) || 'pages' }}
+  group: pages
   cancel-in-progress: true
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Published Browser (main)
-        uses: actions/checkout@v4
-        with:
-          ref: main
-          path: site
-      - name: Build complete illustrations ZIP (Published Browser only)
-        working-directory: site
-        run: python3 tools/build_illustrations_zip.py
-      - name: Checkout Development Browser (dev)
-        uses: actions/checkout@v4
-        with:
-          ref: dev
-          path: dev-src
-      - name: Add Development Browser at /dev/
-        run: |
-          set -euo pipefail
-          test ! -e site/dev || { echo "main already contains a dev/ folder; refusing to overwrite it"; exit 1; }
-          rm -rf dev-src/.git dev-src/.github
-          mv dev-src site/dev
-          python3 - <<'PY'
-          from pathlib import Path
-          p = Path('site/dev/index.html'); html = p.read_text(encoding='utf-8')
-          meta = '<meta name="robots" content="noindex,nofollow">'
-          banner = ('<div id="devBanner" role="note" style="background:#b3261e;color:#fff;font:600 14px/1.4 system-ui,sans-serif;'
-                    'padding:8px 16px;text-align:center">DEVELOPMENT &mdash; Changes here are not published. '
-                    '<a href="../" style="color:#fff;text-decoration:underline">Open the Published Browser</a></div>')
-          assert html.count('<head>') == 1 and html.count('<body>') == 1, 'unexpected index.html structure'
-          html = html.replace('<head>', '<head>\n' + meta, 1).replace('<body>', '<body>' + banner, 1)
-          html = html.replace('<title>', '<title>DEV · ', 1)
-          # The large illustrations ZIP is built for the Published Browser only; the dev copy links to the published one.
-          html = html.replace('href="./downloads/border-designer-plant-illustrations.zip"', 'href="../downloads/border-designer-plant-illustrations.zip"')
-          p.write_text(html, encoding='utf-8')
-          print('Development Browser marked: banner, noindex, DEV title, ZIP link to published copy')
-          PY
-          du -sh site site/dev
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-      - name: Upload site
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
   deploy:
-    if: github.event_name != 'pull_request'
-    needs: build
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Build complete illustrations ZIP
+        run: python3 tools/build_illustrations_zip.py
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

@@ -1,7 +1,5 @@
 # Plant Library Browser
 
-> **Published and Development Browsers:** the site root shows `main` (published); `/dev/` shows the `dev` branch, where all changes are made first. How to publish and restore: `docs/PUBLISH_AND_RESTORE.md`.
-
 > **Maintainers and coding agents: start with `docs/PLANT_LIBRARY_WORKFLOW.md`** (how to add plants and artwork, the permanent approval contract, and the checks to run). The private engine-side interface is `docs/E3_PLANT_CATALOGUE_ARTWORK_INTERFACE.md` in `fredericfourier/border-designer`.
 
 Public browser for the Border Designer plant library.
