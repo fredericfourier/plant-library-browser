@@ -267,7 +267,7 @@ class UI(unittest.TestCase):
         pg = self.open(view={'width': 360, 'height': 780}, conflict=True); self.open_plant('p-alpha'); pg.click('#careBox [data-act=edit-mode]'); pg.click('#careBox [data-act=edit]')
         inside = "[...document.querySelectorAll('%s')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&(r.right>%d||r.left<0)}).map(e=>e.tagName+'.'+e.className)"
         self.assertEqual(pg.evaluate(inside % ('#dlg *', 361)), [])
-        self.assertEqual(pg.evaluate("[...document.querySelectorAll('#careForm button, #careForm input[type=checkbox], #careForm select')].filter(e=>e.getBoundingClientRect().height<20).length"), 0)
+        self.assertEqual(pg.evaluate("[...document.querySelectorAll('#careForm button, #careForm select, #careForm .pcMonths label')].filter(e=>e.getBoundingClientRect().height<30).length"), 0)
         self.assertEqual(pg.evaluate("[...document.querySelectorAll('#careForm .pcBtn')].filter(e=>e.getBoundingClientRect().height<36).length"), 0)
         pg.click('#careBox [data-act=cancel]'); pg.keyboard.press('Escape'); pg.click('#careReviewBtn'); pg.wait_for_selector('#careList .pcItem'); pg.click('#careDlg [data-act=edit-mode]')
         self.assertEqual(pg.evaluate(inside % ('#careDlg *', 361)), []); self.assertLessEqual(pg.evaluate('document.documentElement.scrollWidth'), 361)
