@@ -1,0 +1,2732 @@
+{
+ "schema": "engine-eligibility/1",
+ "environment": "preview",
+ "retrievedAt": "2026-12-03T16:02:42Z",
+ "build": {
+  "commit": "f2250d779b5aa9c2e2fcd348c48d808ce86dd0aa"
+ },
+ "engine": {
+  "line": "e3-cottage-beta",
+  "plantGate": "beta-pool",
+  "poolSha16": "c70c81d43e7068e6"
+ },
+ "policy": {
+  "version": "1.1.0-staging",
+  "sha256": "7fe65374261809650911ad744cd2d0a02d2d4e548faecf420e2c4d908b850a0b"
+ },
+ "catalogue": {
+  "sharedDataSha256": "abba545e8709f16739f92a0268ab0398a579cdbef95a018a28ec840bbb518919"
+ },
+ "plants": {
+  "acanthus-mollis": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 6,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "achillea-moonshine": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "achillea-terracotta": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "achillea-walther-funcke": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "agastache-blackadder": {
+   "eligible": "no"
+  },
+  "alcea-rosea-halo-white": {
+   "eligible": "no"
+  },
+  "alchemilla-mollis": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 8,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    }
+   ]
+  },
+  "allium-purple-sensation": {
+   "eligible": "no"
+  },
+  "anemone-hadspen": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "anemone-honorine": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "aquilegia-vulgaris-nora-barlow": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "aruncus-dioicus": {
+   "eligible": "no"
+  },
+  "aster-little-carlow": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "aster-monch": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 1,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "astilbe-weisse-gloria": {
+   "eligible": "no"
+  },
+  "astrantia-major": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "bergenia-bressingham-white": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 3,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "betonica-officinalis-hummelo": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "briza-media": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "brunnera-jack-frost": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "average"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    }
+   ]
+  },
+  "calamagrostis-karl-foerster": {
+   "eligible": "no"
+  },
+  "campanula-lactiflora-prichards-variety": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "campanula-persicifolia-alba": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "carex-evergold": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 6,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    }
+   ]
+  },
+  "cenolophium-denudatum": {
+   "eligible": "no"
+  },
+  "centaurea-montana": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "cerastium-tomentosum": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "crocosmia-lucifer": {
+   "eligible": "no"
+  },
+  "delphinium-black-knight": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 1,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "deschampsia-goldtau": {
+   "eligible": "no"
+  },
+  "dianthus-mrs-sinkins": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "digitalis-ferruginea": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 5,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "digitalis-lutea": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 5,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "digitalis-purpurea": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 6,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    }
+   ]
+  },
+  "digitalis-purpurea-alba": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "dryopteris-filix-mas": {
+   "eligible": "no"
+  },
+  "echinacea-powwow-white": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 1,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "echinacea-purpurea": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 3,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "echinacea-white-swan": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 3,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "epimedium-sulphureum": {
+   "eligible": "no"
+  },
+  "erigeron-karvinskianus": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "eryngium-planum": {
+   "eligible": "no"
+  },
+  "eupatorium-atropurpureum": {
+   "eligible": "no"
+  },
+  "euphorbia-fireglow": {
+   "eligible": "no"
+  },
+  "euphorbia-polychroma": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "euphorbia-wulfenii": {
+   "eligible": "no"
+  },
+  "gaura-whirling": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "geranium-macrorrhizum": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 6,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "geranium-nodosum": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 6,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "geranium-phaeum-samobor": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 3,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "geranium-psilostemon": {
+   "eligible": "no"
+  },
+  "geranium-rozanne": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 6,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "geranium-sanguineum-max-frei": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "geum-rivale-leonards-variety": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "geum-totally-tangerine": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "gillenia-trifoliata": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 1,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "average"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "hakonechloa-macra": {
+   "eligible": "no"
+  },
+  "helenium-moerheim": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "helleborus-hybridus": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 5,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    }
+   ]
+  },
+  "hemerocallis-stafford": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "heuchera-palace-purple": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 3,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "hydrangea-incrediball": {
+   "eligible": "no"
+  },
+  "hydrangea-paniculata-little-lime": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 1,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "average"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "hylotelephium-herbstfreude": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "iberis-sempervirens-snowflake": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 1,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "iris-sibirica": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "knautia-macedonica": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "kniphofia-tawny-king": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 1,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "lavandula-hidcote": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 1,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "average"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "leucanthemum-becky": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "linaria-purpurea": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "lupinus-gallery-blue": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "lupinus-the-governor": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "luzula-nivea": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "average"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "lychnis-coronaria": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "malva-sylvestris": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 1,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "molinia-transparent": {
+   "eligible": "no"
+  },
+  "nepeta-walkers-low": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "paeonia-duchesse-de-nemours": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "penstemon-garnet": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "perovskia-blue-spire": {
+   "eligible": "no"
+  },
+  "persicaria-firetail": {
+   "eligible": "no"
+  },
+  "philadelphus-manteau-dhermine": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "phlomis-russeliana": {
+   "eligible": "no"
+  },
+  "phlox-blue-paradise": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "phlox-subulata-emerald-cushion-blue": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "polemonium-caeruleum": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "polystichum-setiferum": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "average"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    }
+   ]
+  },
+  "pulmonaria-blue-ensign": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "average"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    }
+   ]
+  },
+  "rosa-bonica": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "rosa-the-fairy": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "rudbeckia-goldsturm": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "salvia-amistad": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "salvia-caradonna": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 4,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "sanguisorba-red-thunder": {
+   "eligible": "no"
+  },
+  "sarcococca-hookeriana-var-humilis": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 6,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "average"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "scabiosa-butterfly-blue": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "sesleria-autumnalis": {
+   "eligible": "no"
+  },
+  "stachys-byzantina-silver-carpet": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "stipa-gigantea": {
+   "eligible": "no"
+  },
+  "stipa-tenuissima": {
+   "eligible": "no"
+  },
+  "syringa-meyeri-palibin": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "taxus-baccata-topiary": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 6,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "thalictrum-delavayi": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 3,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "verbascum-chaixii-album": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "verbena-bonariensis": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "veronica-longifolia": {
+   "eligible": "conditional",
+   "conditions": {
+    "eligible": 2,
+    "total": 9
+   },
+   "exclusions": [
+    {
+     "light": "full_sun",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_sun",
+     "moisture": "moist"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "part_shade",
+     "moisture": "moist"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "dry"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "average"
+    },
+    {
+     "light": "full_shade",
+     "moisture": "moist"
+    }
+   ]
+  },
+  "veronicastrum-album": {
+   "eligible": "no"
+  }
+ }
+}
