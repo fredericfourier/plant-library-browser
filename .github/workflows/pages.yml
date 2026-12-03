@@ -3,34 +3,59 @@ name: Deploy Plant Library Browser
 on:
   push:
     branches: ["main"]
+  pull_request:
+    paths:
+      - '.github/workflows/pages.yml'
   workflow_dispatch:
 
+# Least privilege: the workflow and the build job (which also runs for pull requests) can only read the
+# repository; only the deploy job, which never runs for pull requests, gets the Pages deployment permissions.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: ${{ github.event_name == 'pull_request' && format('pages-check-{0}', github.ref) || 'pages' }}
   cancel-in-progress: true
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Build complete illustrations ZIP
         run: python3 tools/build_illustrations_zip.py
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
+      # Publish only what the browser loads. Internal tools, docs and the care triage sheet stay in the
+      # repository (which is public) but are not served by the site. The repository is public, so this is not privacy.
+      - name: Assemble site (browser files only)
+        run: |
+          set -euo pipefail
+          mkdir _site
+          cp -r index.html care data assets downloads _site/
+          rm -rf _site/data/care-source
+          find _site -name '__pycache__' -prune -exec rm -rf {} +
+          du -sh _site
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      # Reads the repository's Pages settings, which needs Pages permission, so it runs here rather than in the build job.
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
