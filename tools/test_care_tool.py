@@ -100,6 +100,15 @@ class ExportGate(unittest.TestCase):
         self.assertEqual(sorted(p.name for p in (REPO / 'tools').glob('*export*')), [])
 
 
+# Items removed deliberately by the 2026-12-04 editorial audit (pure "no action needed" statements, one generic staking line, one duplicate).
+REMOVED_BY_AUDIT_2026_12_04 = {
+    'anemone-honorine-c32841', 'aster-little-carlow-f8b9cd', 'brunnera-jack-frost-8033dd', 'cerastium-tomentosum-c92f20',
+    'echinacea-purpurea-18f549', 'gillenia-trifoliata-a83357', 'helleborus-hybridus-fdc695', 'luzula-nivea-2a132e',
+    'malva-sylvestris-0aabe2', 'phlox-subulata-emerald-cushion-blue-a40060', 'rudbeckia-goldsturm-3c009f',
+    'rudbeckia-goldsturm-6922be', 'stachys-byzantina-silver-carpet-0b8cf3', 'thalictrum-delavayi-74ddb8',
+}
+
+
 class Committed(unittest.TestCase):
     def test_committed_file_is_valid(self):
         d = json.loads((REPO / 'data/care.json').read_text())
@@ -117,9 +126,10 @@ class Committed(unittest.TestCase):
             # flagged records are kept, not dropped
             self.assertEqual(sum(1 for v in d['plants'].values() for i in v if i.get('flags')), c['flagged_drafts'])
             self.assertGreater(c['flagged_drafts'], 0)
-            # the committed file still contains every imported id (edits change text, never ids)
+            # the committed file still contains every imported id (edits change text, never ids), except items removed on purpose
+            # by the 2026-12-04 editorial audit; any other missing id is a mistake
             committed = {i['id'] for v in json.loads((REPO / 'data/care.json').read_text())['plants'].values() for i in v}
-            self.assertLessEqual({i['id'] for v in d['plants'].values() for i in v} - committed, set())
+            self.assertLessEqual({i['id'] for v in d['plants'].values() for i in v} - committed, REMOVED_BY_AUDIT_2026_12_04)
         finally:
             T.CARE, T.PLANTS = old; shutil.rmtree(tmp, True)
 
