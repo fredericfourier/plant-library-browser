@@ -106,6 +106,8 @@ REMOVED_BY_AUDIT_2026_12_04 = {
     'echinacea-purpurea-18f549', 'gillenia-trifoliata-a83357', 'helleborus-hybridus-fdc695', 'luzula-nivea-2a132e',
     'malva-sylvestris-0aabe2', 'phlox-subulata-emerald-cushion-blue-a40060', 'rudbeckia-goldsturm-3c009f',
     'rudbeckia-goldsturm-6922be', 'stachys-byzantina-silver-carpet-0b8cf3', 'thalictrum-delavayi-74ddb8',
+    # removed after the source verification of the same day (RHS silent / unsupported inference)
+    'achillea-walther-funcke-1f3ac9', 'alchemilla-mollis-706c15',
 }
 
 

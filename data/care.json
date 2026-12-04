@@ -184,25 +184,6 @@
     "approvedOn": "2026-12-04"
    },
    {
-    "id": "achillea-walther-funcke-1f3ac9",
-    "task": "stake",
-    "months": [],
-    "season": "spring",
-    "text": "May need support; put it in place in spring.",
-    "source": {
-     "label": "secondary source (catalogue admission evidence)",
-     "url": "https://www.gardenersworld.com/plants/achillea-walther-funcke/",
-     "note": "staking: Plants may need staking"
-    },
-    "status": "draft",
-    "flags": [
-     "SECONDARY_SOURCE",
-     "STAKING_CONFLICT_CATALOGUE_FALSE",
-     "CATALOGUE_STAKING_PROVISIONAL",
-     "SEASON_NOT_IN_SOURCE_QUOTE"
-    ]
-   },
-   {
     "id": "achillea-walther-funcke-739d09",
     "task": "divide",
     "months": [],
@@ -230,27 +211,9 @@
      "url": "https://www.rhs.org.uk/plants/774/alchemilla-mollis/details",
      "note": "Pruning: shear off and new foliage will appear"
     },
-    "status": "draft",
-    "flags": [
-     "SEASON_NOT_IN_SOURCE_QUOTE"
-    ]
-   },
-   {
-    "id": "alchemilla-mollis-706c15",
-    "task": "spread_control",
-    "months": [],
-    "season": "summer",
-    "text": "Self-seeds freely: shear before the seed ripens if you do not want seedlings.",
-    "source": {
-     "label": "RHS plant profile",
-     "url": "https://www.rhs.org.uk/plants/774/alchemilla-mollis/details",
-     "note": "Cultivation: Prone to self-seeding"
-    },
-    "status": "draft",
-    "flags": [
-     "SEASON_NOT_IN_SOURCE_QUOTE",
-     "TASK_CHECK"
-    ]
+    "status": "approved",
+    "approvedHash": "eed5b46b6956f9f64e442339036597291aa127b743d225036f8037efc5fe54d8",
+    "approvedOn": "2026-12-04"
    }
   ],
   "anemone-hadspen": [
@@ -399,7 +362,9 @@
      "url": "https://www.rhs.org.uk/plants/340822/symphyotrichum-little-carlow-cordifolium-hybrid/details",
      "note": "Pruning: leave the seedheads and stems in place for wildlife and winter interest"
     },
-    "status": "draft"
+    "status": "approved",
+    "approvedHash": "9da50bb6de2316e13b40290c3009ab0d096b9a4ad9be9fd18686f072d086aa53",
+    "approvedOn": "2026-12-04"
    },
    {
     "id": "aster-little-carlow-2747a1",
@@ -1061,18 +1026,17 @@
     "id": "digitalis-purpurea-f81359",
     "task": "stake",
     "months": [],
-    "season": "spring",
     "text": "In an exposed spot, tie the tall spikes to a cane so they do not snap.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
      "note": "Staking: Plants in exposed sites and tall cultivars with larger blooms benefit from support"
     },
-    "status": "draft",
+    "status": "approved",
+    "approvedHash": "cb671436f3da1576571374c29fae7d9f1249bec56b11fa089dd944b1648e6509",
+    "approvedOn": "2026-12-04",
     "flags": [
-     "STAKING_CONFLICT_CATALOGUE_FALSE",
-     "CATALOGUE_STAKING_PROVISIONAL",
-     "SEASON_NOT_IN_SOURCE_QUOTE"
+     "CATALOGUE_STAKING_PROVISIONAL"
     ]
    },
    {
@@ -1139,18 +1103,17 @@
     "id": "digitalis-purpurea-alba-0082e6",
     "task": "stake",
     "months": [],
-    "season": "spring",
     "text": "In an exposed spot, tie the tall spikes to a cane so they do not snap.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/foxglove/growing-guide",
      "note": "Staking: Plants in exposed sites and tall cultivars with larger blooms benefit from support"
     },
-    "status": "draft",
+    "status": "approved",
+    "approvedHash": "cb671436f3da1576571374c29fae7d9f1249bec56b11fa089dd944b1648e6509",
+    "approvedOn": "2026-12-04",
     "flags": [
-     "STAKING_CONFLICT_CATALOGUE_FALSE",
-     "CATALOGUE_STAKING_PROVISIONAL",
-     "SEASON_NOT_IN_SOURCE_QUOTE"
+     "CATALOGUE_STAKING_PROVISIONAL"
     ]
    },
    {
@@ -1325,13 +1288,15 @@
     "id": "euphorbia-polychroma-cdfc42",
     "task": "precaution",
     "months": [],
-    "text": "The milky sap can bleed from cuts; wear gloves.",
+    "text": "The sap can irritate skin and eyes and is harmful if eaten: wear gloves when handling.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/7053/euphorbia-epithymoides/details",
-     "note": "Propagation: to prevent bleeding"
+     "note": "Safety: IRRITANT to skin/eye; harmful if eaten. Wear gloves and other protective equipment when handling."
     },
-    "status": "draft"
+    "status": "approved",
+    "approvedHash": "855781624dd1cb7abb324d5f8484587f0b7e1f8a56af0be6bdd4939a975b8392",
+    "approvedOn": "2026-12-04"
    }
   ],
   "gaura-whirling": [
@@ -1770,13 +1735,15 @@
     "id": "hemerocallis-stafford-f4f045",
     "task": "stake",
     "months": [],
-    "text": "Does not need staking: its stems are sturdy.",
+    "text": "Does not usually need staking: its flower stems are usually sturdy and upright.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/hemerocallis/growing-guide",
      "note": "Pruning and Training: Hemerocallis do not require training or staking"
     },
-    "status": "draft",
+    "status": "approved",
+    "approvedHash": "22f6d67f9c7b3b0ce53a279c6c3dcdf2ff5040d2c42a68dc5a511befad5870bd",
+    "approvedOn": "2026-12-04",
     "flags": [
      "CATALOGUE_STAKING_PROVISIONAL"
     ]
@@ -2536,9 +2503,7 @@
      "url": "https://www.rhs.org.uk/plants/46091/penstemon-andenken-an-friedrich-hahn/details",
      "note": "Pruning; Pruning and Training: deadhead after flowering to maintain vigour | In April or May, check plants for new shoots at the base or along the stems"
     },
-    "status": "approved",
-    "approvedHash": "c8b79c0105a25d454bfa47e674517dec633869ae367123f84adb53d1c0e58019",
-    "approvedOn": "2026-12-04"
+    "status": "draft"
    },
    {
     "id": "penstemon-garnet-58ff5b",
@@ -2623,12 +2588,12 @@
     "months": [],
     "text": "Stake as it grows taller, especially in an exposed spot.",
     "source": {
-     "label": "secondary source (catalogue admission evidence)",
+     "label": "Gardeners' World plant profile",
      "url": "https://www.gardenersworld.com/plants/phlox-paniculata-blue-paradise/",
      "note": "staking: Stake as they grow taller, particularly in exposed areas"
     },
     "status": "approved",
-    "approvedHash": "d60d223f74a60942aad47c884133ad77e9faecf007f682b111344c7219882c0e",
+    "approvedHash": "f8070aee45c8ac575e76bbe2436337df5a094291864ad2f9093f53ffb0d69077",
     "approvedOn": "2026-12-04",
     "flags": [
      "SECONDARY_SOURCE"
@@ -2749,16 +2714,15 @@
     "task": "prune",
     "months": [],
     "season": "winter",
-    "text": "Remove dead, weak or damaged shoots and reduce strong shoots by about one third.",
+    "text": "In late winter, as growth resumes, remove dead, weak or damaged shoots and reduce strong shoots by about one third.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/roses/ground-cover/pruning-guide",
      "note": "When to prune groundcover roses; Shrub-type groundcover roses: it is beneficial to the plant if you can deadhead after flowering | Reduce strong shoots by about one-third"
     },
-    "status": "draft",
-    "flags": [
-     "SEASON_NOT_IN_SOURCE_QUOTE"
-    ]
+    "status": "approved",
+    "approvedHash": "018da3aa5eae3f726924beb62f9b2cb6c605b9f84e228598773c93136b60f0b6",
+    "approvedOn": "2026-12-04"
    },
    {
     "id": "rosa-bonica-15db63",
@@ -2812,16 +2776,15 @@
     "task": "prune",
     "months": [],
     "season": "winter",
-    "text": "Remove twiggy growth and reduce the main stems by about one third.",
+    "text": "In late winter, as growth resumes, remove twiggy growth and reduce the main stems by about one third to a healthy bud.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/roses/small-bush/pruning-guide",
      "note": "When to prune Patio, Polyantha and Miniature roses; Patio and Polyantha roses: Deadheading is carried out in summer after flowering | the main stems should be reduced by about one third"
     },
-    "status": "draft",
-    "flags": [
-     "SEASON_NOT_IN_SOURCE_QUOTE"
-    ]
+    "status": "approved",
+    "approvedHash": "4d9b2cc133d8b6e447373c3c3f03b118527c69af34e478f00a50747762e05fbe",
+    "approvedOn": "2026-12-04"
    },
    {
     "id": "rosa-the-fairy-994d23",
@@ -3112,6 +3075,21 @@
     "status": "approved",
     "approvedHash": "0c36fe7338487040defb7c879830028376d6205852e38ec1d599e3050018d8c2",
     "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "taxus-baccata-topiary-8c533e",
+    "task": "precaution",
+    "months": [],
+    "text": "Toxic if eaten, including to pets: wear gloves when handling.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/18001/taxus-baccata/details",
+     "note": "Cultivation: TOXIC if eaten. Wear gloves and other protective equipment when handling"
+    },
+    "status": "draft",
+    "flags": [
+     "SAFETY_NOTE"
+    ]
    }
   ],
   "thalictrum-delavayi": [
