@@ -199,6 +199,81 @@
     "approvedOn": "2026-12-04"
    }
   ],
+  "agastache-blackadder": [
+   {
+    "id": "agastache-blackadder-3b91a6",
+    "task": "plant",
+    "months": [],
+    "text": "Needs well-drained soil in full sun; good drainage matters most in winter, as it can suffer in cold, wet winters.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/313009/agastache-blackadder/details",
+     "note": "Cultivation: Grow in well-drained fertile soil in full sun. Excellent drainage is especially important during the winter months. Cross-check: Gardeners' World, Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "31ad77ecc50f6f01aa86591e733db8e2503b1ff4112dea9d34ba8b9d3d960216",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "agastache-blackadder-688bb1",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Prune the flowered stems back in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/313009/agastache-blackadder/details",
+     "note": "Pruning: Prune flowered stems back in spring. RHS also suggests an autumn trim to reduce windrock; Gardeners' World, Missouri Botanical Garden and Brooklyn Botanic Garden advise avoiding autumn pruning, so only the spring step is used"
+    },
+    "status": "approved",
+    "approvedHash": "7c979020c585dc25a84aa19d6b72e31829e7514d54bec30261d36bfe4d02293d",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "alcea-rosea-halo-white": [
+   {
+    "id": "alcea-rosea-halo-white-3d2879",
+    "task": "plant",
+    "months": [],
+    "text": "Thrives in well-drained, moderately fertile soil in full sun.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/315086/alcea-rosea-halo-white-halo-series/details",
+     "note": "Cultivation: Thrives in well-drained, moderately fertile soil in full sun. Cross-check: Missouri Botanical Garden, Gardeners' World"
+    },
+    "status": "approved",
+    "approvedHash": "a97f4ac3bbb105f63f391b53bd2c8691a6811a1ca937ea1a8c0870f0f9447cae",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "alcea-rosea-halo-white-551bb6",
+    "task": "stake",
+    "months": [],
+    "text": "On exposed sites it may need support.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/315086/alcea-rosea-halo-white-halo-series/details",
+     "note": "Cultivation: May need support on exposed sites, see staking perennials. Catalogue requiresStaking is true: consistent"
+    },
+    "status": "approved",
+    "approvedHash": "907a70fc316b686908067a084e10f055cc280d7a73af75f5a3f6d9fc774e457d",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "alcea-rosea-halo-white-73f9ec",
+    "task": "cut_back",
+    "months": [],
+    "text": "Cut back dead foliage after flowering, or pull out and discard, to help limit rust.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/315086/alcea-rosea-halo-white-halo-series/details",
+     "note": "Pruning: Cut back dead foliage after flowering, or pull out and discard. Growing as annuals or biennials can help limit the spread of rust"
+    },
+    "status": "approved",
+    "approvedHash": "242e671aab946140d2b597af7adabf9223ba38cbeaf36d26080f1d06eb7b45c3",
+    "approvedOn": "2026-12-04"
+   }
+  ],
   "alchemilla-mollis": [
    {
     "id": "alchemilla-mollis-83ad16",
@@ -213,6 +288,36 @@
     },
     "status": "approved",
     "approvedHash": "eed5b46b6956f9f64e442339036597291aa127b743d225036f8037efc5fe54d8",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "allium-purple-sensation": [
+   {
+    "id": "allium-purple-sensation-69bb29",
+    "task": "plant",
+    "months": [],
+    "text": "Needs fertile, well-drained soil in full sun; in heavy clay that stays wet in winter, grow it in containers.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/57088/allium-hollandicum-purple-sensation/details/",
+     "note": "Cultivation: Grow in full sun and fertile well-drained soil. It is best to grow in containers where garden soil is heavy clay and prone to saturation over winter"
+    },
+    "status": "approved",
+    "approvedHash": "2dd90edad9500d029eb7cb668d068c9b636263282059b5a22b456e52a39a4394",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "allium-purple-sensation-5c2345",
+    "task": "deadhead",
+    "months": [],
+    "text": "Leave the leaves to die back naturally, then remove the old flower stems and foliage; remove seedheads if you do not want self-sown seedlings.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/57088/allium-hollandicum-purple-sensation/details/",
+     "note": "Pruning: No pruning required, other than to remove old flowered stems and foliage. Cross-check: Gardeners' World and Missouri Botanical Garden (let foliage die back; deadhead to prevent seeding)"
+    },
+    "status": "approved",
+    "approvedHash": "b7433e943a44d8e7a5a6980393f39d7e72d7dc47ad81585fde5daba550756953",
     "approvedOn": "2026-12-04"
    }
   ],
@@ -336,6 +441,22 @@
     "approvedOn": "2026-12-04"
    }
   ],
+  "aruncus-dioicus": [
+   {
+    "id": "aruncus-dioicus-645d23",
+    "task": "plant",
+    "months": [],
+    "text": "Needs moist, fertile soil, in full sun or partial shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/128979/aruncus-dioicus/details",
+     "note": "Cultivation: Grow in moist, fertile soil in full sun or partial shade. Pruning: No pruning required. Cross-check: Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "ca37760ad2b1b471be58c5db559a1345e2119c8d446caea3bc209f87c49ab11f",
+    "approvedOn": "2026-12-04"
+   }
+  ],
   "aster-little-carlow": [
    {
     "id": "aster-little-carlow-34fc3d",
@@ -452,6 +573,34 @@
     "status": "approved",
     "approvedHash": "3a092a750fc781cda1359b012680de4c865c11420303e0deceb2fb639b7b4259",
     "approvedOn": "2026-12-04"
+   }
+  ],
+  "astilbe-weisse-gloria": [
+   {
+    "id": "astilbe-weisse-gloria-38a193",
+    "task": "water",
+    "months": [],
+    "text": "Keep the soil reliably moist in summer: it is drought intolerant and may be damaged in hot sun.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/112765/astilbe-weisse-gloria-(-_arendsii_)/details",
+     "note": "Cultivation: Moist but well-drained or boggy soil in dappled shade or indirect sun, where soil remains moisture-retentive in summer. Drought intolerant, may be damaged in hot sun. Cross-check: Gardeners' World, Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "1fd6f090c27da67a3d46f4a0c1412d29d69e464fa6a7a7369f780d27454d543f",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "astilbe-weisse-gloria-7a4cec",
+    "task": "cut_back",
+    "months": [],
+    "text": "Cut back old foliage and stems before growth begins in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/112765/astilbe-weisse-gloria-(-_arendsii_)/details",
+     "note": "Pruning: Cut back old foliage and stems before growth begins in spring. SOURCES DISAGREE: Gardeners' World and Missouri Botanical Garden advise cutting back after flowering. Kept as a draft for owner decision"
+    },
+    "status": "draft"
    }
   ],
   "astrantia-major": [
@@ -606,6 +755,53 @@
     "approvedOn": "2026-12-04"
    }
   ],
+  "brunnera-jack-frost": [
+   {
+    "id": "brunnera-jack-frost-30da85",
+    "task": "plant",
+    "months": [],
+    "text": "Needs moderately fertile, humus-rich soil that is moist but well-drained, in partial shade or shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/172201/brunnera-macrophylla-jack-frost/details",
+     "note": "Cultivation: Best grown in moderately fertile, humus-rich soil that is moist but well-drained. A cool site in partial shade or shade is preferred. Pruning: No pruning required. Cross-check: Missouri Botanical Garden, Gardeners' World"
+    },
+    "status": "approved",
+    "approvedHash": "e94bd5ff10f9f9263f33244cd2b6e2b4c7b91e83eb7de5bd7788623f95b9cd01",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "calamagrostis-karl-foerster": [
+   {
+    "id": "calamagrostis-karl-foerster-7b6701",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Cut old stems to the ground in early spring, before growth resumes.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/72074/calamagrostis-x-acutiflora-karl-foerster/details",
+     "note": "Pruning: Cut back old stems to the ground in early spring before growth resumes. Cross-check: Missouri Botanical Garden (late winter), Gardeners' World"
+    },
+    "status": "approved",
+    "approvedHash": "75e5379341717a654d599ec6649f34b029cf84d34a9e4d9fa4fefae3417b8126",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "calamagrostis-karl-foerster-ee47a1",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in most moist, humus-rich, well-drained soils, in full sun or partial shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/72074/calamagrostis-x-acutiflora-karl-foerster/details",
+     "note": "Cultivation: Easy to grow in most moist, humus-rich, well-drained fertile soils, but will tolerate all but the poorest soils"
+    },
+    "status": "approved",
+    "approvedHash": "3dc5029c6a7548b6319188b7ed4b6874f46717c01951baa2056b586e4cf6b28a",
+    "approvedOn": "2026-12-04"
+   }
+  ],
   "campanula-lactiflora-prichards-variety": [
    {
     "id": "campanula-lactiflora-prichards-variety-a0659f",
@@ -704,6 +900,36 @@
     "approvedOn": "2026-12-04"
    }
   ],
+  "cenolophium-denudatum": [
+   {
+    "id": "cenolophium-denudatum-320f8a",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in any moist but well-drained soil, in sun or partial shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/42450/i-cenolophium-denudatum-i/details",
+     "note": "Cultivation: Grow in any moist, but well-drained soil in sun or partial shade. Cross-check: Gardeners' World (any reasonable soil, sun or partial shade)"
+    },
+    "status": "approved",
+    "approvedHash": "1b4d187c5a9e93b683d84a86b5a7e2d57e9da492efa2b46ad827808a6695b835",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "cenolophium-denudatum-a9b9b6",
+    "task": "cut_back",
+    "months": [],
+    "text": "Cut back the old foliage at the end of the season.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/42450/i-cenolophium-denudatum-i/details",
+     "note": "Pruning: No pruning required. Cut back foliage at the end of the season. Gardeners' World: tidy last year's foliage in spring, leaving the stems standing over winter; compatible, the end-of-season tidy can wait until spring"
+    },
+    "status": "approved",
+    "approvedHash": "7c629426c25070ba9c6e6ad6ab9958dfaab41a943561eeacf6514788211c8a62",
+    "approvedOn": "2026-12-04"
+   }
+  ],
   "centaurea-montana": [
    {
     "id": "centaurea-montana-559f2d",
@@ -732,6 +958,84 @@
     },
     "status": "approved",
     "approvedHash": "93f794870456a5ac44e9e9f18d116b24367b8550af1b02e9dbf0397e69c5563c",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "cerastium-tomentosum": [
+   {
+    "id": "cerastium-tomentosum-167dc5",
+    "task": "plant",
+    "months": [],
+    "text": "Suits dry, sunny banks and gravel gardens, in well-drained soil and full sun.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/3401/cerastium-tomentosum/details",
+     "note": "Cultivation: Ideal plant for carpeting dry, sunny banks or gravel gardens. Soil moisture: well-drained; position full sun. Cross-check: Missouri Botanical Garden, Gardeners' World (damp, poorly drained soil can cause rot)"
+    },
+    "status": "approved",
+    "approvedHash": "685752d73ae273bb720e4ea0994715f32b6e7c8a62c78522c7d1b6975d835d10",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "cerastium-tomentosum-529806",
+    "task": "spread_control",
+    "months": [],
+    "text": "It spreads fast: cut the flower stems once flowering ends, before seed drops, and remove runners.",
+    "source": {
+     "label": "Gardeners' World plant guide; RHS plant profile",
+     "url": "https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-snow-in-summer/",
+     "note": "Gardeners' World: fast-spreading and potentially invasive; cut flower stems once flowering ends, before seed drops, and remove runners. Cross-check: Missouri Botanical Garden (shear after bloom to prevent self-seeding). RHS: No pruning required (not contradicted: this is spread control)"
+    },
+    "status": "approved",
+    "approvedHash": "82bbba4d6cf68cfda1840423ac2a97de3487459c14b42ce94260cbc39dbef5ec",
+    "approvedOn": "2026-12-04",
+    "flags": [
+     "SECONDARY_SOURCE"
+    ]
+   }
+  ],
+  "crocosmia-lucifer": [
+   {
+    "id": "crocosmia-lucifer-1681ae",
+    "task": "cut_back",
+    "months": [],
+    "text": "Remove dead leaves and flower stems before new growth starts in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/91289/crocosmia-lucifer/details",
+     "note": "Pruning: No pruning required, except the removal of dead leaves and flower stems before new growth starts in spring"
+    },
+    "status": "approved",
+    "approvedHash": "33d1003bde8a12cc46f6828875881ea7da084ceef8b3feb547246c70a09596be",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "crocosmia-lucifer-7f2065",
+    "task": "water",
+    "months": [],
+    "text": "Water in a dry season, as lack of water reduces flowering.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/91289/crocosmia-lucifer/details",
+     "note": "Cultivation: Water if it is a dry season as a lack of water reduces flowering"
+    },
+    "status": "approved",
+    "approvedHash": "df8f4a4cb1081c0494d9589035884f6c08c1f4e6b8159d663a3b8d0a81416053",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "crocosmia-lucifer-3cfcb2",
+    "task": "divide",
+    "months": [],
+    "season": "spring",
+    "text": "Divide congested clumps in early spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/91289/crocosmia-lucifer/details",
+     "note": "Propagation: Propagate by division in early spring when clumps become congested"
+    },
+    "status": "approved",
+    "approvedHash": "6804077d582f22e6c5992d04c4f9ffe58788cfbf850a219ca1d028a5af0d00c2",
     "approvedOn": "2026-12-04"
    }
   ],
@@ -853,6 +1157,37 @@
     },
     "status": "approved",
     "approvedHash": "ac0ef5ce3d2efc5a1b99a225e324d66c2fa5ec2c5017067fa6bc12316509abb7",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "deschampsia-goldtau": [
+   {
+    "id": "deschampsia-goldtau-b6057b",
+    "task": "plant",
+    "months": [],
+    "text": "Grows well in humus-rich soil in full sun or partial shade, and prefers acid conditions.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/114437/deschampsia-cespitosa-goldtau/details/",
+     "note": "Cultivation: Grows well in well-drained to moist but well-drained, humus-rich soils in full sun or partial shade. Prefers acid conditions. Cross-check: Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "5912ba34410f98444069f8a6bc21aef090bfa16764ef9eab924f899a4d420d3f",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "deschampsia-goldtau-3ed77e",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Cut old stems to the ground in early spring, before growth resumes.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/114437/deschampsia-cespitosa-goldtau/details/",
+     "note": "Pruning: Cut back old stems to the ground in early spring before growth resumes. Cross-check: Missouri Botanical Garden (late winter to early spring)"
+    },
+    "status": "approved",
+    "approvedHash": "f52b98d2781da7f48a3df1f1fb08cd21215e8f3348346e9cd8fd1c86ac601c24",
     "approvedOn": "2026-12-04"
    }
   ],
@@ -1131,6 +1466,22 @@
     "approvedOn": "2026-12-04"
    }
   ],
+  "dryopteris-filix-mas": [
+   {
+    "id": "dryopteris-filix-mas-26e867",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in cool, moist, lightly shaded sites; tolerates dry shade, but water regularly in the first season and mulch well.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/114462/i-dryopteris-filix-mas-i/details/",
+     "note": "Cultivation: Easy to grow in most cool, moist, lightly shaded sites and will grow in full sun if given plenty of moisture. Tolerant of dry shade but water regularly in their first season and mulch well. Cross-check: Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "43ac154decb87270af23bef1ec6df6e36514496f0c1c40f583d26cdd3f12a231",
+    "approvedOn": "2026-12-04"
+   }
+  ],
   "echinacea-powwow-white": [
    {
     "id": "echinacea-powwow-white-3a6814",
@@ -1221,6 +1572,37 @@
     "approvedOn": "2026-12-04"
    }
   ],
+  "epimedium-sulphureum": [
+   {
+    "id": "epimedium-sulphureum-9b1b19",
+    "task": "plant",
+    "months": [],
+    "text": "Grows best in fertile, moist but well-drained, humus-rich soil in partial shade, sheltered from cold, dry winds.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://rhs.org.uk/plants/99350/epimedium-x-versicolor-sulphureum/details",
+     "note": "Cultivation: Grow in fertile, moist but well-drained, humus-rich soil in partial shade; shelter from cold, dry winds. Can tolerate full sun, full shade or slightly drier soils"
+    },
+    "status": "approved",
+    "approvedHash": "34545ed050c7d496dbe5a33d63ba281ef8d9ede08867b577d287230f467ec731",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "epimedium-sulphureum-93e424",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "If wanted, shear over the old evergreen leaves in early spring to show off the flowers; in cold gardens this may expose new growth to frost.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://rhs.org.uk/plants/99350/epimedium-x-versicolor-sulphureum/details",
+     "note": "Pruning: No pruning required. Evergreen foliage can be sheared over in early spring to tidy old leaves and show off the flowers, but in cold gardens this may expose new growth to frost damage. Cross-check: Missouri Botanical Garden (late winter), Gardeners' World (spring): optional task"
+    },
+    "status": "approved",
+    "approvedHash": "e80652eb2ad8f724d1e693ce81f02ca9db57c2f79ac86e3bbbfd9bddc3e5750c",
+    "approvedOn": "2026-12-04"
+   }
+  ],
   "erigeron-karvinskianus": [
    {
     "id": "erigeron-karvinskianus-5896ae",
@@ -1250,6 +1632,114 @@
     },
     "status": "approved",
     "approvedHash": "bac358f5517481b8d519a57b7a4bd5f1396dbf5155b50c2600c7c69717c5bdca",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "eryngium-planum": [
+   {
+    "id": "eryngium-planum-50d49c",
+    "task": "plant",
+    "months": [],
+    "text": "Needs dry, well-drained soil in full sun, protected from winter wet.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/75998/eryngium-planum-blaukappe/details",
+     "note": "Cultivation: Grow in dry, well-drained, poor to moderately fertile soil in full sun, with protection from winter wet. Cross-check: Gardeners' World, Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "e8ff25077571f0cb7cc997e16795ae441ec976a02936645a788a3cede8417cfc",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "eupatorium-atropurpureum": [
+   {
+    "id": "eupatorium-atropurpureum-31d572",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in any moist soil, in full sun or partial shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/500739/eutrochium-maculatum-atropurpureum-group/details",
+     "note": "Cultivation: Grow in any moist soil in full sun or partial shade. Cross-check: Missouri Botanical Garden (soil must not dry out)"
+    },
+    "status": "approved",
+    "approvedHash": "8874373e1bbd17d12273548bdcd839ae3f4765ff995e4b038b62e24ced07a6a2",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "eupatorium-atropurpureum-66f676",
+    "task": "cut_back",
+    "months": [],
+    "text": "Cut back old growth at the end of the season, by late winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/500739/eutrochium-maculatum-atropurpureum-group/details",
+     "note": "Pruning: Cut back at the end of the season. Cross-check: Missouri Botanical Garden (cut stems to the ground in late winter)"
+    },
+    "status": "approved",
+    "approvedHash": "0172e80691be870239cfb7cc20a0d1626ce91479945c7d792082dc9ca6032054",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "euphorbia-fireglow": [
+   {
+    "id": "euphorbia-fireglow-329617",
+    "task": "plant",
+    "months": [],
+    "text": "Needs moist, humus-rich soil in light dappled shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/89512/euphorbia-griffithii-fireglow/details",
+     "note": "Cultivation: Grow in moist, humus-rich soil in light dappled shade"
+    },
+    "status": "approved",
+    "approvedHash": "fda9c41fa8eb81c813635a99c7f65294b9fe8587280d98fdb3920b78d78ff64c",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "euphorbia-fireglow-dd21ce",
+    "task": "cut_back",
+    "months": [],
+    "season": "autumn",
+    "text": "Cut the flowered shoots to ground level in late summer or autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/89512/euphorbia-griffithii-fireglow/details",
+     "note": "Pruning: Cut back flowering shoots to ground level in late summer or autumn"
+    },
+    "status": "approved",
+    "approvedHash": "c222d4504c727415b6e436cd88a700f5fc84517ed8331315cfc3fe91b9c6a26a",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "euphorbia-fireglow-1ce970",
+    "task": "precaution",
+    "months": [],
+    "text": "The sap irritates skin and eyes: wear gloves when handling.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/89512/euphorbia-griffithii-fireglow/details",
+     "note": "Safety: IRRITANT to skin/eye; harmful if eaten. Wear gloves and other protective equipment when handling. Cross-check: Gardeners' World, Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "ba27e3a23f47d679712b67d26c99bb18077c173aaae28d1643b1309d67130bb5",
+    "approvedOn": "2026-12-04",
+    "flags": [
+     "SAFETY_NOTE"
+    ]
+   },
+   {
+    "id": "euphorbia-fireglow-f996e3",
+    "task": "spread_control",
+    "months": [],
+    "text": "On light soils it may spread more than you want, so check it regularly.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/89512/euphorbia-griffithii-fireglow/details",
+     "note": "Cultivation: May have the potential to become a nuisance on light soils if not managed well"
+    },
+    "status": "approved",
+    "approvedHash": "969dc2531ef63897d806dbdd5c62f925814f1f95a9bc82750f9d66adbab6a093",
     "approvedOn": "2026-12-04"
    }
   ],
@@ -1297,6 +1787,54 @@
     "status": "approved",
     "approvedHash": "855781624dd1cb7abb324d5f8484587f0b7e1f8a56af0be6bdd4939a975b8392",
     "approvedOn": "2026-12-04"
+   }
+  ],
+  "euphorbia-wulfenii": [
+   {
+    "id": "euphorbia-wulfenii-f57e9a",
+    "task": "plant",
+    "months": [],
+    "text": "Needs well-drained, light soil in full sun.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/99051/euphorbia-characias-subsp-wulfenii/details",
+     "note": "Cultivation: Grow in well-drained, light soil in full sun. Cross-check: Gardeners' World, Missouri Botanical Garden (wet winter soil can be fatal)"
+    },
+    "status": "approved",
+    "approvedHash": "0595a095a5cb657fa99651fb08cf7a5af9581b9d1b6109c86fe303660d998a38",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "euphorbia-wulfenii-4efdd9",
+    "task": "cut_back",
+    "months": [],
+    "season": "autumn",
+    "text": "Cut the flowered shoots to ground level in late summer or autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/99051/euphorbia-characias-subsp-wulfenii/details",
+     "note": "Pruning: Cut back flowering shoots to ground level in late summer or autumn. Cross-check: Gardeners' World (cut flowered stems to the ground, new shoots flower the following year)"
+    },
+    "status": "approved",
+    "approvedHash": "1798bf8548c2678c200f1b28dac403b0308f515f489cba0531f860b1cbc9a119",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "euphorbia-wulfenii-9b718d",
+    "task": "precaution",
+    "months": [],
+    "text": "The sap irritates skin and eyes: wear gloves when handling.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/99051/euphorbia-characias-subsp-wulfenii/details",
+     "note": "Safety: IRRITANT to skin/eye; harmful if eaten. Wear gloves and other protective equipment when handling. Cross-check: Gardeners' World, Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "1d851d3ae7e7f84c9e83c3dad0d68c318230589bd81ef36a13bcb460134000d9",
+    "approvedOn": "2026-12-04",
+    "flags": [
+     "SAFETY_NOTE"
+    ]
    }
   ],
   "gaura-whirling": [
@@ -1452,6 +1990,52 @@
     "approvedOn": "2026-12-04"
    }
   ],
+  "geranium-psilostemon": [
+   {
+    "id": "geranium-psilostemon-2d5bfb",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in any moderately fertile soil that is not waterlogged, in full sun or partial shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/7919/i-geranium-psilostemon-i/details/",
+     "note": "Cultivation: Grow in any, moderately fertile soil apart from waterlogged soils. Full sun or partial shade is best but shade is tolerated. Cross-check: Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "ce54596aa796eb2cdecf83fad23fae0f8c59dd9d34e8bcba06ac12b355d0727e",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "geranium-psilostemon-c440be",
+    "task": "cut_back",
+    "months": [],
+    "text": "Remove flowered stems and old leaves to encourage fresh leaves and flowers.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/7919/i-geranium-psilostemon-i/details/",
+     "note": "Pruning: Remove flowered stems and old leaves to encourage the production of fresh leaves and flowers"
+    },
+    "status": "approved",
+    "approvedHash": "b3238743a8beb013a40001154a8ce67739ef99ffcbc7628caf3c58c60420a7b0",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "geranium-psilostemon-ba789b",
+    "task": "stake",
+    "months": [],
+    "text": "It is a tall species and may need support to stop it flopping.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/7919/i-geranium-psilostemon-i/details/",
+     "note": "Cultivation: Quite a tall species so may need support to prevent it flopping. Catalogue requiresStaking is false: owner decision needed"
+    },
+    "status": "draft",
+    "flags": [
+     "STAKING_CONFLICT_CATALOGUE_FALSE",
+     "CATALOGUE_STAKING_PROVISIONAL"
+    ]
+   }
+  ],
   "geranium-rozanne": [
    {
     "id": "geranium-rozanne-43a88b",
@@ -1603,6 +2187,37 @@
     },
     "status": "approved",
     "approvedHash": "100c15d7e4cdd1ac43f6bf4278f52284271c2c8d5acd3de08c2769f57e151ea8",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "hakonechloa-macra": [
+   {
+    "id": "hakonechloa-macra-6c3d31",
+    "task": "cut_back",
+    "months": [],
+    "season": "winter",
+    "text": "Cut back old flowered stems and dead foliage at the base in late winter.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/33668/hakonechloa-macra/details/",
+     "note": "Pruning: Cut back old, flowered stems and dead foliage at the base in late winter. Cross-check: Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "309fdcb5c90a31841833190b78c5333e4ebe44aa435b9fad01f78c55e949d28c",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "hakonechloa-macra-821e19",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in most moist, humus-rich, well-drained soils, in sun or shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/33668/hakonechloa-macra/details/",
+     "note": "Cultivation: Easy to grow in most moist, humus-rich, well-drained fertile soils in sun or shade"
+    },
+    "status": "approved",
+    "approvedHash": "aca0ec95d2d40917d6866f30e500cc91fb5aae68df925b938ded79eb57eee0b7",
     "approvedOn": "2026-12-04"
    }
   ],
@@ -1853,6 +2468,54 @@
     "status": "approved",
     "approvedHash": "86564fbe32987cad92ebe5d837a599c0936267bd60450a803fca45e5c688b047",
     "approvedOn": "2026-12-04"
+   }
+  ],
+  "hydrangea-incrediball": [
+   {
+    "id": "hydrangea-incrediball-fe6617",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in moist but well-drained soil in partial shade, or in sun if the soil stays reliably moist.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://rhs.org.uk/Plants/305896/Hydrangea-arborescens-Incrediball-Abetwo-(PBR)/Details",
+     "note": "Cultivation: Grow in any moist but well-drained soil in partial shade or grow in sun if soil remains reliably moist. Cross-check: Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "d0342dd48ecf93b1a27e9da59fd6cdd8c46e473eb70359f2b7da039ac11a1a1b",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "hydrangea-incrediball-c0ba68",
+    "task": "prune",
+    "months": [],
+    "season": "spring",
+    "text": "Prune in late winter to early spring, before growth starts: it flowers on new wood, so it can be cut back hard or more lightly.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://rhs.org.uk/Plants/305896/Hydrangea-arborescens-Incrediball-Abetwo-(PBR)/Details",
+     "note": "Pruning: pruning group 1; once established, up to one third of stems can be removed at the base. Cross-check: Missouri Botanical Garden (late winter, to near ground level or lighter), Gardeners' World (wait until early spring)"
+    },
+    "status": "approved",
+    "approvedHash": "e7a9fb293742abf334c99390a3a1c18ecc4007d0100049e7a16bc7190b5b8803",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "hydrangea-incrediball-c29b1d",
+    "task": "precaution",
+    "months": [],
+    "text": "Skin allergen: wear gloves when handling.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://rhs.org.uk/Plants/305896/Hydrangea-arborescens-Incrediball-Abetwo-(PBR)/Details",
+     "note": "Safety: Skin allergen. Wear gloves and other protective equipment when handling. Pets (dogs, cats): Harmful if eaten"
+    },
+    "status": "approved",
+    "approvedHash": "ae58f31290fea7ef7ffd1e29359463afa1e200915d5d2015ae56e31f4ea3c2ae",
+    "approvedOn": "2026-12-04",
+    "flags": [
+     "SAFETY_NOTE"
+    ]
    }
   ],
   "hydrangea-paniculata-little-lime": [
@@ -2384,6 +3047,53 @@
     "approvedOn": "2026-12-04"
    }
   ],
+  "malva-sylvestris": [
+   {
+    "id": "malva-sylvestris-fd31f8",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in full sun in well-drained soil; it self-seeds freely.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/10799/malva-sylvestris/details",
+     "note": "RHS: position full sun, moisture well-drained or moist but well-drained; propagate by seed. Cross-check: Missouri Botanical Garden (medium moisture, well-drained, full sun to part shade; self-seeds in the garden)"
+    },
+    "status": "approved",
+    "approvedHash": "d6f474065940f8f57fca61c20d9acfa0978113a888c2f5c7f2242d80c129919a",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "molinia-transparent": [
+   {
+    "id": "molinia-transparent-23dc8b",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in moderately fertile, moist but well-drained soil, and prefers acidic soil.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/48168/molinia-caerulea-subsp-arundinacea/details/",
+     "note": "Cultivation: Will grow in any moderately fertile, moist but well-drained soil but prefers acidic soil. Cross-check: Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "0198f0eedbb157729debcdd74ed791779ca3014e8b68393cd6f313e351d4e9f4",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "molinia-transparent-bc66b9",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Remove dead foliage and old flowered stems in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/48168/molinia-caerulea-subsp-arundinacea/details/",
+     "note": "Pruning: Remove dead foliage and old flowered stems in spring. Gardeners' World's general grass guide mentions leaving some grasses uncut; the plant-specific pages agree on a spring tidy"
+    },
+    "status": "approved",
+    "approvedHash": "c84c6b68f413958a0e7f3c1e11ca59c238f9e69325d3e7b398b28e789440274d",
+    "approvedOn": "2026-12-04"
+   }
+  ],
   "nepeta-walkers-low": [
    {
     "id": "nepeta-walkers-low-75abd1",
@@ -2535,6 +3245,80 @@
     "approvedOn": "2026-12-04"
    }
   ],
+  "perovskia-blue-spire": [
+   {
+    "id": "perovskia-blue-spire-8b2b6f",
+    "task": "plant",
+    "months": [],
+    "text": "Grows well in poor, well-drained soil in full sun.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/383693/salvia-blue-spire-%28pe%29-perovskia-blue-spire-sage-blue-spire/details",
+     "note": "Cultivation: Grows well in poor but well-drained soils in full sun. Cross-check: Gardeners' World, Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "c3a976f3eef4303ce89f9e4442e6dd51cf400e54b6b4173327b574853d78fa4b",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "perovskia-blue-spire-cd7f74",
+    "task": "prune",
+    "months": [],
+    "season": "spring",
+    "text": "Cut back hard in spring, as new growth begins, to a low framework.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/383693/salvia-blue-spire-%28pe%29-perovskia-blue-spire-sage-blue-spire/details",
+     "note": "Pruning: pruning group 6, cut back hard in early spring. Cross-check: Gardeners' World (hard prune in spring once growth shows, to about 20cm), Missouri Botanical Garden (late winter to early spring)"
+    },
+    "status": "approved",
+    "approvedHash": "bf76990494ea4e5c721a3d2a2b4c9adac251d032f544b40cc81be9c48ae42e78",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "persicaria-firetail": [
+   {
+    "id": "persicaria-firetail-bafdaf",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in any moist soil, in full sun or partial shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/85609/persicaria-amplexicaulis-firetail/details",
+     "note": "Cultivation: Grow in any moist soil in full sun or partial shade. Cross-check: Missouri Botanical Garden, low-maintenance, robust, needs room"
+    },
+    "status": "approved",
+    "approvedHash": "275e08bbf8c1aa24b32928e797ea8ae6d7dd0f274523cf02262bacdea195d63d",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "persicaria-firetail-d7abee",
+    "task": "cut_back",
+    "months": [],
+    "text": "Cut back after flowering.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/85609/persicaria-amplexicaulis-firetail/details",
+     "note": "Pruning: Cut back after flowering. SOURCES DISAGREE on timing: Gardeners' World cuts dead foliage back in late winter or early spring. Kept as a draft for owner decision"
+    },
+    "status": "draft"
+   },
+   {
+    "id": "persicaria-firetail-d992a9",
+    "task": "divide",
+    "months": [],
+    "season": "spring",
+    "text": "Divide in spring or autumn if the clump outgrows its space.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/85609/persicaria-amplexicaulis-firetail/details",
+     "note": "Propagation: Propagate by division in spring or autumn"
+    },
+    "status": "approved",
+    "approvedHash": "9978f81e885b923fd39ff33b25618afec1a0a00328bf16ea0e17df34eb17776a",
+    "approvedOn": "2026-12-04"
+   }
+  ],
   "philadelphus-manteau-dhermine": [
    {
     "id": "philadelphus-manteau-dhermine-1491bd",
@@ -2549,6 +3333,22 @@
     },
     "status": "approved",
     "approvedHash": "1d06c3829694a3b1029da149761582163c56b62e2745ecc85434c8a5c97810df",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "phlomis-russeliana": [
+   {
+    "id": "phlomis-russeliana-ab71cd",
+    "task": "plant",
+    "months": [],
+    "text": "Needs fertile, well-drained soil in full sun; it tolerates partial shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/12705/phlomis-russeliana/details",
+     "note": "Cultivation: Grow in fertile, well-drained soil in full sun; will tolerate partial shade"
+    },
+    "status": "approved",
+    "approvedHash": "587ebc475bb7239ec38a5b4d506ec3b8b65ca5c880f384cd40348d5d0c245de8",
     "approvedOn": "2026-12-04"
    }
   ],
@@ -2594,6 +3394,39 @@
     },
     "status": "approved",
     "approvedHash": "f8070aee45c8ac575e76bbe2436337df5a094291864ad2f9093f53ffb0d69077",
+    "approvedOn": "2026-12-04",
+    "flags": [
+     "SECONDARY_SOURCE"
+    ]
+   }
+  ],
+  "phlox-subulata-emerald-cushion-blue": [
+   {
+    "id": "phlox-subulata-emerald-cushion-blue-fad553",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in fertile, free-draining soil in full sun or light shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/75702/phlox-subulata-emerald-cushion-blue/details",
+     "note": "Cultivation: Grow in fertile, moist soil in full sun or partial shade. Cross-check: Gardeners' World (fertile, free-draining soil, sun or light shade), Missouri Botanical Garden (drainage matters)"
+    },
+    "status": "approved",
+    "approvedHash": "0b7bab5b1bb29335c0cbf1a33ec45c82367280ae665380f0c455c1d421d2f96a",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "phlox-subulata-emerald-cushion-blue-9f11dc",
+    "task": "cut_back",
+    "months": [],
+    "text": "Trim after flowering, if needed, to keep the mat tidy and dense.",
+    "source": {
+     "label": "Gardeners' World plant guide; RHS plant profile",
+     "url": "https://www.gardenersworld.com/how-to/grow-plants/creeping-phlox/",
+     "note": "Gardeners' World: trim after flowering if required. Missouri Botanical Garden: cut stems back by about half after flowering. RHS: No pruning required (not contradicted: optional tidy)"
+    },
+    "status": "approved",
+    "approvedHash": "3390c96c406577eb965b4f3a1829b9b2abd99146801b71a21c1f2ed30203071b",
     "approvedOn": "2026-12-04",
     "flags": [
      "SECONDARY_SOURCE"
@@ -2938,6 +3771,22 @@
     "approvedOn": "2026-12-04"
    }
   ],
+  "sanguisorba-red-thunder": [
+   {
+    "id": "sanguisorba-red-thunder-5fa1f5",
+    "task": "plant",
+    "months": [],
+    "text": "Needs moderately fertile, moist but well-drained soil that does not dry out, in full sun or partial shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/211536/sanguisorba-officinalis-red-thunder/details",
+     "note": "Cultivation: Grow in a moderately fertile, moist but well-drained soil that does not dry out; best in full sun or partial shade. Pruning: No pruning required"
+    },
+    "status": "approved",
+    "approvedHash": "e2c58c039bfbc331b60a2ad56ca8795ed11e66ea5d0b2580fa114a8bb70702b3",
+    "approvedOn": "2026-12-04"
+   }
+  ],
   "sarcococca-hookeriana-var-humilis": [
    {
     "id": "sarcococca-hookeriana-var-humilis-04e24e",
@@ -3000,6 +3849,37 @@
     "approvedOn": "2026-12-04"
    }
   ],
+  "sesleria-autumnalis": [
+   {
+    "id": "sesleria-autumnalis-f0e2ba",
+    "task": "plant",
+    "months": [],
+    "text": "Needs moderately fertile, moist but well-drained soil; it does not tolerate acid soil.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/71003/sesleria-autumnalis/details/",
+     "note": "Cultivation: Grow in a moderately fertile, moist but well-drained soil. Intolerant of acid soil. Cross-check: Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "f786b899558292e034f6fce1c502bc5e9d95e9e000dc2d85216279267e5a6a96",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "sesleria-autumnalis-119007",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Remove dead foliage and old flowered stems in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/71003/sesleria-autumnalis/details/",
+     "note": "Pruning: Remove dead foliage and old flowered stems in spring. Cross-check: Missouri Botanical Garden (late winter to early spring)"
+    },
+    "status": "approved",
+    "approvedHash": "770819dd926ba82802e26fabf734729d487fd8b7674896b4b54f36289eebf16a",
+    "approvedOn": "2026-12-04"
+   }
+  ],
   "stachys-byzantina-silver-carpet": [
    {
     "id": "stachys-byzantina-silver-carpet-67b212",
@@ -3013,6 +3893,82 @@
     },
     "status": "approved",
     "approvedHash": "d6f31775d5cdab7b3d695533af61b6d8658f8c5148bd907dae4ec56525e4de87",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "stipa-gigantea": [
+   {
+    "id": "stipa-gigantea-87be9b",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in medium to light, moderately fertile soil in full sun.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/17802/stipa-gigantea/details",
+     "note": "Cultivation: Grow in medium to light, moderately fertile soil in full sun. Cross-check: Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "f1b8754b9754c337252a9b6600d5146a013f1d35e7a20ff97a61c5f20720d95f",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "stipa-gigantea-db3833",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Remove dead foliage and old flowered stems in spring.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/17802/stipa-gigantea/details",
+     "note": "Pruning: Remove dead foliage and old flowered stems in spring. Cross-check: Missouri Botanical Garden (late winter to early spring)"
+    },
+    "status": "approved",
+    "approvedHash": "cb0865a962ab118934920a44f0f50167692d6d031ed8d972202c16d773d1732a",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "stipa-gigantea-43ca2b",
+    "task": "divide",
+    "months": [],
+    "text": "Divide every few years to maintain vigour.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/17802/stipa-gigantea/details",
+     "note": "Cultivation: Divide every few years to maintain vigour"
+    },
+    "status": "approved",
+    "approvedHash": "42f2cea0634f1f47cd4b5aec717de3b1f1b2c7de5638a3cd324fdc56987c3792",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "stipa-tenuissima": [
+   {
+    "id": "stipa-tenuissima-15142f",
+    "task": "plant",
+    "months": [],
+    "text": "Grows in medium to light, moderately fertile soil in full sun.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/58857/stipa-tenuissima/details/",
+     "note": "Cultivation: Grow in medium to light, moderately fertile soil in full sun. Cross-check: Missouri Botanical Garden"
+    },
+    "status": "approved",
+    "approvedHash": "5bcffa235f5dd79b2b4d1288e4d73cc307b6bb382881bca402161a64bab32c46",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "stipa-tenuissima-0b52f8",
+    "task": "cut_back",
+    "months": [],
+    "season": "spring",
+    "text": "Cut back dead leaves in early spring rather than late autumn.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/58857/stipa-tenuissima/details/",
+     "note": "Pruning: Leaves can be cut back when they die off; rather than doing this in late autumn it's best to wait until early spring. Cross-check: Missouri Botanical Garden (late winter to early spring)"
+    },
+    "status": "approved",
+    "approvedHash": "8f5e6f872bf5be5c0a0c4333cd2e6f0df5e985a85a690558e8256c6d30ad40c1",
     "approvedOn": "2026-12-04"
    }
   ],
@@ -3249,6 +4205,36 @@
     },
     "status": "approved",
     "approvedHash": "3a61222c00759f32bb15d44e759bba17bf6b177686538c326e1ef5b181770c43",
+    "approvedOn": "2026-12-04"
+   }
+  ],
+  "veronicastrum-album": [
+   {
+    "id": "veronicastrum-album-893de9",
+    "task": "plant",
+    "months": [],
+    "text": "Needs moderately fertile, humus-rich, moist soil, in full sun or partial shade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/114022/veronicastrum-virginicum-album/details",
+     "note": "Cultivation: Grow in moderately fertile, humus-rich, moist soil in full sun or partial shade. Cross-check: Gardeners' World, Missouri Botanical Garden (do not let it dry out)"
+    },
+    "status": "approved",
+    "approvedHash": "508c7d1805e34980264e9f5da1f444d116af8bb716fdd9dae6a57c7a8f96e39a",
+    "approvedOn": "2026-12-04"
+   },
+   {
+    "id": "veronicastrum-album-47d2dc",
+    "task": "deadhead",
+    "months": [],
+    "text": "Remove the flower spikes as they fade.",
+    "source": {
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/114022/veronicastrum-virginicum-album/details",
+     "note": "Pruning: Remove flower spikes as they fade. Cross-check: Missouri Botanical Garden (cut after flowering, may re-bloom). The RHS Chelsea chop option is not used (no second source)"
+    },
+    "status": "approved",
+    "approvedHash": "85ff7ebd9aa542ca8bee74ed00696f7434053e3744ea01ea43e26e3c2c384a67",
     "approvedOn": "2026-12-04"
    }
   ]
