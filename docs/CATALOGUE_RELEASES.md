@@ -8,7 +8,7 @@ Plant facts are still exported from the Border Designer E3 catalogue (`data/plan
 
 | Version (tag) | Commit | Published | Description | Records changed | Previous | `plants.json` SHA-256 | Border Designer source file SHA-256 |
 |---|---|---|---|---|---|---|---|
-| `catalogue-1.5.0-candidate` | f615b51 | 2026-12-03 | Baseline: 108 records, E3 catalogue 1.5.0-candidate; the version Preview and Live already pin | baseline | none | `1c8d89d0f65b9ededa30e566cb7fb36468c876be1098cfbf23c55dd12b2f759d` | `1043f2876d872f422036466093b02a2cbe0b68b8c71b9388ee1059aebf818e22` |
+| `catalogue-1.5.0-candidate` | f615b51 | 2026-12-04 | Baseline: 108 records, E3 catalogue 1.5.0-candidate; the version Preview and Live already pin | baseline | none | `1c8d89d0f65b9ededa30e566cb7fb36468c876be1098cfbf23c55dd12b2f759d` | `1043f2876d872f422036466093b02a2cbe0b68b8c71b9388ee1059aebf818e22` |
 
 Tags are never moved or deleted. A withdrawn version keeps its row with "Withdrawn on <date>: <reason>" added to its description.
 
@@ -42,15 +42,44 @@ When the checks pass it creates an annotated tag on exactly that commit, pushes 
 
 To rehearse without publishing, run `python3 tools/publish_catalogue.py --tag <tag> --target <sha> --dry-run` in a checkout (full history; `origin/main` must exist). It performs the same checks and prints the release text.
 
-### Publish the outstanding baseline version
+#### Publishing checklist
 
-The baseline row (`catalogue-1.5.0-candidate`, commit f615b51) is already in the log. Run the workflow with `tag` = `catalogue-1.5.0-candidate` and `target_commit` = `f615b514b6255760a794fae8101d0804bf552407`. It is published as a pre-release.
+Work through this list every time. A successful workflow run is not the end: finish with step 9.
+
+1. Confirm the catalogue export PR has been reviewed and merged into `main`.
+2. Confirm the release-log PR (the new row in the table above) has been reviewed and merged.
+3. Check the version in `data/plants.json` (`catalogue.version`) and the target commit against the release-log row.
+4. Obtain the complete 40-character target commit SHA from the commit page (the log shows only the short form).
+5. Confirm that neither the tag nor a GitHub release for it already exists (**Code > Tags**, **Releases**).
+6. Go to **Actions > Publish catalogue > Run workflow** and select the branch `main`.
+7. Enter the tag (`catalogue-<version>`) and the full target commit SHA.
+8. Inspect the workflow result. If a check fails, stop and report it; do not work around it (see the recovery section below for a tag without a release).
+9. Verify the outcome yourself: the tag exists and points to the intended commit (the tag's commit equals the release-log row's commit), and the GitHub release exists, has the release-log row as its description and the correct pre-release status.
+
+### Baseline publication (completed, historical)
+
+The first publication is **done**. This is a record, not an instruction: do not publish it again, and do not create, move or delete its tag.
+- Tag: `catalogue-1.5.0-candidate` (annotated), created by the Publish catalogue workflow.
+- Target commit: `f615b514b6255760a794fae8101d0804bf552407`.
+- GitHub release: created as a **pre-release** (the version is a candidate).
+- Published: 2026-12-04.
 
 ### If the tag was created but the release was not
 
 The workflow reports this case explicitly (the job fails with "RECOVERY"). The tag is correct: leave it. Do not delete it, move it or re-run the workflow (a re-run refuses, because the tag now exists). Instead open **Releases > Draft a new release**, choose the **existing** tag, paste the table header and the matching log row as the description, tick **pre-release** for a candidate version, and publish. Then confirm the release lists the tag and that the tag's commit equals the log row's commit. If the workflow failed before pushing the tag, nothing exists and it can simply be run again after fixing the reported problem.
 
 Keep catalogue, care, artwork and snapshot changes in separate PRs, so restoring the catalogue can never undo care or artwork work.
+
+## Instructions for AI assistants and coding agents
+
+Any AI assistant or coding agent asked to publish a catalogue must:
+- Read `README.md` and this file (`docs/CATALOGUE_RELEASES.md`) first, and treat this file as the authoritative publishing procedure.
+- Inspect the current repository state (the release log, tags, releases and the open and merged PRs) instead of assuming that values from an earlier conversation or from this file's examples are still valid.
+- Never invent a version, a commit SHA or a checksum. Take each from the repository and compare it with the release-log row.
+- Never create or move tags manually. Use the Publish catalogue workflow, and verify the tag and release afterwards (checklist step 9). The only manual release step is the owner-run recovery described above for a tag that exists without a release.
+- Never adopt a published catalogue into Border Designer automatically. Preview adoption is a separate reviewed Border Designer change, and Live adoption needs explicit owner approval naming Live and the tag.
+- Stop and report any validation failure rather than bypassing or editing the checks.
+- Keep catalogue, care, artwork and snapshot changes in separate PRs, and never touch Railway or Border Designer as part of a publication.
 
 ## How Border Designer adopts a version
 
