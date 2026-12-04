@@ -594,13 +594,15 @@
     "id": "astilbe-weisse-gloria-7a4cec",
     "task": "cut_back",
     "months": [],
-    "text": "Cut back old foliage and stems before growth begins in spring.",
+    "text": "Cut back old foliage and stems in late winter or early spring, before new growth begins; the faded plumes can stay over winter.",
     "source": {
-     "label": "RHS plant profile",
+     "label": "RHS plant profile; Gardeners' World",
      "url": "https://www.rhs.org.uk/plants/112765/astilbe-weisse-gloria-(-_arendsii_)/details",
-     "note": "Pruning: Cut back old foliage and stems before growth begins in spring. SOURCES DISAGREE: Gardeners' World and Missouri Botanical Garden advise cutting back after flowering. Kept as a draft for owner decision"
+     "note": "RHS Pruning: Cut back old foliage and stems before growth begins in spring. Gardeners' World and Missouri Botanical Garden cut back after flowering. Owner (2026-12-04) chose the late winter/early spring wording and leaving plumes over winter; 'late winter' and 'plumes' are not in the RHS text."
     },
-    "status": "draft"
+    "status": "approved",
+    "approvedHash": "f9d5721ff599696b302d627004859414aaa4fbff1a37186b82b2de02e3053861",
+    "approvedOn": "2026-12-04"
    }
   ],
   "astrantia-major": [
@@ -2023,15 +2025,16 @@
     "id": "geranium-psilostemon-ba789b",
     "task": "stake",
     "months": [],
-    "text": "It is a tall species and may need support to stop it flopping.",
+    "text": "Its tall stems may need support to prevent flopping.",
     "source": {
-     "label": "RHS plant profile",
+     "label": "RHS plant profile; Missouri Botanical Garden",
      "url": "https://www.rhs.org.uk/plants/7919/i-geranium-psilostemon-i/details/",
-     "note": "Cultivation: Quite a tall species so may need support to prevent it flopping. Catalogue requiresStaking is false: owner decision needed"
+     "note": "RHS Cultivation: Quite a tall species so may need support to prevent it flopping. Missouri Botanical Garden: tall stems may need staking or other support. Owner (2026-12-04) cleared the catalogue conflict flag; catalogue requiresStaking is unchanged (false)."
     },
-    "status": "draft",
+    "status": "approved",
+    "approvedHash": "0fd56614f0aae9b4d2f823b8792a0d7c512c5a8703aa9b1586e1fb5950b1a6b6",
+    "approvedOn": "2026-12-04",
     "flags": [
-     "STAKING_CONFLICT_CATALOGUE_FALSE",
      "CATALOGUE_STAKING_PROVISIONAL"
     ]
    }
@@ -3295,13 +3298,15 @@
     "id": "persicaria-firetail-d7abee",
     "task": "cut_back",
     "months": [],
-    "text": "Cut back after flowering.",
+    "text": "Cut back after flowering, or leave the stems until late winter or early spring.",
     "source": {
-     "label": "RHS plant profile",
+     "label": "RHS plant profile; Gardeners' World",
      "url": "https://www.rhs.org.uk/plants/85609/persicaria-amplexicaulis-firetail/details",
-     "note": "Pruning: Cut back after flowering. SOURCES DISAGREE on timing: Gardeners' World cuts dead foliage back in late winter or early spring. Kept as a draft for owner decision"
+     "note": "RHS Pruning: Cut back after flowering. Gardeners' World: cut dead foliage back in late winter or early spring, before new growth. Owner (2026-12-04) approved both timings as acceptable."
     },
-    "status": "draft"
+    "status": "approved",
+    "approvedHash": "f42f268579eca433eb0a04ef8f16f8d9dcc6a9d3d83bcf5dbe0fbb298e95dfa5",
+    "approvedOn": "2026-12-04"
    },
    {
     "id": "persicaria-firetail-d992a9",
