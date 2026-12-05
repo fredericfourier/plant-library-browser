@@ -670,14 +670,14 @@
     "task": "other",
     "months": [],
     "season": "winter",
-    "text": "Early flowers can be damaged by frost, and the leaves may die back in a harsh winter, but it regrows in spring.",
+    "text": "Frost can damage the early flowers, but it regrows in spring.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/bergenia/growing-guide",
      "note": "Cultivation; Overwintering: flowers opening in late winter and early spring are susceptible to frost damage; in harsh winters or exposed sites plants may lose some or all of their foliage, but it will regrow in spring"
     },
     "status": "approved",
-    "approvedHash": "20f082d0818584669a7397cb589edbefd5d89fffb9da3603720bd02994ddda8f",
+    "approvedHash": "caab5f8e6c84658344a03915059a35a1d8412b1a8a219494820be4ed43ad056d",
     "approvedOn": "2026-12-05"
    },
    {
@@ -779,14 +779,14 @@
     "task": "cut_back",
     "months": [],
     "season": "spring",
-    "text": "Leave the old stems over winter, then cut them to the ground in early spring before new growth starts.",
+    "text": "In early spring, before new growth starts, cut the old stems right down to the ground.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/72074/calamagrostis-x-acutiflora-karl-foerster/details",
      "note": "Pruning: Cut back old stems to the ground in early spring before growth resumes. Cross-check: Missouri Botanical Garden (late winter), Gardeners' World"
     },
     "status": "approved",
-    "approvedHash": "72ff01c93ae771a57ea80bcb7dc4817e1fe30039cd18ba9f7059b21ac35be6e9",
+    "approvedHash": "2ffb95c43c21394b57a8dba3dd8404c54020c3f0502683dda4132852ea7484a3",
     "approvedOn": "2026-12-05"
    },
    {
@@ -1075,14 +1075,14 @@
     "id": "delphinium-black-knight-30a59f",
     "task": "cut_back",
     "months": [],
-    "text": "Cut faded flower spikes down to ground level to encourage more flowers, and cut away the old leaves once frosts have killed them back.",
+    "text": "Cut faded flower spikes right down to the base, and take all the stems down to the ground at the end of the growing season.",
     "source": {
-     "label": "RHS growing guide; RHS plant profile",
-     "url": "https://www.rhs.org.uk/plants/delphinium/perennial/growing-guide",
-     "note": "Pruning and deadheading; Pruning: Cut down faded flower spikes of perennial delphiniums at ground level | cut stems down to ground level at the end of the growing season"
+     "label": "RHS plant profile",
+     "url": "https://www.rhs.org.uk/plants/101297/delphinium-black-knight-group/details",
+     "note": "Pruning: No pruning required except deadheading; cut stems down to ground level at the end of the growing season"
     },
     "status": "approved",
-    "approvedHash": "ede05bb5eb828907c16502fb01b48c1481e515ace97bf374fab0fb54325fa72d",
+    "approvedHash": "f6c8984e5c29d777c89c14b791ce5f55bb81a11621c975ecdaf691ce766b5234",
     "approvedOn": "2026-12-05"
    },
    {
@@ -1890,14 +1890,14 @@
     "id": "geranium-macrorrhizum-fd0e36",
     "task": "cut_back",
     "months": [],
-    "text": "Once the flowers have faded, cut off the flowered stems and any tired old leaves to encourage fresh growth.",
+    "text": "Cut off the flowered stems and any tired old leaves to make way for fresh growth and flowers.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/97812/geranium-macrorrhizum-ingwersens-variety/details",
      "note": "Pruning: Remove flowered stems and old leaves to encourage the production of fresh leaves and flowers"
     },
     "status": "approved",
-    "approvedHash": "fcf8895911c31cca1a37daa59d1a231b86fe4082998aa7df58e30487de2279e3",
+    "approvedHash": "fec06adcbc5237eb0667910ef5e1a93fc406e21f445d2911d186eb98ab7b6df5",
     "approvedOn": "2026-12-05"
    }
   ],
@@ -1921,14 +1921,14 @@
     "id": "geranium-nodosum-acbf21",
     "task": "cut_back",
     "months": [],
-    "text": "Once the flowers have faded, cut off the flowered stems and any tired old leaves to encourage fresh growth.",
+    "text": "Cut off the flowered stems and any tired old leaves to make way for fresh growth and flowers.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/7900/geranium-nodosum/details",
      "note": "Pruning: Remove flowered stems and old leaves to encourage the production of fresh leaves and flowers"
     },
     "status": "approved",
-    "approvedHash": "9b949b52347183216f2f7d1c83c0f19588676333bf38e0e0e484c0640c19e25d",
+    "approvedHash": "799498d696308d33de8607375d91ae7f3575e9d607a972f3e9aa5ce28e2b8b4d",
     "approvedOn": "2026-12-05"
    },
    {
@@ -1966,14 +1966,14 @@
     "id": "geranium-phaeum-samobor-5d9d73",
     "task": "cut_back",
     "months": [],
-    "text": "Once the flowers have faded, cut off the flowered stems and any tired old leaves to encourage fresh growth.",
+    "text": "Cut off the flowered stems and any tired old leaves to make way for fresh growth and flowers.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/65850/geranium-phaeum-var-phaeum-samobor/details",
      "note": "Pruning: Remove flowered stems and old leaves to encourage the production of fresh leaves and flowers"
     },
     "status": "approved",
-    "approvedHash": "0d379ab2f17d34f9400c3f8047de6e2697f27b67f101872bd353a1c64e2c3dff",
+    "approvedHash": "7c29f77aeac63bf8df3564479537eaa9014620e4358ba3dc4f2ac424acee2a7e",
     "approvedOn": "2026-12-05"
    },
    {
@@ -2011,14 +2011,14 @@
     "id": "geranium-psilostemon-c440be",
     "task": "cut_back",
     "months": [],
-    "text": "Once the flowers have faded, cut off the flowered stems and any tired old leaves to encourage fresh growth.",
+    "text": "Cut off the flowered stems and any tired old leaves to make way for fresh growth and flowers.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/7919/i-geranium-psilostemon-i/details/",
      "note": "Pruning: Remove flowered stems and old leaves to encourage the production of fresh leaves and flowers"
     },
     "status": "approved",
-    "approvedHash": "8c1d66a9367036a547962cb662a5215982dafea1c38382a75db7727345b14f55",
+    "approvedHash": "846147e815b7ec445a9c3cc20c734eb7a4f984e1a30f37f8424a55195380e53b",
     "approvedOn": "2026-12-05"
    },
    {
@@ -2059,14 +2059,14 @@
     "id": "geranium-rozanne-23a061",
     "task": "cut_back",
     "months": [],
-    "text": "Once the flowers have faded, cut off the flowered stems and any tired old leaves to encourage fresh growth.",
+    "text": "Cut off the flowered stems and any tired old leaves to make way for fresh growth and flowers.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/153768/geranium-rozanne-gerwat/details",
      "note": "Pruning: Remove flowered stems and cut back old leaves to encourage the production of fresh leaves and flowers"
     },
     "status": "approved",
-    "approvedHash": "6daeacd9424573755d26a186affcbdc44acee6e8a95baf87dc6507f59836904e",
+    "approvedHash": "138afa390081f2f5e5e233ede195076a5e564aeeeb7d39c6901c37630119061b",
     "approvedOn": "2026-12-05"
    }
   ],
@@ -2090,14 +2090,14 @@
     "id": "geranium-sanguineum-max-frei-8d8c8f",
     "task": "cut_back",
     "months": [],
-    "text": "Once the flowers have faded, cut off the flowered stems and any tired old leaves to encourage fresh growth.",
+    "text": "Cut off the flowered stems and any tired old leaves to make way for fresh growth and flowers.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/85308/geranium-sanguineum-max-frei/details",
      "note": "Pruning: Remove flowered stems and old leaves to encourage the production of fresh leaves and flowers"
     },
     "status": "approved",
-    "approvedHash": "e9cb37692ca78325fec79e73fe3bdc9d92a4345d1a896870a468ac89694e85e2",
+    "approvedHash": "629f052440da695f56e61eacb587df3db5c135546c768cc4d4f3a6e58c44ba23",
     "approvedOn": "2026-12-05"
    }
   ],
@@ -2522,6 +2522,20 @@
    }
   ],
   "hydrangea-paniculata-little-lime": [
+   {
+    "id": "hydrangea-paniculata-little-lime-40a1d5",
+    "task": "plant",
+    "months": [],
+    "text": "Plant it at the same depth it grew in its pot, so the compost is level with the soil around it.",
+    "source": {
+     "label": "RHS growing guide",
+     "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
+     "note": "How to plant: Plant your hydrangea so that the surface of the compost in the pot is level with the surrounding soil"
+    },
+    "status": "approved",
+    "approvedHash": "c804f8089aafa6a6201d95a96af7987fe8859c7819e319ca9f7c816d0f2dbfaa",
+    "approvedOn": "2026-12-05"
+   },
    {
     "id": "hydrangea-paniculata-little-lime-1a181b",
     "task": "water",
@@ -3553,14 +3567,14 @@
     "task": "feed",
     "months": [],
     "season": "spring",
-    "text": "Give it a feed and mulch in late winter or early spring, and a second feed in early summer.",
+    "text": "Give it a feed and mulch from late winter into early spring, and a second feed at the start of summer.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/96430/rosa-bonica-meidomonac-gc/details",
      "note": "Cultivation: apply a balanced fertiliser and mulch in late winter or early spring and a balanced fertiliser again in early summer"
     },
     "status": "approved",
-    "approvedHash": "bde5997592aa90c6f619c8ef4a5f71dfa201637d5f63a6ea156f42644d22f94e",
+    "approvedHash": "feb9305e49f39fbe8cbad415386e0fdde96e8d524101ad661c3d0a3992a92f97",
     "approvedOn": "2026-12-05"
    }
   ],
@@ -3615,14 +3629,14 @@
     "task": "feed",
     "months": [],
     "season": "spring",
-    "text": "Give it a feed and mulch in late winter or early spring, and a second feed in early summer.",
+    "text": "Give it a feed and mulch from late winter into early spring, and a second feed at the start of summer.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/84140/rosa-the-fairy-poly/details",
      "note": "Cultivation: apply a balanced fertiliser and mulch in late winter or early spring and a balanced fertiliser again in early summer"
     },
     "status": "approved",
-    "approvedHash": "31fad9ba64147d785aa24d665be5c81d39767551a10af1ea84b379c03a68af17",
+    "approvedHash": "f047ca0ca84b6dc2105d0c441f55fd79c8e66e2ef2778d3525801b4b2ec7dd8d",
     "approvedOn": "2026-12-05"
    }
   ],
@@ -4112,14 +4126,14 @@
     "id": "verbascum-chaixii-album-a65cc6",
     "task": "stake",
     "months": [],
-    "text": "It grows large in rich soil, so expect to need some support.",
+    "text": "It grows large in rich soil, so it needs support.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/78507/verbascum-chaixii-album/details",
      "note": "Cultivation: In fertile soils, it grows large and needs support"
     },
     "status": "approved",
-    "approvedHash": "29e73a853be158149f6663a288b5063a7d12d5c8d54ce0a7d68cda29b64ef946",
+    "approvedHash": "3aeed6b87dcfb24820db2ebab3525bd1170e286e474be6ff46d7d01835d72ac3",
     "approvedOn": "2026-12-05"
    }
   ],
