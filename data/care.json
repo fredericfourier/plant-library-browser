@@ -235,7 +235,7 @@
     "id": "alcea-rosea-halo-white-3d2879",
     "task": "plant",
     "months": [],
-    "text": "Choose a sunny position with soil that drains freely and contains a moderate amount of organic matter.",
+    "text": "Best in a sunny spot with free-draining, reasonably rich soil.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/315086/alcea-rosea-halo-white-halo-series/details",
@@ -261,7 +261,7 @@
     "id": "alcea-rosea-halo-white-73f9ec",
     "task": "cut_back",
     "months": [],
-    "text": "After flowering, cut back the dead foliage, or pull the plants out and discard them. This helps limit rust.",
+    "text": "After flowering, cut back the dead growth, or pull the plants out and discard them, to keep rust in check.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/315086/alcea-rosea-halo-white-halo-series/details",
@@ -442,7 +442,7 @@
     "id": "aruncus-dioicus-645d23",
     "task": "plant",
     "months": [],
-    "text": "Give it moisture-retentive, fertile ground. It will grow in an open sunny position or with some shade.",
+    "text": "Happy in sun or part shade, as long as the soil is rich and stays moist.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/128979/aruncus-dioicus/details",
@@ -456,7 +456,7 @@
     "id": "aster-little-carlow-34fc3d",
     "task": "water",
     "months": [],
-    "text": "When watering is needed, soak the soil thoroughly and less often instead of giving frequent, shallow drinks.",
+    "text": "Give a good soaking now and then rather than frequent sips.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/aster/growing-guide",
@@ -513,7 +513,7 @@
     "id": "aster-monch-df4584",
     "task": "water",
     "months": [],
-    "text": "When watering is needed, soak the soil thoroughly and less often instead of giving frequent, shallow drinks.",
+    "text": "Give a good soaking now and then rather than frequent sips.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/aster/growing-guide",
@@ -526,7 +526,7 @@
     "task": "cut_back",
     "months": [],
     "season": "autumn",
-    "text": "After the flowers have finished, shorten the stems close to soil level towards the end of autumn.",
+    "text": "Cut the stems back hard, close to the ground, in late autumn.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/93410/aster-%C3%97-frikartii-m%C3%B6nch/details",
@@ -658,7 +658,7 @@
     "task": "other",
     "months": [],
     "season": "winter",
-    "text": "The early flowers can be caught by frost, but fresh growth should appear again when spring arrives.",
+    "text": "Frost can nip the early flowers, but it grows back in spring.",
     "source": {
      "label": "RHS growing guide; RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/48270/bergenia-bressingham-white/details",
@@ -748,7 +748,7 @@
     "id": "brunnera-jack-frost-30da85",
     "task": "plant",
     "months": [],
-    "text": "A cool, shaded position suits it best, with humus-rich soil that holds moisture while still draining freely.",
+    "text": "Suits a cool spot in part or full shade, in rich soil that holds moisture and drains well.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/172201/brunnera-macrophylla-jack-frost/details",
@@ -763,7 +763,7 @@
     "task": "cut_back",
     "months": [],
     "season": "spring",
-    "text": "Leave the ornamental stems through winter, then clear them away at ground level before fresh growth begins in spring.",
+    "text": "Leave the stems standing over winter for structure, then cut them to the ground in early spring before new growth starts.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/72074/calamagrostis-x-acutiflora-karl-foerster/details",
@@ -889,7 +889,7 @@
     "id": "cenolophium-denudatum-320f8a",
     "task": "plant",
     "months": [],
-    "text": "Plant it in ground that retains some moisture without becoming waterlogged; full sun and partial shade are both suitable.",
+    "text": "Grows in sun or part shade, in moist soil that doesn't sit wet.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/42450/i-cenolophium-denudatum-i/details",
@@ -901,7 +901,7 @@
     "id": "cenolophium-denudatum-a9b9b6",
     "task": "cut_back",
     "months": [],
-    "text": "Clear away the previous season's foliage once growth has finished. If convenient, this tidy-up can wait until early spring.",
+    "text": "Cut back the old foliage once the season is over; it can wait until early spring if you like the look of the stems in winter.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/42450/i-cenolophium-denudatum-i/details",
@@ -960,7 +960,7 @@
     "id": "cerastium-tomentosum-529806",
     "task": "spread_control",
     "months": [],
-    "text": "Keep this vigorous spreader within bounds by removing runners and cutting off flower stems before they have a chance to set seed.",
+    "text": "A fast spreader: pull out runners, and cut off the flower stems after flowering, before it sets seed.",
     "source": {
      "label": "Gardeners' World plant guide; RHS plant profile",
      "url": "https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-snow-in-summer/",
@@ -977,7 +977,7 @@
     "id": "crocosmia-lucifer-1681ae",
     "task": "cut_back",
     "months": [],
-    "text": "Before the new shoots emerge in spring, remove any dead leaves and spent flower stems.",
+    "text": "In spring, before new shoots appear, clear away dead leaves and old flower stems.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/91289/crocosmia-lucifer/details",
@@ -989,7 +989,7 @@
     "id": "crocosmia-lucifer-7f2065",
     "task": "water",
     "months": [],
-    "text": "During a dry spell, give it a thorough watering; a lack of moisture can mean fewer flowers.",
+    "text": "Water in dry weather; too little water means fewer flowers.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/91289/crocosmia-lucifer/details",
@@ -1047,7 +1047,7 @@
     "id": "delphinium-black-knight-30a59f",
     "task": "cut_back",
     "months": [],
-    "text": "Remove each finished flower spike down to the base. At the end of the growing season, clear away the remaining stems too.",
+    "text": "Cut each flower spike to the base once it has faded, and cut the remaining stems down at the end of the growing season.",
     "source": {
      "label": "RHS growing guide; RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/delphinium/perennial/growing-guide",
@@ -1091,7 +1091,7 @@
     "id": "delphinium-black-knight-7b912c",
     "task": "winter_protection",
     "months": [],
-    "text": "For reliable winter survival, give it a sunny position where excess water can drain away freely.",
+    "text": "Survives winter well in a sunny spot with free-draining soil.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/delphinium/perennial/growing-guide",
@@ -1135,7 +1135,7 @@
     "id": "deschampsia-goldtau-b6057b",
     "task": "plant",
     "months": [],
-    "text": "It prefers humus-rich, acidic soil, in full sun or partial shade.",
+    "text": "Prefers acidic, humus-rich soil, in full sun or part shade.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/114437/deschampsia-cespitosa-goldtau/details/",
@@ -1148,7 +1148,7 @@
     "task": "cut_back",
     "months": [],
     "season": "spring",
-    "text": "In early spring, remove the previous year's stems at ground level before the new growth gets underway.",
+    "text": "Tidy it in early spring by cutting last year's stems to the ground before new growth starts.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/114437/deschampsia-cespitosa-goldtau/details/",
@@ -1437,7 +1437,7 @@
     "id": "dryopteris-filix-mas-26e867",
     "task": "plant",
     "months": [],
-    "text": "Choose a cool, damp spot with light shade. It can manage in dry shade, but during its first season water it regularly and keep the soil mulched.",
+    "text": "Likes cool, damp, lightly shaded places. It copes with dry shade, but water it regularly in its first year and mulch well.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/114462/i-dryopteris-filix-mas-i/details/",
@@ -1541,7 +1541,7 @@
     "id": "epimedium-sulphureum-9b1b19",
     "task": "plant",
     "months": [],
-    "text": "Plant in fertile, moisture-retentive soil that drains well, ideally in partial shade and away from cold, drying winds.",
+    "text": "Prefers rich, humus-filled soil that holds moisture yet drains well, in part shade and out of cold, drying winds.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://rhs.org.uk/plants/99350/epimedium-x-versicolor-sulphureum/details",
@@ -1602,7 +1602,7 @@
     "id": "eryngium-planum-50d49c",
     "task": "plant",
     "months": [],
-    "text": "Give it a sunny site with lean, free-draining soil, and make sure winter rain does not leave the roots sitting wet.",
+    "text": "Thrives in full sun on poor to moderately fertile, free-draining soil; keep winter wet away from the roots.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/75998/eryngium-planum-blaukappe/details",
@@ -1616,7 +1616,7 @@
     "id": "eupatorium-atropurpureum-31d572",
     "task": "plant",
     "months": [],
-    "text": "Choose a position where the soil stays moist; it will grow in full sun or with some shade.",
+    "text": "Needs soil that stays moist; suits full sun or part shade.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/500739/eutrochium-maculatum-atropurpureum-group/details",
@@ -1657,7 +1657,7 @@
     "task": "cut_back",
     "months": [],
     "season": "autumn",
-    "text": "Once the display has finished, remove the spent flowering shoots at ground level in late summer or autumn.",
+    "text": "In late summer or autumn, cut shoots that have flowered right down to the ground.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/89512/euphorbia-griffithii-fireglow/details",
@@ -1748,7 +1748,7 @@
     "id": "euphorbia-wulfenii-f57e9a",
     "task": "plant",
     "months": [],
-    "text": "A sunny position with light soil and good drainage is the best choice.",
+    "text": "Prefers full sun and light, well-drained soil.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/99051/euphorbia-characias-subsp-wulfenii/details",
@@ -1761,7 +1761,7 @@
     "task": "cut_back",
     "months": [],
     "season": "autumn",
-    "text": "After flowering, cut each spent shoot back to the base during late summer or autumn.",
+    "text": "In late summer or autumn, cut shoots that have flowered right down to the ground.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/99051/euphorbia-characias-subsp-wulfenii/details",
@@ -1838,7 +1838,7 @@
     "id": "geranium-macrorrhizum-fd0e36",
     "task": "deadhead",
     "months": [],
-    "text": "Once the flowers have passed, remove the spent stems and older leaves to make way for a fresh flush of growth.",
+    "text": "Once flowers fade, cut off the flowered stems and any tired old leaves to encourage a fresh flush of growth.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/97812/geranium-macrorrhizum-ingwersens-variety/details",
@@ -1867,7 +1867,7 @@
     "id": "geranium-nodosum-acbf21",
     "task": "deadhead",
     "months": [],
-    "text": "Once the flowers have passed, remove the spent stems and older leaves to make way for a fresh flush of growth.",
+    "text": "Once flowers fade, cut off the flowered stems and any tired old leaves to encourage a fresh flush of growth.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/7900/geranium-nodosum/details",
@@ -1910,7 +1910,7 @@
     "id": "geranium-phaeum-samobor-5d9d73",
     "task": "deadhead",
     "months": [],
-    "text": "Once the flowers have passed, remove the spent stems and older leaves to make way for a fresh flush of growth.",
+    "text": "Once flowers fade, cut off the flowered stems and any tired old leaves to encourage a fresh flush of growth.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/65850/geranium-phaeum-var-phaeum-samobor/details",
@@ -1953,7 +1953,7 @@
     "id": "geranium-psilostemon-c440be",
     "task": "cut_back",
     "months": [],
-    "text": "After the main display, clear away the old flower stems and tired leaves so new foliage and blooms can develop.",
+    "text": "Once the main flush is over, cut off the flowered stems and any worn-out leaves to make room for fresh growth.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/7919/i-geranium-psilostemon-i/details/",
@@ -1999,7 +1999,7 @@
     "id": "geranium-rozanne-23a061",
     "task": "cut_back",
     "months": [],
-    "text": "After the main display, clear away the old flower stems and tired leaves so new foliage and blooms can develop.",
+    "text": "Once the main flush is over, cut off the flowered stems and any worn-out leaves to make room for fresh growth.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/153768/geranium-rozanne-gerwat/details",
@@ -2028,7 +2028,7 @@
     "id": "geranium-sanguineum-max-frei-8d8c8f",
     "task": "deadhead",
     "months": [],
-    "text": "Once the flowers have passed, remove the spent stems and older leaves to make way for a fresh flush of growth.",
+    "text": "Once flowers fade, cut off the flowered stems and any tired old leaves to encourage a fresh flush of growth.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/85308/geranium-sanguineum-max-frei/details",
@@ -2135,7 +2135,7 @@
     "task": "cut_back",
     "months": [],
     "season": "winter",
-    "text": "Towards the end of winter, cut away last year's stems and dead leaves close to the base.",
+    "text": "In late winter, cut off last year's flowered stems and dead leaves at the base.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/33668/hakonechloa-macra/details/",
@@ -2147,7 +2147,7 @@
     "id": "hakonechloa-macra-821e19",
     "task": "plant",
     "months": [],
-    "text": "It is adaptable to sun or shade, provided the soil is humus-rich, stays reasonably moist and drains well.",
+    "text": "Easy in sun or shade, in humus-rich soil that is moist but drains well.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/33668/hakonechloa-macra/details/",
@@ -2224,7 +2224,7 @@
     "task": "cut_back",
     "months": [],
     "season": "winter",
-    "text": "As the flowers begin to show, remove any leaves that are old, damaged or looking past their best.",
+    "text": "As the flowers open, trim off old, damaged or tatty leaves.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/124882/helleborus-%C3%97-hybridus/details",
@@ -2406,7 +2406,7 @@
     "id": "hydrangea-incrediball-fe6617",
     "task": "plant",
     "months": [],
-    "text": "Keep the soil moist but free-draining. Partial shade is suitable, while a sunnier position works if the ground does not dry out.",
+    "text": "Best in moist, free-draining soil in part shade; in more sun, make sure it never dries out.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://rhs.org.uk/Plants/305896/Hydrangea-arborescens-Incrediball-Abetwo-(PBR)/Details",
@@ -2452,7 +2452,7 @@
     "id": "hydrangea-paniculata-little-lime-40a1d5",
     "task": "plant",
     "months": [],
-    "text": "When planting, set the rootball so the compost line in the pot matches the level of the surrounding bed.",
+    "text": "Plant it at the same depth it grew in its pot, so the compost is level with the soil around it.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/hydrangea/shrubby/growing-guide",
@@ -2867,7 +2867,7 @@
     "id": "lupinus-gallery-blue-66f8ea",
     "task": "winter_protection",
     "months": [],
-    "text": "It is generally winter-hardy when grown in a sunny spot with soil that drains freely.",
+    "text": "Winter-hardy in a sunny spot with free-draining soil.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/lupins/growing-guide",
@@ -2927,7 +2927,7 @@
     "id": "lupinus-the-governor-d21dde",
     "task": "winter_protection",
     "months": [],
-    "text": "It is generally winter-hardy when grown in a sunny spot with soil that drains freely.",
+    "text": "Winter-hardy in a sunny spot with free-draining soil.",
     "source": {
      "label": "RHS growing guide",
      "url": "https://www.rhs.org.uk/plants/lupins/growing-guide",
@@ -2989,7 +2989,7 @@
     "id": "molinia-transparent-23dc8b",
     "task": "plant",
     "months": [],
-    "text": "It favours acidic ground, but will also grow in moderately fertile soil that remains moist without becoming waterlogged.",
+    "text": "Grows in moist, reasonably fertile soil that isn't waterlogged, and does best if the soil is acidic.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/48168/molinia-caerulea-subsp-arundinacea/details/",
@@ -3002,7 +3002,7 @@
     "task": "cut_back",
     "months": [],
     "season": "spring",
-    "text": "At the start of spring, clear away the old foliage and spent flower stems to make room for the new season's growth.",
+    "text": "In spring, cut off the dead foliage and old flowering stems to let new growth through.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/48168/molinia-caerulea-subsp-arundinacea/details/",
@@ -3167,7 +3167,7 @@
     "id": "perovskia-blue-spire-8b2b6f",
     "task": "plant",
     "months": [],
-    "text": "It performs well in poorer soils, as long as they are free-draining and the position receives plenty of sun.",
+    "text": "Thrives in full sun on poor, free-draining soil.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/383693/salvia-blue-spire-%28pe%29-perovskia-blue-spire-sage-blue-spire/details",
@@ -3196,7 +3196,7 @@
     "id": "persicaria-firetail-bafdaf",
     "task": "plant",
     "months": [],
-    "text": "Choose a spot where the ground stays moist; it is happy in either full sun or partial shade.",
+    "text": "Grows in sun or part shade, provided the soil stays moist.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/85609/persicaria-amplexicaulis-firetail/details",
@@ -3287,7 +3287,7 @@
     "task": "cut_back",
     "months": [],
     "season": "autumn",
-    "text": "Once the growing season is over, remove the stems down to the crown in late autumn.",
+    "text": "Once the season is over, cut the stems down to the base in late autumn.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/50575/phlox-paniculata-blue-paradise/details",
@@ -3351,7 +3351,7 @@
     "id": "polemonium-caeruleum-b6d1bf",
     "task": "prune",
     "months": [],
-    "text": "When the season is finished, cut away the remaining foliage at soil level.",
+    "text": "When the season ends, cut the foliage back to soil level.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/13380/polemonium-caeruleum/details",
@@ -3473,7 +3473,7 @@
     "task": "feed",
     "months": [],
     "season": "spring",
-    "text": "Apply a feed and mulch towards the end of winter or early in spring, then give the rose another feed in early summer.",
+    "text": "Give it a feed and mulch in late winter or early spring, and a second feed in early summer.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/96430/rosa-bonica-meidomonac-gc/details",
@@ -3533,7 +3533,7 @@
     "task": "feed",
     "months": [],
     "season": "spring",
-    "text": "Apply a feed and mulch towards the end of winter or early in spring, then give the rose another feed in early summer.",
+    "text": "Give it a feed and mulch in late winter or early spring, and a second feed in early summer.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/84140/rosa-the-fairy-poly/details",
@@ -3606,7 +3606,7 @@
     "id": "salvia-amistad-4d2eb7",
     "task": "deadhead",
     "months": [],
-    "text": "As individual flower spikes fade, remove them to encourage further blooms.",
+    "text": "Snip off flower spikes as they fade to keep it flowering.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/307058/salvia-amistad/details",
@@ -3681,7 +3681,7 @@
     "id": "sanguisorba-red-thunder-5fa1f5",
     "task": "plant",
     "months": [],
-    "text": "Plant it in fertile soil that holds moisture but still drains freely; it will suit either sun or partial shade.",
+    "text": "Likes reasonably fertile soil that never dries out, in full sun or part shade.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/211536/sanguisorba-officinalis-red-thunder/details",
@@ -3772,7 +3772,7 @@
     "task": "cut_back",
     "months": [],
     "season": "spring",
-    "text": "In spring, clear away the old foliage and spent flower stems so the fresh growth can come through.",
+    "text": "In spring, cut off the dead foliage and old flowering stems to let new growth through.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/71003/sesleria-autumnalis/details/",
@@ -3815,7 +3815,7 @@
     "task": "cut_back",
     "months": [],
     "season": "spring",
-    "text": "In spring, clear away the old foliage and spent flower stems so the fresh growth can come through.",
+    "text": "In spring, cut off the dead foliage and old flowering stems to let new growth through.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/17802/stipa-gigantea/details",
@@ -3931,11 +3931,11 @@
     "id": "taxus-baccata-topiary-8c533e",
     "task": "precaution",
     "months": [],
-    "text": "Toxic if eaten, including to pets: wear gloves when handling.",
+    "text": "Safety: yew is highly poisonous if eaten, to people and animals. Wear gloves when handling or clipping it.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/18001/taxus-baccata/details",
-     "note": "Cultivation: TOXIC if eaten. Wear gloves and other protective equipment when handling"
+     "note": "Cultivation: TOXIC if eaten; TOXIC to pets if eaten. Wear gloves and other protective equipment when handling. Owner request 2026-12-05: label as a separate safety note, wording 'highly poisonous' to people and animals"
     },
     "status": "draft",
     "flags": [
@@ -4102,7 +4102,7 @@
     "id": "veronicastrum-album-893de9",
     "task": "plant",
     "months": [],
-    "text": "Give it fertile, humus-enriched soil that stays moist without becoming waterlogged; it will grow in sun or partial shade.",
+    "text": "Prefers rich, humus-filled soil that doesn't dry out, in full sun or part shade.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/114022/veronicastrum-virginicum-album/details",
