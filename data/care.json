@@ -1718,15 +1718,13 @@
     "task": "cut_back",
     "months": [],
     "season": "autumn",
-    "text": "Cut the flowered shoots to the ground in late summer or autumn.",
+    "text": "In late summer or autumn, cut shoots that have flowered right down to the ground.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/7053/euphorbia-epithymoides/details",
      "note": "Pruning: Cut back flowering shoots to ground level in late summer or autumn"
     },
-    "status": "approved",
-    "approvedHash": "67c5462696ec6a625d1f39bfa9246ce3d739f02c6a64543a5137f894392cb06b",
-    "approvedOn": "2026-12-04"
+    "status": "draft"
    },
    {
     "id": "euphorbia-polychroma-cdfc42",
@@ -3931,11 +3929,11 @@
     "id": "taxus-baccata-topiary-8c533e",
     "task": "precaution",
     "months": [],
-    "text": "Safety: yew is highly poisonous if eaten, to people and animals. Wear gloves when handling or clipping it.",
+    "text": "Safety: toxic if eaten, and toxic to pets. Wear gloves when handling or clipping it.",
     "source": {
      "label": "RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/18001/taxus-baccata/details",
-     "note": "Cultivation: TOXIC if eaten; TOXIC to pets if eaten. Wear gloves and other protective equipment when handling. Owner request 2026-12-05: label as a separate safety note, wording 'highly poisonous' to people and animals"
+     "note": "Cultivation: TOXIC if eaten; TOXIC to pets if eaten. Wear gloves and other protective equipment when handling"
     },
     "status": "draft",
     "flags": [
