@@ -108,6 +108,8 @@ REMOVED_BY_AUDIT_2026_12_04 = {
     'rudbeckia-goldsturm-6922be', 'stachys-byzantina-silver-carpet-0b8cf3', 'thalictrum-delavayi-74ddb8',
     # removed after the source verification of the same day (RHS silent / unsupported inference)
     'achillea-walther-funcke-1f3ac9', 'alchemilla-mollis-706c15',
+    # removed by the 2026-12-05 final source audit (generic planting-depth advice, not plant care)
+    'hydrangea-paniculata-little-lime-40a1d5',
 }
 
 
