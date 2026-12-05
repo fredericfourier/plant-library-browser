@@ -3935,10 +3935,12 @@
      "url": "https://www.rhs.org.uk/plants/18001/taxus-baccata/details",
      "note": "Cultivation: TOXIC if eaten; TOXIC to pets if eaten. Wear gloves and other protective equipment when handling"
     },
-    "status": "draft",
+    "status": "approved",
     "flags": [
      "SAFETY_NOTE"
-    ]
+    ],
+    "approvedHash": "5598d6cf97e06a55b59f7efd154ffe123332d7303b80bbb8674221dde3d20f8b",
+    "approvedOn": "2026-12-05"
    }
   ],
   "thalictrum-delavayi": [
