@@ -2244,15 +2244,16 @@
     "task": "stake",
     "months": [],
     "season": "spring",
-    "text": "Support the stems for the best display: put it in place in spring.",
+    "text": "It looks best with some support; put supports in place in spring.",
     "source": {
      "label": "RHS growing guide; RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/89456/helenium-moerheim-beauty/details",
      "note": "Cultivation; When to stake perennials: Provide support for best results | Plant supports should be ideally inserted in spring"
     },
-    "status": "draft",
+    "status": "approved",
+    "approvedHash": "5b376a3619a110c5c23b1c951b4d2a9e95bbd03c9c516b5706c4cfeb8550024e",
+    "approvedOn": "2026-12-05",
     "flags": [
-     "STAKING_CONFLICT_CATALOGUE_FALSE",
      "CATALOGUE_STAKING_PROVISIONAL"
     ]
    }
@@ -2681,19 +2682,17 @@
     "id": "knautia-macedonica-b82394",
     "task": "stake",
     "months": [],
-    "season": "spring",
-    "text": "It tends to sprawl and may need support; put it in place in spring.",
+    "text": "It tends to sprawl and may need support: put twiggy sticks in before the flowers appear.",
     "source": {
-     "label": "secondary source (catalogue admission evidence)",
-     "url": "https://www.gardenersworld.com/plants/knautia-macedonica/",
-     "note": "staking: It may need staking as it has a tendency to sprawl"
+     "label": "RHS Plants (nursery guidance)",
+     "url": "https://www.rhsplants.co.uk/plants/_/knautia-macedonica/classid.3113/",
+     "note": "supported with twiggy pea sticks, since it has a tendency to sprawl; stakes well before the flowers appear. RHS plant profile is silent; earlier source Gardeners' World: may need staking as it has a tendency to sprawl"
     },
-    "status": "draft",
+    "status": "approved",
+    "approvedHash": "039e5f63f22ca662d11aa6001251e72689f9a8bea5631446fa992e78106e848d",
+    "approvedOn": "2026-12-05",
     "flags": [
-     "SECONDARY_SOURCE",
-     "STAKING_CONFLICT_CATALOGUE_FALSE",
-     "CATALOGUE_STAKING_PROVISIONAL",
-     "SEASON_NOT_IN_SOURCE_QUOTE"
+     "CATALOGUE_STAKING_PROVISIONAL"
     ]
    }
   ],
@@ -3163,15 +3162,16 @@
     "task": "stake",
     "months": [],
     "season": "spring",
-    "text": "The heavy flowers may need support: put a frame in place in spring.",
+    "text": "It may need support: put it in place in spring.",
     "source": {
      "label": "RHS growing guide; RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/96414/paeonia-lactiflora-duchesse-de-nemours/details",
      "note": "Cultivation; When to stake perennials: May need support | Plant supports should be ideally inserted in spring"
     },
-    "status": "draft",
+    "status": "approved",
+    "approvedHash": "d3c498cb1b671d46ef07bf8c6b1980c3b23e9cef48aa5bcfd241f048d8b9c88c",
+    "approvedOn": "2026-12-05",
     "flags": [
-     "STAKING_CONFLICT_CATALOGUE_FALSE",
      "CATALOGUE_STAKING_PROVISIONAL"
     ]
    }
@@ -3210,13 +3210,15 @@
     "task": "cut_back",
     "months": [],
     "season": "spring",
-    "text": "In April or May, check for new shoots at the base or along the stems and cut back to just above them.",
+    "text": "Wait until April or May, then look for fresh shoots low down on the plant and cut the old stems back to just above the lowest ones.",
     "source": {
      "label": "RHS growing guide; RHS plant profile",
      "url": "https://www.rhs.org.uk/plants/46091/penstemon-andenken-an-friedrich-hahn/details",
      "note": "Pruning; Pruning and Training: deadhead after flowering to maintain vigour | In April or May, check plants for new shoots at the base or along the stems"
     },
-    "status": "draft"
+    "status": "approved",
+    "approvedHash": "5857c12b799bf43722c6b4cc9475f0c85b346835acc4683340c827abff87b971",
+    "approvedOn": "2026-12-05"
    },
    {
     "id": "penstemon-garnet-58ff5b",
