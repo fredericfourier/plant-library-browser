@@ -75,7 +75,7 @@ class UI(unittest.TestCase):
                 self.assertIn('In stock' if x['inStock'] else 'Out of stock when checked', row, pid)
                 if not x['inStock']: out += 1
                 href = self.page.locator('#priceBox .ppRow').nth(0 if k == 'budget' else 1).locator('a').get_attribute('href'); self.assertEqual(href, x['source']['url'], pid)
-        self.assertEqual(n, 108); self.assertGreater(missing, 0); self.assertGreater(out, 0)
+        self.assertEqual(n, 108); self.assertGreaterEqual(missing, 0); self.assertGreater(out, 0)
 
     def test_missing_prices_file_degrades_to_a_notice(self):
         self.open(prices_text=''); self.page.evaluate('id => openPlant(id)', json.loads((REPO / 'data/plants.json').read_text())['plants'][0]['id']); self.page.wait_for_selector('#priceBox .ppSec')

@@ -962,12 +962,32 @@
    }
   },
   "digitalis-purpurea": {
-   "established": null,
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Jacksons Nurseries",
+     "url": "https://www.jacksonsnurseries.co.uk/digitalis-purpurea.html"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "LOWER CONFIDENCE: price and stock taken from a search result. SPECIES-LEVEL PROXY for 'Pam's Choice'. Tortworth GBP 8.00 (out of stock), Jekka's GBP 10.50 (collection only)."
+   },
    "flags": [
-    "NO RELIABLE PRICE FOUND"
+    "LOWER CONFIDENCE: Jacksons prices from a search result, not opened directly",
+    "SPECIES-LEVEL PROXY: priced as plain Digitalis purpurea; no cultivar-specific price for the catalogue's 'Pam's Choice' was verified"
    ],
-   "notes": "Not listed (or only as other cultivars) at the sources checked.",
-   "budget": null
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 6.99,
+    "source": {
+     "label": "Jacksons Nurseries",
+     "url": "https://www.jacksonsnurseries.co.uk/digitalis-purpurea.html"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "LOWER CONFIDENCE: price and stock taken from a search result (shop blocked page loading). SPECIES-LEVEL PROXY for the catalogue's 'Pam's Choice'. Crocus/RHS Plants species 9cm GBP 8.99 in stock."
+   }
   },
   "aruncus-dioicus": {
    "established": {
@@ -1198,12 +1218,31 @@
    }
   },
   "helleborus-hybridus": {
-   "established": null,
+   "established": {
+    "size": "2L",
+    "priceGbp": 18.0,
+    "source": {
+     "label": "Burford Garden Co.",
+     "url": "https://www.burford.co.uk/collections/hellebores/products/helleborus-x-hybridus-strawberry-moon-2-3l"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "CULTIVAR PROXY: priced as H. x hybridus 'Strawberry Moon' (2L); a named hybrid standing in for the generic species, not an exact match. Corroborated: Coolings 'SP Conny' 2L GBP 17.99 (out of stock)."
+   },
    "flags": [
-    "NO RELIABLE PRICE FOUND"
+    "CULTIVAR PROXY (higher-budget): 'Strawberry Moon' stands in for Helleborus x hybridus, not an exact cultivar match"
    ],
-   "notes": "Not listed (or only as other cultivars) at the sources checked.",
-   "budget": null
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Crocus",
+     "url": "https://www.crocus.co.uk/plants/_/helleborus--hybridus/classid.2917/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "List price; GBP 7.99 promotion ignored. Corroborated: Claire Austin 9cm GBP 7.50 in stock."
+   }
   },
   "epimedium-sulphureum": {
    "established": {
@@ -1841,12 +1880,31 @@
    }
   },
   "alcea-rosea-halo-white": {
-   "established": null,
+   "established": {
+    "size": "1L",
+    "priceGbp": 6.99,
+    "source": {
+     "label": "The Boma Garden Centre",
+     "url": "https://www.bomagardencentre.co.uk/outdoor-plants/seasonal-plants/spring-bedding/alcea"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found. Boma page did not show stock; Cowells 1L GBP 6.99 listed in stock (search result). Serves both budget and higher-budget; no genuine larger retail size of 'Halo White' found."
+   },
    "flags": [
-    "NO RELIABLE PRICE FOUND"
+    "ONE SIZE ONLY (budget = established)"
    ],
-   "notes": "Not listed (or only as other cultivars) at the sources checked.",
-   "budget": null
+   "budget": {
+    "size": "1L",
+    "priceGbp": 6.99,
+    "source": {
+     "label": "The Boma Garden Centre",
+     "url": "https://www.bomagardencentre.co.uk/outdoor-plants/seasonal-plants/spring-bedding/alcea"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found. Boma page did not show stock; Cowells 1L GBP 6.99 listed in stock (search result). Serves both budget and higher-budget; no genuine larger retail size of 'Halo White' found."
+   }
   },
   "lupinus-the-governor": {
    "established": {
@@ -2086,12 +2144,31 @@
    }
   },
   "malva-sylvestris": {
-   "established": null,
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.5,
+    "source": {
+     "label": "Enchanted Gardens Kent",
+     "url": "https://www.enchantedgardenskent.co.uk/product/malva-sylvestris-2-litre-pot/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "LOWER CONFIDENCE: single retail listing, price and stock (7 listed) taken from a search result because the shop blocked page loading. Jekka's lists GBP 12.50 (collection only)."
+   },
    "flags": [
-    "NO RELIABLE PRICE FOUND"
+    "LOWER CONFIDENCE (higher-budget): single source, not opened directly"
    ],
-   "notes": "Not listed (or only as other cultivars) at the sources checked.",
-   "budget": null
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.5,
+    "source": {
+     "label": "Naturescape",
+     "url": "https://www.naturescape.co.uk/product/common-mallow/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Corroborated: Celtic Wildflowers 9cm GBP 4.50 (sold out)."
+   }
   },
   "veronica-longifolia": {
    "established": {
@@ -2533,20 +2610,56 @@
    }
   },
   "iberis-sempervirens-snowflake": {
-   "established": null,
+   "established": {
+    "size": "9cm",
+    "priceGbp": 4.0,
+    "source": {
+     "label": "Pottertons",
+     "url": "https://www.pottertons.co.uk/shop/alpines-and-plants/iberis/iberis-sempervirens-snowflake"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Price from a search result (page not loadable); dispatched year-round. Farmer Gracy 9cm regular GBP 7.90 (sold out, GBP 3.95 offer). Only size found; no genuine larger retail size of 'Snowflake' found. Serves both tiers."
+   },
    "flags": [
-    "NO RELIABLE PRICE FOUND"
+    "ONE SIZE ONLY (budget = established)"
    ],
-   "notes": "Not listed (or only as other cultivars) at the sources checked.",
-   "budget": null
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.0,
+    "source": {
+     "label": "Pottertons",
+     "url": "https://www.pottertons.co.uk/shop/alpines-and-plants/iberis/iberis-sempervirens-snowflake"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Price from a search result (page not loadable); dispatched year-round. Farmer Gracy 9cm regular GBP 7.90 (sold out, GBP 3.95 offer). Only size found; no genuine larger retail size of 'Snowflake' found. Serves both tiers."
+   }
   },
   "briza-media": {
-   "established": null,
-   "flags": [
-    "NO RELIABLE PRICE FOUND"
-   ],
-   "notes": "Not listed (or only as other cultivars) at the sources checked.",
-   "budget": null
+   "established": {
+    "size": "2L",
+    "priceGbp": 12.99,
+    "source": {
+     "label": "Knoll Gardens",
+     "url": "https://www.knollgardens.co.uk/product/briza-media/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Out of stock when checked 2026-12-06; restock expected (advertised retail price kept as indicative). Soto Gardens lists GBP 15."
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 6.95,
+    "source": {
+     "label": "Perfect Plantings",
+     "url": "https://www.perfectplantings.co.uk/store/Briza-media-p493941780"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Regular price; GBP 3.48 sale ignored. Also seen: Plantsman's Preference GBP 5.50, Crocus GBP 9.99."
+   }
   },
   "luzula-nivea": {
    "established": {
@@ -2659,12 +2772,29 @@
    }
   },
   "hydrangea-incrediball": {
-   "established": null,
-   "flags": [
-    "NO RELIABLE PRICE FOUND"
-   ],
-   "notes": "Not listed (or only as other cultivars) at the sources checked.",
-   "budget": null
+   "established": {
+    "size": "5L",
+    "priceGbp": 35.0,
+    "source": {
+     "label": "Ornamental Trees",
+     "url": "https://ornamental-trees.co.uk/products/hydrangea-arborescens-strong-annabelle"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock, despatch 1-3 weeks. Corroborated: Cowells 5L list GBP 34.99 (search result; page disabled when checked)."
+   },
+   "flags": [],
+   "budget": {
+    "size": "3L",
+    "priceGbp": 27.0,
+    "source": {
+     "label": "Burford Garden Co.",
+     "url": "https://www.burford.co.uk/products/hydrangea-strong-annabelle-3l-1"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Corroborated: Cowells 3L GBP 24.99 in stock."
+   }
   },
   "astilbe-weisse-gloria": {
    "established": {
