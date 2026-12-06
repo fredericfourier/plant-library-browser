@@ -17,7 +17,7 @@ class Real(unittest.TestCase):
         self.assertEqual(T.check(PRICES, PLANTS), []); self.assertEqual(len(PRICES['plants']), len(PLANTS['plants']))
 
     def test_both_scenarios_and_missing_are_explained(self):
-        n = sum(1 for e in PRICES['plants'].values() if not e['budget'] and not e['established']); self.assertGreater(n, 0)
+        n = sum(1 for e in PRICES['plants'].values() if not e['budget'] and not e['established']); self.assertGreaterEqual(n, 0)  # all 108 priced since 2026-12-06 (7 added); any future unpriced plant must still be flagged
         for pid, e in PRICES['plants'].items():
             if not e['budget'] and not e['established']: self.assertTrue(e['flags'], pid)
 
