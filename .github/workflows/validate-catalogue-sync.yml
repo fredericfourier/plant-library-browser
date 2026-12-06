@@ -10,6 +10,7 @@ on:
       - 'tools/**'
       - 'index.html'
       - 'care/**'
+      - 'prices/**'
       - 'docs/PLANT_CARE.md'
       - '.github/workflows/validate-catalogue-sync.yml'
   push:
@@ -45,6 +46,10 @@ jobs:
           python3 tools/engine_snapshot.py check
           python3 tools/test_care_tool.py
           python3 tools/test_engine_snapshot.py
+      - name: Plant prices (single source for the Plant Browser and Border Designer)
+        run: |
+          python3 tools/prices_tool.py check
+          python3 tools/test_prices_tool.py
       - name: Approvals are permanent for unchanged WebP bytes (ledger append-only, no revocation by tools)
         run: |
           git fetch origin main --depth=1 || true

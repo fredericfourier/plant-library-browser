@@ -1,0 +1,2697 @@
+{
+ "schema": "plant-prices/1",
+ "updated": "2026-12-06",
+ "basis": "UK retail price in GBP for ONE plant, as advertised by the named nursery on the checked date, excluding delivery. Two purchasing scenarios, chosen per plant (data keys in brackets): Economical (budget) = the smallest reasonably economical, horticulturally suitable size a customer can really buy (9cm pot, young pot-grown plant, bare root); Higher-budget (established) = a somewhat larger, more developed plant at an ordinary retail size (typically 2-3 L), a head start and never a mature or specimen plant. A plant sold in only one size carries the same entry in both. inStock records the listing status on the checked date; a temporarily out-of-stock listing is kept as an indicative price. Discontinued, unverified or implausible listings are never used (flags). A plant with no reliable price has null entries and a flag. Border Designer pins an exact copy of this file.",
+ "status": "Indicative prices. Methodology approved by the owner 2026-12-06; researched 2026-12-06. Change only by reviewed pull request.",
+ "plants": {
+  "salvia-caradonna": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/salvia-nemerosa-caradonna/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Salvia nemerosa ‘Caradonna’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/salvia-nemerosa-caradonna/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "salvia-amistad": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/salvia-amistad-2/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Salvia ‘Amistad’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/salvia-amistad-2/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "geranium-rozanne": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 18.75,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.geranium-rozanne/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking (add to basket active). Used because the Farmyard Nurseries listing was out of stock."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Geranium ‘Rozanne’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 5.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/geranium-rozanne/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "geranium-macrorrhizum": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/geranium-macrorrhizum-ingwersens-variety/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Geranium macrorrhizum ‘Ingwersens Variety’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/geranium-macrorrhizum-ingwersens-variety/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "nepeta-walkers-low": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/nepeta-walkers-low/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Nepeta ‘Walkers Low’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/nepeta-walkers-low/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "geum-totally-tangerine": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/geum-totally-tangerine/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Geum ‘Totally Tangerine’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/geum-totally-tangerine/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "knautia-macedonica": {
+   "established": {
+    "size": "1.5L",
+    "priceGbp": 7.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/knautia-macedonica/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "1.5 L is the nearest size to 2-3 L that this source lists Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "ESTABLISHED SIZE IS 1.5L, NOT 2-3L"
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/knautia-macedonica"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "verbena-bonariensis": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/verbena-bonariensis-2/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/verbena-bonariensis-2/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "echinacea-purpurea": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/echinacea-purpurea/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/echinacea-purpurea/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "echinacea-white-swan": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/echinacea-purpurea-white-swan-2/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Echinacea purpurea ‘White Swan’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/echinacea-purpurea-white-swan"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "achillea-terracotta": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/achillea-terracotta/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Achillea ‘Terracotta’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/achillea-terracotta/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "achillea-moonshine": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/achillea-moonshine/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Achillea ‘Moonshine’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/achillea-moonshine/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "astrantia-major": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/astrantia-major-roma/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Astrantia major ‘Roma’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 5.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/astrantia-major-roma/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "rudbeckia-goldsturm": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/rudbeckia-fulgida-var-sullivantii-goldsturm/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Rudbeckia fulgida var. sullivantii ‘Goldsturm’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/rudbeckia-fulgida-var-sullivantii-goldsturm/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "helenium-moerheim": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/helenium-moerheim-beauty/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Helenium ‘Moerheim Beauty’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/helenium-moerheim-beauty/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "persicaria-firetail": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 7.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/persicaria-amplexicaule-firetail/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Persicaria amplexicaule ‘Firetail’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 7.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/persicaria-amplexicaule-firetail/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "anemone-honorine": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 18.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.anemone-honorine-jobert/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking (add to basket active). Used because the Farmyard Nurseries listing was out of stock."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Anemone hybrida ‘Honorine Jobert’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.anemone-honorine-jobert/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking (add to basket active). Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "anemone-hadspen": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/anemone-hupehensis-hadspen-abundance/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Anemone hupehensis ‘Hadspen Abundance’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/anemone-hupehensis-hadspen-abundance/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "hylotelephium-herbstfreude": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/sedum-herbstfreude/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Sedum ‘Herbstfreude’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/sedum-herbstfreude/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "agastache-blackadder": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/agastache-blackadder/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Agastache ‘Blackadder’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/agastache-blackadder/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Only size found at the sources checked, so it serves both budget and established. Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "gaura-whirling": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/gaura-whirling-butterflies/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Gaura ‘Whirling Butterflies’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/gaura-whirling-butterflies/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "eryngium-planum": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/eryngium-planum-blaukappe-2/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Eryngium planum ‘Blaukappe’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/eryngium-planum-blaukappe-2/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "perovskia-blue-spire": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/perovskia-blue-spire/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Perovskia ‘Blue Spire’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/perovskia-blue-spire/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "lavandula-hidcote": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/lavandula-angustifolia-hidcote/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Lavandula angustifolia ‘Hidcote’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/lavandula-angustifolia-hidcote/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "thalictrum-delavayi": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/thalictrum-delavayi/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 8.2,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/thalictrum-delavayi"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "sanguisorba-red-thunder": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/sanguisorba-officinalis-red-thunder/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Sanguisorba officinalis ‘Red Thunder’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/sanguisorba-officinalis-red-thunder/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "veronicastrum-album": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/veronicastrum-virginicum-album/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Veronicastrum virginicum ‘Album’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/veronicastrum-virginicum-album"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "eupatorium-atropurpureum": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/eupatorium-maculatum-atropurpureum/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Eupatorium maculatum ‘Atropurpureum’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/eupatorium-maculatum-atropurpureum/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "leucanthemum-becky": {
+   "established": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/leucanthemum-becky?taxon_id=6"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/leucanthemum-becky?taxon_id=6"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "hemerocallis-stafford": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/hemerocallis-stafford/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Hemerocallis ‘Stafford’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/hemerocallis-stafford/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "crocosmia-lucifer": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/crocosmia-lucifer/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Crocosmia ‘Lucifer’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/crocosmia-lucifer"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "aster-little-carlow": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/aster-cordifolius-little-carlow/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Aster cordifolius ‘Little Carlow’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/aster-cordifolius-little-carlow/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "aster-monch": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/aster-frikartii-monch/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Aster frikartii ‘Monch’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/aster-frikartii-monch/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "penstemon-garnet": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 19.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/plants/_/penstemon-andenken-an-friedrich-hahn/classid.2000017163/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/plants/_/penstemon-andenken-an-friedrich-hahn/classid.2000017163/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "erigeron-karvinskianus": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/erigeron-karvinskianus/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/erigeron-karvinskianus"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "iris-sibirica": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 24.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.iris-sibirica-silver-edge/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 24.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.iris-sibirica-silver-edge/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "allium-purple-sensation": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 7.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/allium-aflatunense-purple-sensation/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Allium aflatunense ‘Purple Sensation’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/allium-aflatunense-purple-sensation/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "digitalis-purpurea": {
+   "established": null,
+   "flags": [
+    "NO RELIABLE PRICE FOUND"
+   ],
+   "notes": "Not listed (or only as other cultivars) at the sources checked.",
+   "budget": null
+  },
+  "aruncus-dioicus": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/aruncus-dioicus/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/aruncus-dioicus"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "phlomis-russeliana": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/phlomis-russeliana/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/phlomis-russeliana/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "cenolophium-denudatum": {
+   "established": {
+    "size": "9cm",
+    "priceGbp": 8.2,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/cenolophium-denudatum"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established. In stock at checking."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 8.2,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/cenolophium-denudatum"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "euphorbia-wulfenii": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Hedges Direct",
+     "url": "https://www.hedgesdirect.co.uk/euphorbia-characias-wulfenii-2l"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Hedges Direct",
+     "url": "https://www.hedgesdirect.co.uk/euphorbia-characias-wulfenii-2l"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "euphorbia-polychroma": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/euphorbia-epithymoides/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.euphorbia-epithymoides/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking (add to basket active). Used because the Farmyard Nurseries listing was out of stock. Sold as Euphorbia epithymoides (same plant)."
+   }
+  },
+  "alchemilla-mollis": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/alchemilla-mollis/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/alchemilla-mollis/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "heuchera-palace-purple": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 7.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/heuchera-palace-purple/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Heuchera ‘Palace Purple’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/heuchera-palace-purple/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "brunnera-jack-frost": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/brunnera-macrophylla-jack-frost/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Brunnera macrophylla ‘Jack Frost’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 8.2,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/brunnera-macrophylla-jack-frost"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "pulmonaria-blue-ensign": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/pulmonaria-blue-ensign/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Pulmonaria ‘Blue Ensign’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/pulmonaria-blue-ensign/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "helleborus-hybridus": {
+   "established": null,
+   "flags": [
+    "NO RELIABLE PRICE FOUND"
+   ],
+   "notes": "Not listed (or only as other cultivars) at the sources checked.",
+   "budget": null
+  },
+  "epimedium-sulphureum": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/epimedium-versicolor-sulphureum/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Epimedium versicolor ‘Sulphureum’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/epimedium-versicolor-sulphureum/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "stipa-gigantea": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/stipa-gigantea/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/stipa-gigantea"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "stipa-tenuissima": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Hedges Direct",
+     "url": "https://www.hedgesdirect.co.uk/stipa-tenuissima-pony-tails-grass-2l-pot"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: sold as Stipa tenuissima 'Pony Tails' (same plant as Nassella tenuissima)",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Hedges Direct",
+     "url": "https://www.hedgesdirect.co.uk/stipa-tenuissima-pony-tails-grass-2l-pot"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "calamagrostis-karl-foerster": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/calamagrostis-x-acutiflora-karl-foerster/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Calamagrostis x acutiflora ‘Karl Foerster’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/calamagrostis-x-acutiflora-karl-foerster/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "molinia-transparent": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/molinia-caerulea-ssp-arundinacea-transparent/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Molinia caerulea ssp arundinacea ‘Transparent’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/molinia-caerulea-ssp-arundinacea-transparent/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Only size found at the sources checked, so it serves both budget and established. Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "deschampsia-goldtau": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/deschampsia-cespitosa-golden-dew-goldtau/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Deschampsia cespitosa ‘Golden Dew’ (Goldtau)\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/deschampsia-cespitosa-golden-dew-goldtau/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "sesleria-autumnalis": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/sesleria-autumnalis/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/sesleria-autumnalis/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "hakonechloa-macra": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/hakonechloa-macra/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/hakonechloa-macra/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Only size found at the sources checked, so it serves both budget and established. Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "carex-evergold": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/carex-hachijoensis-evergold/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Carex hachijoensis ‘Evergold’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/carex-hachijoensis-evergold/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "dryopteris-filix-mas": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 7.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/dryopteris-filix-mas/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 7.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/dryopteris-filix-mas/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Only size found at the sources checked, so it serves both budget and established. Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "polystichum-setiferum": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/polystichum-setiferum/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/polystichum-setiferum"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "kniphofia-tawny-king": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/kniphofia-tawny-king/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Kniphofia ‘Tawny King’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.9,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/kniphofia-tawny-king"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "digitalis-ferruginea": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/digitalis-ferruginea-gelber-herold/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Digitalis ferruginea ‘Gelber Herold’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/digitalis-ferruginea-gelber-herold/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "euphorbia-fireglow": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/euphorbia-griffithii-fireglow/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Euphorbia griffithii ‘Fireglow’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 5.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/euphorbia-griffithii-fireglow/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "geranium-psilostemon": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/geranium-psilostemon/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 8.1,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/geranium-psilostemon"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "achillea-walther-funcke": {
+   "established": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/achillea-walther-funcke"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Same price as the economical entry: the only larger-size price found (2L Farmyard Nurseries £6.99, out of stock) is below this in-stock small-plant price, so the higher-budget scenario is not allowed to cost less than the economical one."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Achillea ‘Walther Funcke’\"",
+    "HIGHER-BUDGET = ECONOMICAL PRICE (larger size found only at a lower out-of-stock price)"
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/achillea-walther-funcke"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "taxus-baccata-topiary": {
+   "established": {
+    "size": "pot-grown 60-90cm",
+    "priceGbp": 18.99,
+    "source": {
+     "label": "Hedges Direct",
+     "url": "https://www.hedgesdirect.co.uk/english-yew-hedging-taxus-baccata"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Larger, more developed young English yew, an ordinary retail size, clipped to shape over the next few years. Not a formed ball: a 60cm clipped ball (£240, Grasslands) is a specimen and is not used."
+   },
+   "flags": [
+    "BOTH SCENARIOS ARE YOUNG PLANTS, NOT A FORMED BALL"
+   ],
+   "budget": {
+    "size": "pot-grown 20-40cm young plant",
+    "priceGbp": 6.99,
+    "source": {
+     "label": "Hedges Direct",
+     "url": "https://www.hedgesdirect.co.uk/english-yew-hedging-taxus-baccata"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Young English yew (Taxus baccata), to be clipped into a ball over several years. Yew is slow-growing."
+   },
+   "notes": "Reference only, not used: formed 60cm yew ball £240 (Grasslands, sale price, regular £293.50)."
+  },
+  "rosa-bonica": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/rose-bonica/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Rose ‘Bonica’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/rose-bonica/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "philadelphus-manteau-dhermine": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/philadelphus-manteau-dhermine/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Philadelphus ‘Manteau d’Hermine’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/philadelphus-manteau-dhermine/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "phlox-blue-paradise": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 17.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.phlox-blue-paradise/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Unavailable at checking; orderable from spring 2027 Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown).",
+    "availability": "Orderable from spring 2027 (RHS Plants); out of stock now"
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/phlox-paniculata-blue-paradise"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "paeonia-duchesse-de-nemours": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/paeonia-duchess-de-nemours/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Paeonia ‘Duchess de Nemours’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/paeonia-duchess-de-nemours/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  },
+  "echinacea-powwow-white": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 7.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/echinacea-purpurea-pow-wow-white/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Echinacea purpurea ‘Pow Wow White’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/echinacea-purpurea-pow-wow-white/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "digitalis-purpurea-alba": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 5.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/digitalis-purpurea-alba/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Digitalis purpurea ‘Alba’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.75,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/digitalis-purpurea-alba/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "delphinium-black-knight": {
+   "established": {
+    "size": "9cm",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.delphinium-black-knight/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   },
+   "flags": [
+    "NAME CHECK: listed as Delphinium 'Black Knight Group'",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.delphinium-black-knight/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "alcea-rosea-halo-white": {
+   "established": null,
+   "flags": [
+    "NO RELIABLE PRICE FOUND"
+   ],
+   "notes": "Not listed (or only as other cultivars) at the sources checked.",
+   "budget": null
+  },
+  "lupinus-the-governor": {
+   "established": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/lupinus-the-governor"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established. In stock at checking."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/lupinus-the-governor"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "lupinus-gallery-blue": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 7.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/lupin-gallery-blue/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Lupin ‘Gallery Blue’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/lupinus-gallery-blue"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "hydrangea-paniculata-little-lime": {
+   "established": {
+    "size": "3L",
+    "priceGbp": 21.95,
+    "source": {
+     "label": "Horticulture.co.uk",
+     "url": "https://horticulture.co.uk/products/hydrangea-pan-little-lime"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Sold out at checking; price shown Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "3L",
+    "priceGbp": 21.95,
+    "source": {
+     "label": "Horticulture.co.uk",
+     "url": "https://horticulture.co.uk/products/hydrangea-pan-little-lime"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Sold out at checking; price shown Only size found at the sources checked, so it serves both budget and established. Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "syringa-meyeri-palibin": {
+   "established": {
+    "size": "3L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/syringa-meyeri-palibin/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Syringa meyeri ‘Palibin’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "3L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/syringa-meyeri-palibin/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Only size found at the sources checked, so it serves both budget and established. Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "centaurea-montana": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/centaurea-montana/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/centaurea-montana/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "lychnis-coronaria": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/lychnis-coronaria/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Lychnis coronaria\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/lychnis-coronaria/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "polemonium-caeruleum": {
+   "established": {
+    "size": "9cm",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.polemonium-caeruleum/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.polemonium-caeruleum/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "linaria-purpurea": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 6.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/linaria-purpurea/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 6.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/linaria-purpurea/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Only size found at the sources checked, so it serves both budget and established. Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "cerastium-tomentosum": {
+   "established": {
+    "size": "1.5L",
+    "priceGbp": 6.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/cerastium-tomentosum/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "1.5 L is the nearest size to 2-3 L that this source lists Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "ESTABLISHED SIZE IS 1.5L, NOT 2-3L"
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/cerastium-tomentosum/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "malva-sylvestris": {
+   "established": null,
+   "flags": [
+    "NO RELIABLE PRICE FOUND"
+   ],
+   "notes": "Not listed (or only as other cultivars) at the sources checked.",
+   "budget": null
+  },
+  "veronica-longifolia": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 6.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/veronica-longifolia/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 6.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/veronica-longifolia/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Only size found at the sources checked, so it serves both budget and established. Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "acanthus-mollis": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/acanthus-mollis/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/acanthus-mollis"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "campanula-lactiflora-prichards-variety": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/campanula-lactiflora-pritchards-variety/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Campanula lactiflora ‘Pritchard’s variety’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/campanula-lactiflora-pritchards-variety/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "campanula-persicifolia-alba": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/campanula-persicifolia-alba/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Campanula persicifolia ‘Alba’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/campanula-persicifolia-alba/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "digitalis-lutea": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/digitalis-lutea/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/digitalis-lutea/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "verbascum-chaixii-album": {
+   "established": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/verbascum-chaixii-album"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established. In stock at checking."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/verbascum-chaixii-album"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "aquilegia-vulgaris-nora-barlow": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 6.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/aquilegia-nora-barlow/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Aquilegia ‘Nora Barlow’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.75,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/aquilegia-nora-barlow/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "gillenia-trifoliata": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/gillenia-trifoliata/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/gillenia-trifoliata"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "scabiosa-butterfly-blue": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 7.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/scabiosa-butterfly-blue/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Scabiosa ‘Butterfly Blue’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/scabiosa-butterfly-blue"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "betonica-officinalis-hummelo": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/stachys-monieri-hummelo/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Stachys monieri ‘Hummelo’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 4.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/stachys-monieri-hummelo/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "geum-rivale-leonards-variety": {
+   "established": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/geum-rivale-leonards-variety"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established. In stock at checking."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/geum-rivale-leonards-variety"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "geranium-nodosum": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/geranium-nodosum/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.9,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/geranium-nodosum"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "geranium-phaeum-samobor": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/geranium-phaeum-samobor/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Geranium phaeum ‘Samobor’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 10.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/search/_/search.geranium-phaeum-samobor/sort.0/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking (add to basket active). Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "geranium-sanguineum-max-frei": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/geranium-sanguineum-max-frei/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Geranium sanguineum ‘Max Frei’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/geranium-sanguineum-max-frei"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "stachys-byzantina-silver-carpet": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/stachys-byzantina-silver-carpet/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Stachys byzantina ‘Silver Carpet’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 3.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/stachys-byzantina-silver-carpet/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   }
+  },
+  "bergenia-bressingham-white": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 9.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/bergenia-bressingham-white/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "CHECK: the 9cm listing has the same price as the 2L (£9.99) and is not used; the 2L price matches this nursery's usual 2L price"
+   ],
+   "notes": "9cm price treated as a placeholder.",
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/bergenia-bressingham-white"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "phlox-subulata-emerald-cushion-blue": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 7.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/phlox-subulata-emerald-cushion-blue/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Phlox subulata ‘Emerald Cushion Blue’\""
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 2.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/phlox-subulata-emerald-cushion-blue/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "iberis-sempervirens-snowflake": {
+   "established": null,
+   "flags": [
+    "NO RELIABLE PRICE FOUND"
+   ],
+   "notes": "Not listed (or only as other cultivars) at the sources checked.",
+   "budget": null
+  },
+  "briza-media": {
+   "established": null,
+   "flags": [
+    "NO RELIABLE PRICE FOUND"
+   ],
+   "notes": "Not listed (or only as other cultivars) at the sources checked.",
+   "budget": null
+  },
+  "luzula-nivea": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/luzula-nivea-snowy-wood-rush/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Luzula nivea (Snowy Wood-rush)\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/luzula-nivea-snowy-wood-rush/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Only size found at the sources checked, so it serves both budget and established. Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "rosa-the-fairy": {
+   "established": {
+    "size": "4L",
+    "priceGbp": 29.99,
+    "source": {
+     "label": "RHS Plants",
+     "url": "https://www.rhsplants.co.uk/plants/_/rosa-the-fairy/classid.2000044019/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Bare-root, potted, delivered December; one other retailer lists a 3 L at £13.95 but its listing is for a rose named only \"Fairy\" and was not used"
+   },
+   "flags": [
+    "ESTABLISHED SIZE IS 4L"
+   ],
+   "budget": {
+    "size": "bare root",
+    "priceGbp": 24.0,
+    "source": {
+     "label": "David Austin Roses",
+     "url": "https://www.davidaustinroses.co.uk/products/the-fairy"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Bare root, winter planting only; potted 6L (£35) out of stock."
+   }
+  },
+  "dianthus-mrs-sinkins": {
+   "established": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/dianthus-mrs-sinkins"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Same price as the economical entry: the only larger-size price found (2L Farmyard Nurseries £5.99, out of stock) is below this in-stock small-plant price, so the higher-budget scenario is not allowed to cost less than the economical one."
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Dianthus ‘Mrs. Sinkins’\"",
+    "HIGHER-BUDGET = ECONOMICAL PRICE (larger size found only at a lower out-of-stock price)"
+   ],
+   "budget": {
+    "size": "9cm",
+    "priceGbp": 7.5,
+    "source": {
+     "label": "Claire Austin Hardy Plants",
+     "url": "https://www.claireaustin-hardyplants.co.uk/products/dianthus-mrs-sinkins"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "In stock at checking. Used because the Farmyard Nurseries listing was out of stock."
+   }
+  },
+  "sarcococca-hookeriana-var-humilis": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/sarcococca-hookeriana-var-humilis/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   },
+   "flags": [
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 11.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/sarcococca-hookeriana-var-humilis/"
+    },
+    "checked": "2026-12-06",
+    "inStock": false,
+    "note": "Only size found at the sources checked, so it serves both budget and established. Temporarily out of stock when checked 2026-12-06 (advertised retail price; no restock date shown)."
+   }
+  },
+  "hydrangea-incrediball": {
+   "established": null,
+   "flags": [
+    "NO RELIABLE PRICE FOUND"
+   ],
+   "notes": "Not listed (or only as other cultivars) at the sources checked.",
+   "budget": null
+  },
+  "astilbe-weisse-gloria": {
+   "established": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/astilbe-arendsii-weiss-gloria/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true
+   },
+   "flags": [
+    "NAME CHECK: source lists it as \"Astilbe arendsii ‘Weiss Gloria’\"",
+    "ONE SIZE ONLY (budget = established)"
+   ],
+   "budget": {
+    "size": "2L",
+    "priceGbp": 8.99,
+    "source": {
+     "label": "Farmyard Nurseries",
+     "url": "https://farmyardnurseries.co.uk/product/astilbe-arendsii-weiss-gloria/"
+    },
+    "checked": "2026-12-06",
+    "inStock": true,
+    "note": "Only size found at the sources checked, so it serves both budget and established."
+   }
+  }
+ }
+}
