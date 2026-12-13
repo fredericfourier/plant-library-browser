@@ -56,6 +56,18 @@ Public visibility: `data/timing.json` is a public file like `data/care.json`; th
 - **`research.qa`** lists what the 2026-12-13 pass changed for that plant. The editorial view shows a "needs your attention" list (conflicts, summaries, catalogue differences, unknown planting) and has filters for each.
 - `python3 tools/timing_sources.py fetch|verify` fetches and checks the pages; `tools/timing_review.py` prints discrepancies and changes nothing.
 
+## Final correction pass (2026-12-13): contract for Marketing Studio
+| Precision | Meaning | `eligibility()` output |
+|---|---|---|
+| `catalogue_months`, `source_months` | months stated by the catalogue or the source | may set `enjoy` (a monthly Enjoy opportunity) |
+| `season_mapped` | broad season converted to months by editorial convention | only `enjoy_broad` (broad seasonal content); never `enjoy` |
+| `year_round` | characteristic present all year (for example evergreen foliage) | listed in `year_round`; never a flowering period, never `enjoy` |
+| `unspecified` | interest exists, months unknown (scent, some seedheads) | nothing |
+- Marketing `enjoy` opportunities may only use months of `catalogue_months` or `source_months` items (the validator enforces it). Where the catalogue and the RHS page disagree, only months both support are used.
+- `eligibility()` also returns `safety_status` (`warnings`, `none_found`, `not_assessed`) and `safety_assurance`, which is always `False`. `none_found` means no warning in the reviewed source; it is not a statement that a plant is safe, and a missing safety section is `not_assessed`.
+- A planting month that is only `possible` (or unknown) never gives Plant now or Plan ahead. The Digitalis October month is `possible`, because RHS says autumn planting is not recommended for small young plants and gives no size threshold.
+- `python3 tools/timing_triage.py [out.csv]` sorts every attention flag into correction_required / owner_decision / insufficient_evidence / minor_editorial / ready, with the rule used. It changes nothing.
+
 ## Research conventions used for the first 108 draft records (editorial, for owner review)
 These were applied while researching each plant individually. They are listed so the owner can accept or change them; none is a horticultural fact.
 1. **No generic inheritance.** A group source (for example the RHS perennials planting guide) is cited as `scope: group` with a `scopeNote`, and was only used after checking the individual plant's own RHS profile for a restriction. Where the plant is an evergreen groundcover or evergreen sub-shrub (heuchera, epimedium, bergenia, dianthus, iberis, phlox subulata, stachys, euphorbia wulfenii, campanula persicifolia alba), a biennial or short-lived plant (foxgloves, hollyhock, rose campion, mallow), a plant with no cultivation text, or a plant a source does not cover, **planting is left unknown** and the record is `partial`.

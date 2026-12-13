@@ -243,7 +243,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -293,7 +293,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "conflict C1 recorded and left unresolved: Evergreen or deciduous habit"
+     "conflict C1 recorded and left unresolved: Evergreen or deciduous habit",
+     "final pass: Enjoy months [1, 2, 6, 7, 8, 12] reduced to [6, 7, 8]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -505,14 +506,11 @@
      {
       "intent": "enjoy",
       "months": [
-       1,
-       2,
        6,
        7,
-       8,
-       12
+       8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -542,7 +540,8 @@
      "Evergreen status: RHS and catalogue agree (semi-evergreen)."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "final pass: Enjoy months [1, 2, 6, 7, 8, 9, 12] reduced to [6, 7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -755,15 +754,12 @@
      {
       "intent": "enjoy",
       "months": [
-       1,
-       2,
        6,
        7,
        8,
-       9,
-       12
+       9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -793,7 +789,8 @@
      "Evergreen status: RHS and catalogue agree (semi-evergreen)."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "final pass: Enjoy months [1, 2, 6, 7, 8, 9, 12] reduced to [6, 7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -1005,15 +1002,12 @@
      {
       "intent": "enjoy",
       "months": [
-       1,
-       2,
        6,
        7,
        8,
-       9,
-       12
+       9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -1253,7 +1247,7 @@
        9,
        10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -1470,7 +1464,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -1720,7 +1714,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -1923,7 +1917,7 @@
       "months": [
        6
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -2197,7 +2191,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -2455,7 +2449,7 @@
        9,
        10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -2687,7 +2681,7 @@
        6,
        7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -2905,7 +2899,7 @@
        6,
        7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -2934,7 +2928,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "planting window rebuilt from the genus growing guide: Best March to April. Any other month is possible if the ground is not frozen or waterlogged; summer planting needs extra watering."
+     "planting window rebuilt from the genus growing guide: Best March to April. Any other month is possible if the ground is not frozen or waterlogged; summer planting needs extra watering.",
+     "final pass: Enjoy months [1, 2, 9, 12] reduced to [9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -3138,12 +3133,9 @@
      {
       "intent": "enjoy",
       "months": [
-       1,
-       2,
-       9,
-       12
+       9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -3382,7 +3374,7 @@
        9,
        10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -3413,7 +3405,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "planting best basis now cites the astilbe guide (months unchanged)"
+     "planting best basis now cites the astilbe guide (months unchanged)",
+     "final pass: Enjoy months [6, 7, 8, 9, 10, 11] reduced to [6, 7, 8]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -3640,12 +3633,9 @@
       "months": [
        6,
        7,
-       8,
-       9,
-       10,
-       11
+       8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -3876,7 +3866,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -4103,7 +4093,7 @@
        4,
        5
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -4326,7 +4316,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -4540,7 +4530,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -4569,7 +4559,8 @@
      "RHS gives no autumn or winter foliage interest."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "final pass: Enjoy months [3, 4, 5, 6, 7, 8] reduced to [4, 5]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -4774,14 +4765,10 @@
      {
       "intent": "enjoy",
       "months": [
-       3,
        4,
-       5,
-       6,
-       7,
-       8
+       5
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -4809,6 +4796,9 @@
      "Dec-Feb planting: not stated; unknown.",
      "Cutting-back date differs: profile says early spring, guide says late Jan/Feb; not a planting conflict, recorded for copywriters.",
      "Winter structure: the genus guide (not the plant profile) supports leaving seedheads; applied to this cultivar as an interpretation."
+    ],
+    "qa": [
+     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [6, 7, 8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -5045,17 +5035,13 @@
      {
       "intent": "enjoy",
       "months": [
-       3,
-       4,
-       5,
        6,
        7,
        8,
        9,
-       10,
-       11
+       10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -5280,7 +5266,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -5421,7 +5407,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -5872,7 +5858,7 @@
        6,
        7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -6099,7 +6085,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -6129,7 +6115,8 @@
      "No genus growing guide read."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [5, 6]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -6346,17 +6333,10 @@
      {
       "intent": "enjoy",
       "months": [
-       3,
-       4,
        5,
-       6,
-       7,
-       8,
-       9,
-       10,
-       11
+       6
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -6564,7 +6544,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -6801,7 +6781,7 @@
        6,
        7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -7029,7 +7009,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -7283,7 +7263,7 @@
       "months": [
        6
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -7305,13 +7285,14 @@
    "research": {
     "status": "partial",
     "checkedOn": "2026-12-13",
-    "summary": "Rusty foxglove, a vigorous biennial or short-lived perennial with yellow-brown spires June to August (catalogue; RHS summer); toxic if eaten. Planting: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+    "summary": "Rusty foxglove, a vigorous biennial or short-lived perennial with yellow-brown spires June to August (catalogue; RHS summer); toxic if eaten. Planting: Best March to April; October possible for larger plants only. June to August possible when bought in flower and watered. Other months unknown.",
     "missing": [
      "Safety: toxic if eaten, toxic to pets; marketing copy must carry a safety note.",
      "No genus growing guide read."
     ],
     "qa": [
-     "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown."
+     "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records."
     ]
    },
    "sources": [
@@ -7413,11 +7394,11 @@
        "7": "possible",
        "8": "possible",
        "9": "unknown",
-       "10": "best",
+       "10": "possible",
        "11": "unknown",
        "12": "unknown"
       },
-      "summary": "Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+      "summary": "Best March to April. October possible for larger established plants only; autumn planting is not recommended for small young plants. June to August possible when bought in flower and watered. Other months unknown.",
       "basis": {
        "best": {
         "level": "E",
@@ -7425,14 +7406,15 @@
          "S2",
          "S3"
         ],
-        "note": "The guide says spring or autumn without months; the months come from the RHS perennials guide. Foxgloves are not all perennials, so applying those months is an editorial choice."
+        "note": "The guide says spring or autumn without months; spring months come from the RHS perennials guide (half-month rule). Foxgloves are not all perennials, so applying those months is an editorial choice. October is not treated as best because of the small-young-plant warning."
        },
        "possible": {
-        "level": "V",
+        "level": "E",
         "sources": [
-         "S2"
+         "S2",
+         "S3"
         ],
-        "note": "The guide says a plant bought in flower in summer should be planted straight away and watered regularly."
+        "note": "Summer: the guide says a plant bought in flower in summer should be planted straight away and watered regularly. October: the guide lists autumn as a good time but warns against it for small young plants and gives no size threshold, so it is only possible."
        }
       }
      }
@@ -7440,7 +7422,7 @@
     "conditions": [
      {
       "key": "other",
-      "text": "Autumn planting is not recommended for small young plants, for example newly bought plug plants.",
+      "text": "Autumn planting is not recommended for small young plants (for example newly bought plug plants or recently grown seedlings). The RHS advises keeping them in pots in a sheltered spot over winter and planting in spring. The guide does not say how large a plant must be for autumn planting to be fine, so October is recorded as possible, not best.",
       "level": "V",
       "sources": [
        "S2"
@@ -7501,22 +7483,17 @@
       "intent": "plant_now",
       "months": [
        3,
-       4,
-       10
+       4
       ],
       "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
      },
      {
       "intent": "plan_ahead",
       "months": [
-       1,
-       2,
-       6,
-       7,
-       8,
-       9,
        11,
-       12
+       12,
+       1,
+       2
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
      },
@@ -7527,7 +7504,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -7557,7 +7534,7 @@
    "research": {
     "status": "researched",
     "checkedOn": "2026-12-13",
-    "summary": "Clump-forming yellow foxglove, flowers May to July (catalogue; RHS summer). Planting: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+    "summary": "Clump-forming yellow foxglove, flowers May to July (catalogue; RHS summer). Planting: Best March to April; October possible for larger plants only. June to August possible when bought in flower and watered. Other months unknown.",
     "missing": [
      "Safety: harmful or toxic if eaten (RHS); marketing copy must carry a safety note. Also toxic to pets.",
      "Longevity: genus note says usually short-lived; not stated for this species.",
@@ -7566,7 +7543,8 @@
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
      "condition heavy_wet_soil removed: no sentence on the cited page supports it (\"Avoid very wet or very dry sites.\")",
-     "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown."
+     "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records."
     ]
    },
    "sources": [
@@ -7665,11 +7643,11 @@
        "7": "possible",
        "8": "possible",
        "9": "unknown",
-       "10": "best",
+       "10": "possible",
        "11": "unknown",
        "12": "unknown"
       },
-      "summary": "Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+      "summary": "Best March to April. October possible for larger established plants only; autumn planting is not recommended for small young plants. June to August possible when bought in flower and watered. Other months unknown.",
       "basis": {
        "best": {
         "level": "E",
@@ -7677,14 +7655,15 @@
          "S3",
          "S2"
         ],
-        "note": "The guide says spring or autumn without months; the months come from the RHS perennials guide. Foxgloves are not all perennials, so applying those months is an editorial choice."
+        "note": "The guide says spring or autumn without months; spring months come from the RHS perennials guide (half-month rule). Foxgloves are not all perennials, so applying those months is an editorial choice. October is not treated as best because of the small-young-plant warning."
        },
        "possible": {
-        "level": "V",
+        "level": "E",
         "sources": [
+         "S2",
          "S3"
         ],
-        "note": "The guide says a plant bought in flower in summer should be planted straight away and watered regularly."
+        "note": "Summer: the guide says a plant bought in flower in summer should be planted straight away and watered regularly. October: the guide lists autumn as a good time but warns against it for small young plants and gives no size threshold, so it is only possible."
        }
       }
      }
@@ -7692,7 +7671,7 @@
     "conditions": [
      {
       "key": "other",
-      "text": "Autumn planting is not recommended for small young plants, for example newly bought plug plants.",
+      "text": "Autumn planting is not recommended for small young plants (for example newly bought plug plants or recently grown seedlings). The RHS advises keeping them in pots in a sheltered spot over winter and planting in spring. The guide does not say how large a plant must be for autumn planting to be fine, so October is recorded as possible, not best.",
       "level": "V",
       "sources": [
        "S3"
@@ -7753,22 +7732,17 @@
       "intent": "plant_now",
       "months": [
        3,
-       4,
-       10
+       4
       ],
       "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
      },
      {
       "intent": "plan_ahead",
       "months": [
-       1,
-       2,
-       6,
-       7,
-       8,
-       9,
        11,
-       12
+       12,
+       1,
+       2
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
      },
@@ -7778,7 +7752,7 @@
        6,
        7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -7808,14 +7782,15 @@
    "research": {
     "status": "partial",
     "checkedOn": "2026-12-13",
-    "summary": "Biennial (short-lived) foxglove with an overwintering rosette, flowers May to July (catalogue), toxic if eaten. Planting: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+    "summary": "Biennial (short-lived) foxglove with an overwintering rosette, flowers May to July (catalogue), toxic if eaten. Planting: Best March to April; October possible for larger plants only. June to August possible when bought in flower and watered. Other months unknown.",
     "missing": [
      "No genus growing guide read.",
      "Toxic if eaten (RHS): any marketing copy must carry a safety note."
     ],
     "qa": [
      "foliage removed: the Colour & Scent table does not list it as notable (not plain green) for the seasons claimed (['spring', 'autumn', 'winter'])",
-     "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown."
+     "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records."
     ]
    },
    "sources": [
@@ -7919,11 +7894,11 @@
        "7": "possible",
        "8": "possible",
        "9": "unknown",
-       "10": "best",
+       "10": "possible",
        "11": "unknown",
        "12": "unknown"
       },
-      "summary": "Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+      "summary": "Best March to April. October possible for larger established plants only; autumn planting is not recommended for small young plants. June to August possible when bought in flower and watered. Other months unknown.",
       "basis": {
        "best": {
         "level": "E",
@@ -7931,14 +7906,15 @@
          "S2",
          "S3"
         ],
-        "note": "The guide says spring or autumn without months; the months come from the RHS perennials guide. Foxgloves are not all perennials, so applying those months is an editorial choice."
+        "note": "The guide says spring or autumn without months; spring months come from the RHS perennials guide (half-month rule). Foxgloves are not all perennials, so applying those months is an editorial choice. October is not treated as best because of the small-young-plant warning."
        },
        "possible": {
-        "level": "V",
+        "level": "E",
         "sources": [
-         "S2"
+         "S2",
+         "S3"
         ],
-        "note": "The guide says a plant bought in flower in summer should be planted straight away and watered regularly."
+        "note": "Summer: the guide says a plant bought in flower in summer should be planted straight away and watered regularly. October: the guide lists autumn as a good time but warns against it for small young plants and gives no size threshold, so it is only possible."
        }
       }
      }
@@ -7946,7 +7922,7 @@
     "conditions": [
      {
       "key": "other",
-      "text": "Autumn planting is not recommended for small young plants, for example newly bought plug plants.",
+      "text": "Autumn planting is not recommended for small young plants (for example newly bought plug plants or recently grown seedlings). The RHS advises keeping them in pots in a sheltered spot over winter and planting in spring. The guide does not say how large a plant must be for autumn planting to be fine, so October is recorded as possible, not best.",
       "level": "V",
       "sources": [
        "S2"
@@ -8012,22 +7988,17 @@
       "intent": "plant_now",
       "months": [
        3,
-       4,
-       10
+       4
       ],
       "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
      },
      {
       "intent": "plan_ahead",
       "months": [
-       1,
-       2,
-       6,
-       7,
-       8,
-       9,
        11,
-       12
+       12,
+       1,
+       2
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
      },
@@ -8037,7 +8008,7 @@
        6,
        7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -8067,13 +8038,14 @@
    "research": {
     "status": "partial",
     "checkedOn": "2026-12-13",
-    "summary": "White foxglove, a biennial or short-lived perennial flowering May to July (catalogue; RHS summer); toxic if eaten. Planting: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+    "summary": "White foxglove, a biennial or short-lived perennial flowering May to July (catalogue; RHS summer); toxic if eaten. Planting: Best March to April; October possible for larger plants only. June to August possible when bought in flower and watered. Other months unknown.",
     "missing": [
      "Safety: toxic if eaten and to pets; marketing copy must carry a safety note.",
      "RHS text only available as a paraphrase; confirm at the URL before approval."
     ],
     "qa": [
-     "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown."
+     "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records."
     ]
    },
    "sources": [
@@ -8171,11 +8143,11 @@
        "7": "possible",
        "8": "possible",
        "9": "unknown",
-       "10": "best",
+       "10": "possible",
        "11": "unknown",
        "12": "unknown"
       },
-      "summary": "Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
+      "summary": "Best March to April. October possible for larger established plants only; autumn planting is not recommended for small young plants. June to August possible when bought in flower and watered. Other months unknown.",
       "basis": {
        "best": {
         "level": "E",
@@ -8183,14 +8155,15 @@
          "S2",
          "S3"
         ],
-        "note": "The guide says spring or autumn without months; the months come from the RHS perennials guide. Foxgloves are not all perennials, so applying those months is an editorial choice."
+        "note": "The guide says spring or autumn without months; spring months come from the RHS perennials guide (half-month rule). Foxgloves are not all perennials, so applying those months is an editorial choice. October is not treated as best because of the small-young-plant warning."
        },
        "possible": {
-        "level": "V",
+        "level": "E",
         "sources": [
-         "S2"
+         "S2",
+         "S3"
         ],
-        "note": "The guide says a plant bought in flower in summer should be planted straight away and watered regularly."
+        "note": "Summer: the guide says a plant bought in flower in summer should be planted straight away and watered regularly. October: the guide lists autumn as a good time but warns against it for small young plants and gives no size threshold, so it is only possible."
        }
       }
      }
@@ -8198,7 +8171,7 @@
     "conditions": [
      {
       "key": "other",
-      "text": "Autumn planting is not recommended for small young plants, for example newly bought plug plants.",
+      "text": "Autumn planting is not recommended for small young plants (for example newly bought plug plants or recently grown seedlings). The RHS advises keeping them in pots in a sheltered spot over winter and planting in spring. The guide does not say how large a plant must be for autumn planting to be fine, so October is recorded as possible, not best.",
       "level": "V",
       "sources": [
        "S2"
@@ -8259,22 +8232,17 @@
       "intent": "plant_now",
       "months": [
        3,
-       4,
-       10
+       4
       ],
       "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
      },
      {
       "intent": "plan_ahead",
       "months": [
-       1,
-       2,
-       6,
-       7,
-       8,
-       9,
        11,
-       12
+       12,
+       1,
+       2
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
      },
@@ -8284,7 +8252,7 @@
        6,
        7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -8662,7 +8630,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -8888,7 +8856,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -8915,6 +8883,9 @@
     "missing": [
      "Whether October is a \"best\" planting month for this winter-wet-sensitive plant: undecided, kept conservative.",
      "No echinacea growing guide could be read."
+    ],
+    "qa": [
+     "final pass: Enjoy months [1, 2, 7, 8, 9, 12] reduced to [7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -9123,14 +9094,11 @@
      {
       "intent": "enjoy",
       "months": [
-       1,
-       2,
        7,
        8,
-       9,
-       12
+       9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -9180,7 +9148,8 @@
      }
     ],
     "qa": [
-     "conflict C1 recorded and left unresolved: Evergreen or deciduous habit"
+     "conflict C1 recorded and left unresolved: Evergreen or deciduous habit",
+     "final pass: Enjoy months [3, 4, 5] reduced to [4, 5]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -9277,11 +9246,10 @@
      {
       "intent": "enjoy",
       "months": [
-       3,
        4,
        5
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -9502,7 +9470,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -9727,7 +9695,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -9757,7 +9725,8 @@
      "No statement on seedheads."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -9971,17 +9940,10 @@
      {
       "intent": "enjoy",
       "months": [
-       3,
-       4,
-       5,
-       6,
-       7,
        8,
-       9,
-       10,
-       11
+       9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -10012,7 +9974,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "planting window rebuilt from the genus growing guide: Best March to April (spring). Other months possible (container-grown, not frozen or waterlogged); October is not recommended as best."
+     "planting window rebuilt from the genus growing guide: Best March to April (spring). Other months possible (container-grown, not frozen or waterlogged); October is not recommended as best.",
+     "final pass: Enjoy months [5, 6, 7, 9, 10, 11] reduced to [5, 6, 7]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -10235,12 +10198,9 @@
       "months": [
        5,
        6,
-       7,
-       9,
-       10,
-       11
+       7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -10486,7 +10446,7 @@
        4,
        5
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -10732,7 +10692,7 @@
        4,
        5
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -10984,7 +10944,7 @@
        9,
        10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -11013,7 +10973,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "October changed from best to possible (the guide warns that autumn planting may rot on heavy soil; applied to all six geraniums)"
+     "October changed from best to possible (the guide warns that autumn planting may rot on heavy soil; applied to all six geraniums)",
+     "final pass: Enjoy months [5, 6, 7, 9, 10, 11] reduced to [5, 6, 7]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -11236,12 +11197,9 @@
       "months": [
        5,
        6,
-       7,
-       9,
-       10,
-       11
+       7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -11497,7 +11455,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -11739,7 +11697,7 @@
        5,
        6
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -11941,7 +11899,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -12183,7 +12141,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -12426,7 +12384,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -12647,7 +12605,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -12892,7 +12850,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -12921,7 +12879,8 @@
      "Autumn colour months mapped editorially."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "final pass: Enjoy months [5, 6, 7, 8, 9, 10, 11] reduced to [5, 6, 7, 8]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -13140,12 +13099,9 @@
        5,
        6,
        7,
-       8,
-       9,
-       10,
-       11
+       8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -13172,6 +13128,9 @@
     "missing": [
      "Best planting month: not stated for hakonechloa; unknown. Dec-Feb unknown.",
      "Flowering is inconspicuous green sprays; the catalogue range August to October is kept over RHS \"mid- to late summer\"."
+    ],
+    "qa": [
+     "final pass: Enjoy months [8, 9, 10, 11] reduced to [8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -13341,10 +13300,9 @@
       "months": [
        8,
        9,
-       10,
-       11
+       10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -13556,7 +13514,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -13795,7 +13753,7 @@
        3,
        4
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -14054,7 +14012,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -14292,7 +14250,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    }
@@ -14524,7 +14482,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -14562,7 +14520,8 @@
     ],
     "qa": [
      "condition frozen_ground removed: no sentence on the cited page supports it (\"Do not plant into frozen ground.\")",
-     "condition frozen_ground: reworded to the shrub guide wording (soil not extremely wet or frozen)"
+     "condition frozen_ground: reworded to the shrub guide wording (soil not extremely wet or frozen)",
+     "final pass: Enjoy months [7, 8, 9, 10, 11] reduced to [7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -14789,11 +14748,9 @@
       "months": [
        7,
        8,
-       9,
-       10,
-       11
+       9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -15046,7 +15003,7 @@
        9,
        10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -15193,7 +15150,7 @@
        5,
        6
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -15410,7 +15367,7 @@
       "months": [
        6
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -15639,7 +15596,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -15886,7 +15843,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -16144,7 +16101,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -16369,7 +16326,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -16604,7 +16561,7 @@
        9,
        10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -16828,7 +16785,7 @@
        6,
        7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -17056,7 +17013,7 @@
        6,
        7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -17193,7 +17150,7 @@
       "months": [
        7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -17310,7 +17267,7 @@
       "months": [
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -17442,7 +17399,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -17470,6 +17427,9 @@
      "Best planting month: not stated for molinia; unknown. Dec-Feb unknown.",
      "RHS page is for the subspecies, not 'Transparent'; cultivar-specific advice not found.",
      "Seedhead/winter-structure months not stated."
+    ],
+    "qa": [
+     "final pass: Enjoy months [7, 8, 9, 10, 11] reduced to [7, 8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -17650,10 +17610,9 @@
        7,
        8,
        9,
-       10,
-       11
+       10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -17894,7 +17853,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -18127,7 +18086,7 @@
       "months": [
        6
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -18360,7 +18319,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -18390,7 +18349,8 @@
     ],
     "qa": [
      "condition heavy_wet_soil removed: no sentence on the cited page supports it (\"Grows well in poor, well-drained soil; avoid heavy wet ground.\")",
-     "condition heavy_wet_soil: wording replaced by one that matches the page (\"Grows well in poor but well-drained soils in full sun.\")"
+     "condition heavy_wet_soil: wording replaced by one that matches the page (\"Grows well in poor but well-drained soils in full sun.\")",
+     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -18611,17 +18571,11 @@
      {
       "intent": "enjoy",
       "months": [
-       3,
-       4,
-       5,
-       6,
-       7,
        8,
        9,
-       10,
-       11
+       10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -18851,7 +18805,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -19111,7 +19065,7 @@
        6,
        7
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -19348,7 +19302,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -19576,7 +19530,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -19730,7 +19684,7 @@
        5,
        6
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -19945,7 +19899,7 @@
       "months": [
        6
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -20388,7 +20342,7 @@
        4,
        5
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -20667,7 +20621,7 @@
        9,
        10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -20925,7 +20879,7 @@
        10,
        11
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -20951,6 +20905,9 @@
     "missing": [
      "Month for \"spring\" is the RHS March to early May; autumn planting is possible but not recommended as best.",
      "The seedhead months are an editorial mapping of \"winter\" and late autumn."
+    ],
+    "qa": [
+     "final pass: Enjoy months [1, 2, 8, 9, 10, 11, 12] reduced to [8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -21180,15 +21137,11 @@
      {
       "intent": "enjoy",
       "months": [
-       1,
-       2,
        8,
        9,
-       10,
-       11,
-       12
+       10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -21338,7 +21291,7 @@
        9,
        10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -21590,7 +21543,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -21820,7 +21773,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -21849,7 +21802,8 @@
      "Flowering months: catalogue January-March, RHS winter (no months), owner decision December-March (2 Dec 2026). The owner needs to confirm which months the library should carry."
     ],
     "qa": [
-     "sarcococca flowering months: owner decision recorded next to the catalogue and page readings; not applied"
+     "sarcococca flowering months: owner decision recorded next to the catalogue and page readings; not applied",
+     "final pass: Enjoy months [1, 2, 6, 7, 8, 9, 10, 11] reduced to [1, 2]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -22128,15 +22082,9 @@
       "intent": "enjoy",
       "months": [
        1,
-       2,
-       6,
-       7,
-       8,
-       9,
-       10,
-       11
+       2
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -22360,7 +22308,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -22577,7 +22525,7 @@
       "months": [
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -23071,7 +23019,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -23286,7 +23234,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -23531,7 +23479,7 @@
        5,
        6
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -23776,7 +23724,7 @@
        3,
        4
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -23998,7 +23946,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -24222,7 +24170,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -24253,7 +24201,8 @@
     "qa": [
      "condition frost_tender removed: no sentence on the cited page supports it (\"Does not reliably survive freezing winter temperatures; protect with a\")",
      "condition waterlogged_soil: supporting page wording added as an excerpt (S2, match 1.00)",
-     "condition frost_tender: wording replaced by one that matches the page (\"In cold areas, protect with a dry winter mulch.\")"
+     "condition frost_tender: wording replaced by one that matches the page (\"In cold areas, protect with a dry winter mulch.\")",
+     "final pass: Enjoy months [7, 8, 9, 10, 11] reduced to [7, 8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
     ]
    },
    "sources": [
@@ -24461,10 +24410,9 @@
        7,
        8,
        9,
-       10,
-       11
+       10
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -24688,7 +24636,7 @@
        8,
        9
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -24906,7 +24854,7 @@
        7,
        8
       ],
-      "note": "Months of seasonal interest whose months are stated (catalogue range, source months or an editorial season conversion). Year-round or month-less interest is not used. Where the catalogue range and the RHS page disagree, only months both support are used."
+      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },

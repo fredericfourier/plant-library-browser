@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Tests for tools/timing_tool.py and the committed data/timing.json. Run: python3 tools/test_timing_tool.py   (stdlib only)"""
-import copy, json, os, subprocess, sys, tempfile, unittest
+import collections, copy, json, os, subprocess, sys, tempfile, unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -308,6 +308,131 @@ class Quality(unittest.TestCase):
 
     def test_quality_counts(self):
         q = T.quality(T.load()); self.assertEqual(q['plants'], 108); self.assertEqual(q['sources_summary_only'], 0); self.assertEqual(q['claims_by_level']['S'], 0)
+
+
+def approve_all(rec, skip=()):
+    """Approve every section of a COPY of a real record (what the owner's clicks would do), except the sections in `skip`."""
+    rr = copy.deepcopy(rec)
+    for n in T.SECTIONS:
+        if rr.get(n) and n not in skip: rr[n].update(status='approved', approvedHash=T.section_hash(rr, n), approvedOn='2026-12-13')
+    return rr
+
+
+class RealDataSafeguards(unittest.TestCase):
+    """Future data contract for Marketing Studio, tested on the REAL committed records with approvals simulated on copies. Slice 2 is not implemented here."""
+    doc = None
+    @classmethod
+    def setUpClass(cls): cls.doc = T.load(); cls.P = cls.doc['plants']
+
+    def months(self, rr, key): return [m for m in range(1, 13) if T.eligibility(rr, m)[key]]
+
+    def test_draft_planting_never_gives_plant_now_or_plan_ahead(self):
+        n = 0
+        for pid, r in self.P.items():
+            if not r.get('marketing') or not r.get('planting'): continue
+            rr = approve_all(r, skip=('planting',))
+            if T.blocked(rr, 'marketing'): continue
+            n += 1
+            self.assertEqual(self.months(rr, 'plant_now'), [], pid); self.assertEqual(self.months(rr, 'plan_ahead'), [], pid)
+        self.assertGreater(n, 50)
+
+    def test_unsupported_planting_windows_never_give_plan_ahead(self):
+        for pid, r in self.P.items():
+            rr = approve_all(r)
+            if not r.get('planting') or T.blocked(rr, 'planting') or T.blocked(rr, 'marketing'): continue
+            best = any('best' in f['months'].values() for f in r['planting']['forms'].values())
+            if not best:   # unknown or possible-only plants (briza, carex, hakonechloa, molinia, sesleria, crocosmia ...)
+                self.assertEqual(self.months(rr, 'plan_ahead') + self.months(rr, 'plant_now'), [], pid)
+
+    def test_digitalis_october_is_not_best_and_the_size_warning_is_kept(self):
+        for pid in [p for p in self.P if p.startswith('digitalis')]:
+            f = self.P[pid]['planting']['forms']['container']
+            self.assertEqual(f['months']['10'], 'possible', pid); self.assertEqual([m for m, v in f['months'].items() if v == 'best'], ['3', '4'], pid)
+            self.assertTrue(any('small young plants' in c['text'] and 'possible, not best' in c['text'] for c in self.P[pid]['planting']['conditions']), pid)
+            self.assertNotIn(10, self.months(approve_all(self.P[pid]), 'plant_now'))
+
+    def test_season_mapped_interest_never_gives_a_monthly_enjoy(self):
+        seen = 0
+        for pid, r in self.P.items():
+            rr = approve_all(r)
+            if not r.get('interest') or T.blocked(rr, 'interest') or T.blocked(rr, 'marketing'): continue
+            precise = {m for x in r['interest']['items'] if x['precision'] in T.ENJOY_PRECISION for m in x['months']}
+            mapped = {m for x in r['interest']['items'] if x['precision'] == 'season_mapped' for m in x['months']}
+            for m in range(1, 13):
+                e = T.eligibility(rr, m)
+                if e['enjoy']: self.assertIn(m, precise, (pid, m))
+                if m in mapped and m not in precise: self.assertFalse(e['enjoy'], (pid, m)); seen += 1; self.assertTrue(e['enjoy_broad'], (pid, m))
+        self.assertGreater(seen, 50)   # real data really contains season-mapped months that must not become monthly claims
+        c = approve_all(self.P['cerastium-tomentosum'])
+        self.assertFalse(T.eligibility(c, 3)['enjoy']); self.assertEqual(self.months(c, 'enjoy'), [5, 6])
+
+    def test_year_round_is_separate_from_flowering(self):
+        n = 0
+        for pid, r in self.P.items():
+            rr = approve_all(r)
+            if not r.get('interest') or not r.get('marketing') or T.blocked(rr, 'interest') or T.blocked(rr, 'marketing'): continue
+            yr = {x['type'] for x in r['interest']['items'] if x['precision'] == 'year_round'}
+            if not yr: continue
+            n += 1
+            for m in range(1, 13):
+                e = T.eligibility(rr, m); self.assertEqual(set(e['year_round']), yr, pid)
+                if e['enjoy']: self.assertTrue(any(x['type'] == 'flowering' or x['precision'] in T.ENJOY_PRECISION for x in r['interest']['items'] if m in x['months']), (pid, m))
+        self.assertGreater(n, 5)
+
+    def test_unknown_unspecified_or_conflicted_interest_gives_no_enjoy(self):
+        for pid, r in self.P.items():
+            rr = approve_all(r)
+            if (r.get('interest') or {}).get('items') and not any(x['precision'] in T.ENJOY_PRECISION + T.BROAD_PRECISION for x in r['interest']['items']):
+                self.assertEqual(self.months(rr, 'enjoy') + self.months(rr, 'enjoy_broad'), [], pid)
+            if r['research']['status'] == 'conflict' and any('interest' in c['affects'] for c in r['research']['conflicts']):
+                self.assertFalse(T.valid_approval(rr, 'interest'), pid); self.assertEqual(self.months(rr, 'enjoy') + self.months(rr, 'enjoy_broad'), [], pid)
+        for pid in ('epimedium-sulphureum', 'anemone-hadspen', 'pulmonaria-blue-ensign', 'achillea-moonshine', 'crocosmia-lucifer'):
+            self.assertEqual(self.P[pid]['research']['status'], 'conflict', pid)
+        sc = approve_all(self.P['sarcococca-hookeriana-var-humilis'])
+        self.assertEqual(self.months(sc, 'enjoy'), [1, 2])   # December and March stay out until the owner confirms the December-March reading for marketing
+        for pid, r in self.P.items():
+            if not r.get('interest'): continue
+            for x in r['interest']['items']:
+                if x['type'] == 'scent': self.assertEqual((x['precision'], x['months']), ('unspecified', []), pid)
+
+    def test_none_found_is_never_a_safety_assurance_and_not_assessed_is_distinct(self):
+        kinds = collections.Counter()
+        for pid, r in self.P.items():
+            st = T.safety_status(r); kinds[st] += 1
+            for m in (1, 6):
+                e = T.eligibility(approve_all(r), m)
+                self.assertIs(e['safety_assurance'], False, pid); self.assertEqual(e['safety_status'], st, pid)
+                self.assertFalse(any('safe' in k.lower() and k not in ('safety', 'safety_status', 'safety_assurance') for k in e), pid)
+                self.assertNotIn('none_found', e['safety'])
+            if st == 'none_found': self.assertEqual(T.safety_flags(approve_all(r)), [], pid)
+        self.assertGreater(kinds['none_found'], 50); self.assertEqual(kinds['not_assessed'], 1); self.assertGreater(kinds['warnings'], 15)
+        self.assertEqual(T.safety_status(self.P['heuchera-palace-purple']), 'not_assessed')
+
+    def test_every_positive_warning_has_verified_source_wording(self):
+        for pid, r in self.P.items():
+            for x in (r.get('safety') or {}).get('items', []):
+                if x['kind'] == 'none_found': self.assertIn('not evidence of safety', x['note'].lower() if x.get('note') else x['text'].lower(), pid); continue
+                self.assertTrue(x['sources'], pid); self.assertNotEqual(x['level'], 'S', pid)
+                for sid in x['sources']:
+                    src = next(s for s in r['sources'] if s['id'] == sid); self.assertEqual(src['evidence'], 'verified', pid); self.assertTrue(src['excerpts'], pid)
+
+    def test_any_edit_voids_the_relevant_approval(self):
+        for pid in ('salvia-caradonna', 'lavandula-hidcote', 'digitalis-purpurea', 'taxus-baccata-topiary', 'sarcococca-hookeriana-var-humilis'):
+            rr = approve_all(self.P[pid])
+            for n in T.SECTIONS:
+                if rr.get(n): self.assertTrue(T.valid_approval(rr, n) or T.blocked(rr, n), (pid, n))
+            if not T.blocked(rr, 'planting'):
+                f = next(iter(rr['planting']['forms'].values())); k = next(m for m, v in f['months'].items() if v != 'best'); f['months'][k] = 'best'
+                self.assertFalse(T.valid_approval(rr, 'planting'), pid); self.assertFalse(T.valid_approval(rr, 'marketing'), pid, )   # marketing hash covers planting
+            rr2 = approve_all(self.P[pid])
+            if rr2.get('safety'): rr2['safety']['items'][0]['text'] += ' x'; self.assertFalse(T.valid_approval(rr2, 'safety'), pid)
+            rr3 = approve_all(self.P[pid])
+            if rr3.get('interest') and not T.blocked(rr3, 'interest'): rr3['interest']['items'][0]['months'] = [1]; self.assertFalse(T.valid_approval(rr3, 'interest'), pid); self.assertFalse(T.valid_approval(rr3, 'marketing'), pid)
+
+    def test_no_bulk_approval_anywhere(self):
+        self.assertEqual(sum(1 for r in self.P.values() for n in T.SECTIONS if (r.get(n) or {}).get('status') == 'approved'), 0)
+        js = (T.ROOT / 'timing' / 'timing.js').read_text(encoding='utf-8').lower()
+        for w in ('approve all', 'approveall', 'bulk'): self.assertNotIn(w, js)
 
 
 class Committed(unittest.TestCase):

@@ -30,7 +30,9 @@ RESEARCH = ('not_researched', 'researched', 'partial', 'unknown', 'conflict')
 LEVELS = ('V', 'S', 'E')   # V = stated by a source whose page was retrieved and held verbatim; S = rests on a source summary only; E = editorial interpretation
 EVIDENCE = ('verified', 'summary')
 PRECISION = ('catalogue_months', 'source_months', 'season_mapped', 'year_round', 'unspecified')
-ENJOY_PRECISION = ('catalogue_months', 'source_months', 'season_mapped')   # year-round and month-less interest never creates an 'enjoy this month' opportunity
+ENJOY_PRECISION = ('catalogue_months', 'source_months')   # only these can create a MONTHLY 'enjoy this month' opportunity
+BROAD_PRECISION = ('season_mapped',)                       # editorial season conversion: broad seasonal content only, never a monthly claim
+# year_round: reported separately as a characteristic; unspecified: no months, no opportunity
 CAT_VERDICTS = ('agrees', 'narrower', 'wider', 'differs', 'not_comparable')
 SCOPES = ('plant', 'genus', 'group', 'catalogue')
 INTENTS = ('plan_ahead', 'plant_now', 'enjoy')
@@ -294,7 +296,7 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
                 if not nfc(o.get('note')): e.append(f'{ow}: note (editorial reasoning) is required')
                 if o['intent'] == 'plant_now' and not set(ms) <= best: e.append(f'{ow}: plant_now months must all be "best" planting months for some recorded form')
                 if o['intent'] == 'plan_ahead' and not all(any(1 <= (b - m) % 12 <= 4 for b in best) for m in ms): e.append(f'{ow}: plan_ahead months must each fall 1 to 4 months before a "best" planting month')
-                if o['intent'] == 'enjoy' and not set(ms) <= enjoy: e.append(f'{ow}: enjoy months must all fall inside interest months whose precision is {ENJOY_PRECISION} (year-round or month-less interest does not create an opportunity)')
+                if o['intent'] == 'enjoy' and not set(ms) <= enjoy: e.append(f'{ow}: enjoy months must all fall inside interest months whose precision is {ENJOY_PRECISION} (season-mapped, year-round or month-less interest does not create a monthly opportunity)')
     sf = rec.get('safety')
     if sf is not None:
         if not isinstance(sf, dict) or set(sf) - SECTION_KEYS['safety']: e.append(f'{w}.safety: not an object or unknown field(s)')
@@ -351,10 +353,19 @@ def safety_flags(rec):
     return [x['kind'] for x in rec['safety']['items'] if x['kind'] != 'none_found']
 
 
+def safety_status(rec):
+    """'warnings' (any recorded warning, approved or draft: a draft warning is still shown), 'none_found' (no warning found in the reviewed source; NOT an assurance of safety)
+    or 'not_assessed' (no safety section). It never returns anything that says a plant is safe."""
+    items = ((rec or {}).get('safety') or {}).get('items') or []
+    if not items: return 'not_assessed'
+    return 'warnings' if any(x['kind'] != 'none_found' for x in items) else 'none_found'
+
+
 def eligibility(rec, month, form=None):
     """What Marketing Studio may do with this plant in `month` (1-12). Reads APPROVED, hash-valid sections only; draft, void, conflicted or unknown data gives no
     recommendation. Returns dict(plant_now, plan_ahead, enjoy, conditions, forms, reasons). `conditions` must be checked by the caller (weather)."""
-    out = dict(plant_now=False, plan_ahead=False, enjoy=False, conditions=[], forms=[], reasons=[], safety=safety_flags(rec))
+    out = dict(plant_now=False, plan_ahead=False, enjoy=False, enjoy_broad=False, year_round=[], conditions=[], forms=[], reasons=[], safety=safety_flags(rec),
+               safety_status=safety_status(rec), safety_assurance=False)   # safety_assurance is always False: no field of this data is a statement that a plant is safe
     if not rec or not valid_approval(rec, 'marketing'): out['reasons'].append('marketing section is not approved'); return out
     ops = {o['intent']: o for o in rec['marketing']['opportunities']}
     pl_ok, it_ok = valid_approval(rec, 'planting'), valid_approval(rec, 'interest')
@@ -368,6 +379,10 @@ def eligibility(rec, month, form=None):
     else: out['reasons'].append('planting is not approved: no plant now or plan ahead')
     if it_ok and 'enjoy' in ops and month in ops['enjoy']['months'] and any(month in x['months'] and x.get('precision') in ENJOY_PRECISION for x in rec['interest']['items']): out['enjoy'] = True
     elif not it_ok: out['reasons'].append('interest is not approved: no enjoy this month')
+    if it_ok:
+        its = rec['interest']['items']
+        out['enjoy_broad'] = any(month in x['months'] and x.get('precision') in BROAD_PRECISION for x in its)       # broad seasonal content only, not a monthly claim
+        out['year_round'] = sorted({x['type'] for x in its if x.get('precision') == 'year_round'})              # a characteristic, never a flowering period
     return out
 
 
