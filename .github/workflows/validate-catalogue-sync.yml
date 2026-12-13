@@ -51,7 +51,9 @@ jobs:
       - name: Plant timing data (Marketing Studio seasonal facts)
         run: |
           python3 tools/timing_tool.py check
+          python3 tools/export_timing.py --check
           python3 tools/test_timing_tool.py
+          python3 tools/test_export_timing.py
       - name: Plant prices (single source for the Plant Browser and Border Designer)
         run: |
           python3 tools/prices_tool.py check

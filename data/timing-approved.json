@@ -1,0 +1,744 @@
+{
+ "schema": "plant-timing/2",
+ "updated": "2026-12-13",
+ "registries": {
+  "forms": {
+   "container": "Container-grown",
+   "bare_root": "Bare-root",
+   "dry_bulb": "Dry bulb, corm or tuber",
+   "in_the_green": "Bulb planted in the green",
+   "rootball": "Root-balled",
+   "plug": "Plug plants"
+  },
+  "conditions": {
+   "frozen_ground": "Frozen ground",
+   "waterlogged_soil": "Waterlogged soil",
+   "drought": "Drought or dry soil",
+   "hot_dry_weather": "Hot or dry weather",
+   "heavy_wet_soil": "Heavy or wet soil",
+   "winter_wet": "Winter wet",
+   "cold_wind": "Cold or exposed position",
+   "frost_tender": "Frost tender",
+   "other": "Other"
+  },
+  "interest": {
+   "flowering": "Flowers",
+   "foliage": "Foliage",
+   "evergreen_structure": "Evergreen structure",
+   "autumn_colour": "Autumn colour",
+   "fruit_berries": "Fruit or berries",
+   "seedheads": "Seedheads",
+   "winter_structure": "Winter structure",
+   "stems": "Coloured or architectural stems",
+   "scent": "Scent"
+  },
+  "safety": {
+   "toxic_if_eaten": "Toxic or harmful if eaten",
+   "toxic_to_pets": "Toxic or harmful to pets",
+   "skin_eye_irritant": "Skin or eye irritant",
+   "skin_allergen": "Skin allergen",
+   "other_warning": "Other handling or contact warning",
+   "none_found": "No specific concern found in the reviewed sources (not a statement that the plant is safe)"
+  }
+ },
+ "export": {
+  "source": "data/timing.json",
+  "tool": "tools/export_timing.py",
+  "sourceSha256": "e621f32163518427c45af79d9477ce2d872090dadfb683ec1e2083649b727a56"
+ },
+ "plants": {
+  "acanthus-mollis": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "achillea-moonshine": {
+   "research": {
+    "status": "conflict",
+    "conflicts": [
+     {
+      "id": "C1",
+      "affects": [
+       "interest"
+      ],
+      "decision": ""
+     }
+    ],
+    "safetyStatus": "none_found"
+   }
+  },
+  "achillea-terracotta": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "achillea-walther-funcke": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "agastache-blackadder": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "alcea-rosea-halo-white": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "none_found"
+   }
+  },
+  "alchemilla-mollis": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "allium-purple-sensation": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "anemone-hadspen": {
+   "research": {
+    "status": "conflict",
+    "conflicts": [
+     {
+      "id": "C1",
+      "affects": [
+       "interest"
+      ],
+      "decision": ""
+     }
+    ],
+    "safetyStatus": "none_found"
+   }
+  },
+  "anemone-honorine": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "aquilegia-vulgaris-nora-barlow": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "aruncus-dioicus": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "aster-little-carlow": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "aster-monch": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "astilbe-weisse-gloria": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "astrantia-major": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "bergenia-bressingham-white": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "none_found"
+   }
+  },
+  "betonica-officinalis-hummelo": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "briza-media": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "brunnera-jack-frost": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "calamagrostis-karl-foerster": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "campanula-lactiflora-prichards-variety": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "campanula-persicifolia-alba": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "none_found"
+   }
+  },
+  "carex-evergold": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "cenolophium-denudatum": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "centaurea-montana": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "cerastium-tomentosum": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "crocosmia-lucifer": {
+   "research": {
+    "status": "conflict",
+    "conflicts": [
+     {
+      "id": "C1",
+      "affects": [
+       "marketing",
+       "planting"
+      ],
+      "decision": ""
+     }
+    ],
+    "safetyStatus": "none_found"
+   }
+  },
+  "delphinium-black-knight": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "deschampsia-goldtau": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "dianthus-mrs-sinkins": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "warnings"
+   }
+  },
+  "digitalis-ferruginea": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "warnings"
+   }
+  },
+  "digitalis-lutea": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "digitalis-purpurea": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "warnings"
+   }
+  },
+  "digitalis-purpurea-alba": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "warnings"
+   }
+  },
+  "dryopteris-filix-mas": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "echinacea-powwow-white": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "echinacea-purpurea": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "echinacea-white-swan": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "epimedium-sulphureum": {
+   "research": {
+    "status": "conflict",
+    "conflicts": [
+     {
+      "id": "C1",
+      "affects": [
+       "interest"
+      ],
+      "decision": ""
+     }
+    ],
+    "safetyStatus": "none_found"
+   }
+  },
+  "erigeron-karvinskianus": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "eryngium-planum": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "eupatorium-atropurpureum": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "euphorbia-fireglow": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "euphorbia-polychroma": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "euphorbia-wulfenii": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "warnings"
+   }
+  },
+  "gaura-whirling": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "geranium-macrorrhizum": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "geranium-nodosum": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "geranium-phaeum-samobor": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "geranium-psilostemon": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "geranium-rozanne": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "geranium-sanguineum-max-frei": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "geum-rivale-leonards-variety": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "geum-totally-tangerine": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "gillenia-trifoliata": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "hakonechloa-macra": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "helenium-moerheim": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "helleborus-hybridus": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "hemerocallis-stafford": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "heuchera-palace-purple": {
+   "research": {
+    "status": "partial"
+   }
+  },
+  "hydrangea-incrediball": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "hydrangea-paniculata-little-lime": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "hylotelephium-herbstfreude": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "iberis-sempervirens-snowflake": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "none_found"
+   }
+  },
+  "iris-sibirica": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "knautia-macedonica": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "kniphofia-tawny-king": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "lavandula-hidcote": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "leucanthemum-becky": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "linaria-purpurea": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "lupinus-gallery-blue": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "lupinus-the-governor": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "luzula-nivea": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "none_found"
+   }
+  },
+  "lychnis-coronaria": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "none_found"
+   }
+  },
+  "malva-sylvestris": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "none_found"
+   }
+  },
+  "molinia-transparent": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "nepeta-walkers-low": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "paeonia-duchesse-de-nemours": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "penstemon-garnet": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "none_found"
+   }
+  },
+  "perovskia-blue-spire": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "persicaria-firetail": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "philadelphus-manteau-dhermine": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "phlomis-russeliana": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "phlox-blue-paradise": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "phlox-subulata-emerald-cushion-blue": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "none_found"
+   }
+  },
+  "polemonium-caeruleum": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "polystichum-setiferum": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "pulmonaria-blue-ensign": {
+   "research": {
+    "status": "conflict",
+    "conflicts": [
+     {
+      "id": "C1",
+      "affects": [
+       "interest"
+      ],
+      "decision": ""
+     }
+    ],
+    "safetyStatus": "none_found"
+   }
+  },
+  "rosa-bonica": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "rosa-the-fairy": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "rudbeckia-goldsturm": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "salvia-amistad": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "none_found"
+   }
+  },
+  "salvia-caradonna": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "sanguisorba-red-thunder": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "sarcococca-hookeriana-var-humilis": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "scabiosa-butterfly-blue": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "sesleria-autumnalis": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "stachys-byzantina-silver-carpet": {
+   "research": {
+    "status": "partial",
+    "safetyStatus": "none_found"
+   }
+  },
+  "stipa-gigantea": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "stipa-tenuissima": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "syringa-meyeri-palibin": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "taxus-baccata-topiary": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "thalictrum-delavayi": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "warnings"
+   }
+  },
+  "verbascum-chaixii-album": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "verbena-bonariensis": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "veronica-longifolia": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  },
+  "veronicastrum-album": {
+   "research": {
+    "status": "researched",
+    "safetyStatus": "none_found"
+   }
+  }
+ }
+}
