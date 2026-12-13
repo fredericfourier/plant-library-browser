@@ -7857,7 +7857,166 @@
   },
   "gillenia-trifoliata": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Airy white Indian physic with orange-red autumn colour; catalogue flowering May to August (RHS late spring to late summer). Planting follows the RHS perennials guide.",
+    "missing": [
+     "No genus growing guide read.",
+     "Autumn colour months mapped editorially."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Gillenia trifoliata",
+     "url": "https://www.rhs.org.uk/plants/7989/gillenia-trifoliata/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous; \"to warm orange in the autumn\". Flowers white in spring and summer: \"from late spring to late summer\". Cultivation: \"Grow in fertile, slightly acid to neutral, moist but well-drained soil in partial shade\"; full sun if shaded in the hottest part of the day; may need staking. Pruning: \"No pruning required.\" Hardiness H7. No planting month stated (division in spring or autumn is propagation advice).",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Hardy (H7) deciduous perennial; the perennials guide is applied to container-grown plants."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "best",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "best",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Best Mar, Apr and Oct; other months possible if the ground is not frozen or waterlogged.",
+      "basis": {
+       "best": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "RHS months for spring and autumn planting; May and September are only partly covered so they are recorded as possible (about half-month rule)."
+       },
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "Container-grown perennials can be planted at other times \"as long as the ground isn't frozen or waterlogged\"."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Needs moist, well-drained soil; shade from the hottest sun.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       5,
+       6,
+       7,
+       8
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "autumn_colour",
+      "months": [
+       9,
+       10,
+       11
+      ],
+      "level": "E",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS: foliage turns to warm orange in autumn; autumn mapped Sep-Nov (editorial)."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4,
+       10
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       9,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "note": "Months of flowering, autumn_colour interest recorded in the interest section."
+     }
+    ]
    }
   },
   "hakonechloa-macra": {
@@ -8545,12 +8704,340 @@
   },
   "hydrangea-incrediball": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Deciduous smooth hydrangea with very large white flower heads July to September (catalogue; RHS summer). Planting follows the RHS shrub guide for deciduous container-grown shrubs.",
+    "missing": [
+     "Catalogue flowering July to September versus RHS summer: catalogue kept.",
+     "Bare-root planting: not recorded.",
+     "No Hydrangea growing guide read."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Hydrangea arborescens 'Abetwo' (Incrediball)",
+     "url": "https://www.rhs.org.uk/plants/326898/hydrangea-arborescens-abetwo/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous, \"large, ovate leaves\". \"very large, up to 30cm across, rounded heads of sterile white flowers, opening with a hint of green\"; green and white flowers in summer. Cultivation: \"Grow in any moist but well-drained soil in partial shade or grow in sun if soil remains reliably moist.\" Pruning group 1; up to a third of stems may be removed at the base once established. Hardiness H6. No planting month stated.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow shrubs (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/shrubs/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "Deciduous shrubs: \"from autumn through to early spring, as long as the soil isn't extremely wet or frozen\" (Quick Facts: \"from autumn to late winter\"). Evergreen shrubs: October and April. Container-grown shrubs: \"at any time during the growing season\", avoiding \"hot or dry weather\". \"Newly planted shrubs should be watered regularly for at least the first two years\".",
+     "scope": "group",
+     "scopeNote": "Group guide for shrubs; this plant is a deciduous shrub (S1), so the deciduous-shrub and container-grown wording applies. No genus-specific guide was read."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "possible",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "best",
+       "11": "best",
+       "12": "possible"
+      },
+      "summary": "Best October, November and March; other months possible in suitable weather; avoid hot or dry weather in summer.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: deciduous shrubs \"from autumn through to early spring\". Autumn core and early spring mapped to Oct-Nov and March (editorial)."
+       },
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: container-grown shrubs \"at any time during the growing season\" (Apr-Sep, editorial), avoiding hot or dry weather; December to February only if soil is not frozen or extremely wet; September conservatively possible."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant when the soil is extremely wet.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "hot_dry_weather",
+      "text": "Avoid planting in hot or dry weather.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Water newly planted shrubs regularly for at least the first two years.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Needs moist, well-drained soil; sun only if the soil stays reliably moist.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       10,
+       11
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       9,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "hydrangea-paniculata-little-lime": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Compact deciduous panicle hydrangea with lime-green flowers fading to cream and pink, July to September (catalogue and RHS), yellow autumn colour. Planting follows the RHS shrub guide for deciduous container-grown shrubs.",
+    "missing": [
+     "Bare-root planting: not recorded.",
+     "Autumn colour months mapped editorially.",
+     "No Hydrangea growing guide read."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Hydrangea paniculata Little Lime",
+     "url": "https://www.rhs.org.uk/plants/334809/hydrangea-paniculata-little-lime/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous; dark green, turning yellow in autumn. \"lime green flowers fade to cream, developing a pink blush as they mature\"; flowering July through September. Cultivation: \"Grow in any moist but well-drained soil in partial shade\"; sun if soil stays reliably moist; improve chalky soils with organic matter. Pruning group 4. Hardiness H5. No planting month stated. (RHS lists the plant under both Little Lime and 'Jane'.)",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow shrubs (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/shrubs/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "Deciduous shrubs: \"from autumn through to early spring, as long as the soil isn't extremely wet or frozen\" (Quick Facts: \"from autumn to late winter\"). Evergreen shrubs: October and April. Container-grown shrubs: \"at any time during the growing season\", avoiding \"hot or dry weather\". \"Newly planted shrubs should be watered regularly for at least the first two years\".",
+     "scope": "group",
+     "scopeNote": "Group guide for shrubs; this plant is a deciduous shrub (S1), so the deciduous-shrub and container-grown wording applies. No genus-specific guide was read."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "possible",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "best",
+       "11": "best",
+       "12": "possible"
+      },
+      "summary": "Best October, November and March; other months possible in suitable weather; avoid hot or dry weather in summer.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: deciduous shrubs \"from autumn through to early spring\". Autumn core and early spring mapped to Oct-Nov and March (editorial)."
+       },
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: container-grown shrubs \"at any time during the growing season\" (Apr-Sep, editorial), avoiding hot or dry weather; December to February only if soil is not frozen or extremely wet; September conservatively possible."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant when the soil is extremely wet.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "hot_dry_weather",
+      "text": "Avoid planting in hot or dry weather.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Water newly planted shrubs regularly for at least the first two years.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Needs moist, well-drained soil; sun only if the soil stays reliably moist.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "autumn_colour",
+      "months": [
+       10,
+       11
+      ],
+      "level": "E",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS: leaves turn yellow in autumn; narrowed editorially to Oct-Nov."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       10,
+       11
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       9,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "note": "Months of flowering, autumn_colour interest recorded in the interest section."
+     }
+    ]
    }
   },
   "hylotelephium-herbstfreude": {
@@ -8720,7 +9207,86 @@
   },
   "iberis-sempervirens-snowflake": {
    "research": {
-    "status": "not_researched"
+    "status": "partial",
+    "checkedOn": "2026-12-13",
+    "summary": "Evergreen white perennial candytuft grown on poor soils, catalogue flowering March to July (RHS late spring and early summer). RHS gives no planting months and the perennials guide is NOT applied to this evergreen sub-shrub, so planting stays unknown.",
+    "missing": [
+     "Planting windows: not stated; unknown (evergreen sub-shrub: generic perennial rule NOT applied).",
+     "Catalogue flowering from March versus RHS late spring and early summer: the early start is not RHS-supported; owner may wish to check.",
+     "Can spread (V)."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Iberis sempervirens 'Snowflake'",
+     "url": "https://www.rhs.org.uk/plants/104665/iberis-sempervirens-snowflake/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Evergreen (\"a compact evergreen sub-shrub\"). White flowers \"in late spring and early summer\" (colour table: spring and summer). Cultivation: \"Grows well in poor soils. Looks good in rock gardens or in walls. Can spread.\" Pruning: \"Trim lightly after flowering to maintain compactness.\" Hardiness H5. No planting month stated.",
+     "scope": "plant"
+    }
+   ],
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "evergreen_structure",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS foliage: evergreen."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "Months of flowering, evergreen_structure interest recorded in the interest section."
+     }
+    ]
    }
   },
   "iris-sibirica": {
@@ -9496,7 +10062,159 @@
   },
   "linaria-purpurea": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Slender violet-purple toadflax, flowers July to October (catalogue; RHS summer and early autumn). Seeds freely. Planting follows the RHS perennials guide.",
+    "missing": [
+     "Catalogue flowering to October versus RHS summer and early autumn: catalogue kept.",
+     "Seeds freely (V): can spread.",
+     "No genus growing guide read."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Linaria purpurea",
+     "url": "https://www.rhs.org.uk/plants/10291/linaria-purpurea/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous. Described as a \"vigorous perennial\" that \"often seeds freely\"; \"two-lipped violet-purple flowers\" in \"summer and early autumn\". Cultivation: \"Grow in moderately fertile, light, well-drained soil; sandy soil is ideal. Full sun essential.\" Pruning: \"After flowering, plants can be cut back to prevent self-seeding.\" Hardiness H6. No planting month stated (seed early spring, division or softwood cuttings in spring are propagation advice).",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Hardy (H6) deciduous perennial that seeds freely; the perennials guide is applied to container-grown plants."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "best",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "best",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Best Mar, Apr and Oct; other months possible if the ground is not frozen or waterlogged.",
+      "basis": {
+       "best": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "RHS months for spring and autumn planting; May and September are only partly covered so they are recorded as possible (about half-month rule)."
+       },
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "Container-grown perennials can be planted at other times \"as long as the ground isn't frozen or waterlogged\"."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "heavy_wet_soil",
+      "text": "Needs light, well-drained, ideally sandy soil in full sun.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     },
+     {
+      "key": "other",
+      "text": "Seeds freely; cut back after flowering to prevent self-seeding.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4,
+       10
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       9,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "lupinus-gallery-blue": {
@@ -9793,17 +10511,183 @@
   },
   "luzula-nivea": {
    "research": {
-    "status": "not_researched"
+    "status": "partial",
+    "checkedOn": "2026-12-13",
+    "summary": "Evergreen woodrush with small white summer flowers (catalogue June to July; RHS early to mid summer). RHS gives no planting months and this is not one of the grasses named in the RHS grass guide, so planting stays unknown.",
+    "missing": [
+     "Planting windows: not stated; unknown (evergreen shade perennial: generic rule NOT applied).",
+     "RHS text only available as a paraphrase; confirm at the URL before approval."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Luzula nivea",
+     "url": "https://www.rhs.org.uk/plants/10577/luzula-nivea/details",
+     "checked": "2026-12-13",
+     "quote": "NOTE: the page reader returned a paraphrase; confirm at the URL. Foliage: evergreen, slowly spreading perennial. Small shiny white flowers in loose clusters in early to mid summer. Cultivation: moist, humus-rich soil of poor to moderate fertility in partial to deep shade; tolerates sun only if the soil stays reliably moist. Pruning: none required. Hardiness H5. No planting month stated (seed in spring or autumn and division mid-spring to early summer are propagation advice).",
+     "scope": "plant"
+    }
+   ],
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       6,
+       7
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "evergreen_structure",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS (paraphrased): slowly spreading evergreen perennial."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "Months of flowering, evergreen_structure interest recorded in the interest section."
+     }
+    ]
    }
   },
   "lychnis-coronaria": {
    "research": {
-    "status": "not_researched"
+    "status": "partial",
+    "checkedOn": "2026-12-13",
+    "summary": "Silvery biennial or short-lived perennial rose campion, catalogue flowering July to September (RHS summer to late summer). No planting months, and short-lived, so planting stays unknown and the perennials guide is NOT applied.",
+    "missing": [
+     "Planting windows: not stated; unknown (biennial or short-lived: generic rule NOT applied).",
+     "Toxicity: not mentioned on the page.",
+     "Flowering: catalogue July to September versus RHS summer and late summer: catalogue kept."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Silene coronaria (Lychnis coronaria)",
+     "url": "https://www.rhs.org.uk/plants/518096/silene-coronaria/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Semi-evergreen, \"silvery-grey felted leaves\". \"A biennial or short-lived native perennial to 80cm tall.\" Listed as \"Annual Biennial Herbaceous Perennial\"; \"Native to GB/Ireland: No.\" \"vivid rose-purple flowers to around 3cm across, appear in late summer.\" Cultivation: \"Grow in any moderately fertile, well-drained soil in full sun or partial shade.\" Pruning: \"deadhead to prolong flowering.\" Hardiness H7. No planting month stated; propagate by seed.",
+     "scope": "plant"
+    }
+   ],
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "malva-sylvestris": {
    "research": {
-    "status": "not_researched"
+    "status": "partial",
+    "checkedOn": "2026-12-13",
+    "summary": "Common mallow, pink flowers July to September (catalogue; RHS summer and autumn). RHS gives no cultivation or planting advice beyond its natural habitat and the genus has annual, biennial and perennial members, so planting stays unknown.",
+    "missing": [
+     "Planting windows: not stated; unknown (lifespan uncertain; generic rule NOT applied).",
+     "Catalogue flowering July to September versus RHS summer and autumn: catalogue kept."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Malva sylvestris",
+     "url": "https://www.rhs.org.uk/plants/10799/malva-sylvestris/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Semi-evergreen. Listed as \"Herbaceous Perennial\"; genus note: Malva \"can be annuals, biennials or perennials.\" \"throws up flowering spikes up to 1.5m in height in summer and autumn\"; flowers \"notched and pink\". Cultivation: \"Occurs naturally, especially in the south of England, on disturbed ground and grassy verges\". Pruning: \"No pruning required\". Hardiness H5. No planting month stated.",
+     "scope": "plant"
+    }
+   ],
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "molinia-transparent": {
@@ -11140,12 +12024,227 @@
   },
   "phlox-subulata-emerald-cushion-blue": {
    "research": {
-    "status": "not_researched"
+    "status": "partial",
+    "checkedOn": "2026-12-13",
+    "summary": "Evergreen creeping phlox with lavender-blue flowers April to June (catalogue; RHS spring and summer). RHS gives no planting months and the perennials guide is NOT applied to this evergreen carpeter, so planting stays unknown.",
+    "missing": [
+     "Planting windows: not stated; unknown (evergreen groundcover: generic perennial rule NOT applied).",
+     "Catalogue flowering April to June versus RHS spring and summer: catalogue kept."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Phlox subulata 'Emerald Cushion Blue'",
+     "url": "https://www.rhs.org.uk/plants/75702/phlox-subulata-emerald-cushion-blue/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Evergreen. \"Flowers are lavender blue and appear in the spring and summer.\" Cultivation: \"Grow in fertile, moist soil in full sun or partial shade.\" Pruning: \"No pruning required\". Hardiness H6. No planting month stated.",
+     "scope": "plant"
+    }
+   ],
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       4,
+       5,
+       6
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "evergreen_structure",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS foliage: evergreen."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "Months of flowering, evergreen_structure interest recorded in the interest section."
+     }
+    ]
    }
   },
   "polemonium-caeruleum": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Blue Jacob's ladder, flowers June to July (catalogue; RHS early summer). Seeds freely. Planting follows the RHS perennials guide.",
+    "missing": [
+     "Seeds about freely (V).",
+     "No genus growing guide read."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Polemonium caeruleum",
+     "url": "https://www.rhs.org.uk/plants/13380/polemonium-caeruleum/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous; green spring and summer. \"sprays of blue flowers\" in \"early summer\" (colour table: summer). Cultivation: \"Grow in any fertile, moist but well-drained soil in full sun or partial shade.\" Pruning: \"No pruning required. Cut back foliage to ground level at the end of the season.\" The plant \"often seeds about rather freely.\" Hardiness H7. No planting month stated (seed in autumn or spring, division in spring are propagation advice).",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Hardy (H7) deciduous perennial; the perennials guide is applied to container-grown plants."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "best",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "best",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Best Mar, Apr and Oct; other months possible if the ground is not frozen or waterlogged.",
+      "basis": {
+       "best": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "RHS months for spring and autumn planting; May and September are only partly covered so they are recorded as possible (about half-month rule)."
+       },
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "Container-grown perennials can be planted at other times \"as long as the ground isn't frozen or waterlogged\"."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "other",
+      "text": "Often seeds about rather freely (RHS).",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       6,
+       7
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4,
+       10
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       9,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       6,
+       7
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "polystichum-setiferum": {
@@ -11675,7 +12774,179 @@
   },
   "rosa-the-fairy": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Repeat-flowering clear pink polyantha rose, June to November (catalogue; RHS summer into autumn). Bare-root best November and February to March; container-grown any time if the ground is neither frozen nor very dry.",
+    "missing": [
+     "Container-grown: no month is recorded as best; RHS says only \"all year round\".",
+     "Catalogue flowering to November versus RHS summer into autumn: catalogue kept.",
+     "RHS says the flowers are unscented (polyantha note): no scent interest is recorded."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Rosa The Fairy ('Poulfairy') (Poly)",
+     "url": "https://www.rhs.org.uk/plants/84140/rosa-the-fairy-poly/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous, \"very glossy dark green foliage\". \"Clear pink blooms\" that \"repeat-flower from summer into autumn\". Cultivation: \"Grows best in full sun with fertile, humus-rich, moist but well-drained soil\"; tolerates shade; suits low hedging. Pruning group 22. Hardiness H6. No planting month stated (cuttings and budding are propagation advice). The general polyantha note says flowers are unscented.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: Roses: Planting",
+     "url": "https://www.rhs.org.uk/plants/roses/planting",
+     "checked": "2026-12-13",
+     "quote": "Bare-root: \"Plant in late autumn at leaf fall, and from late winter to early spring, before growth resumes\"; avoid planting bare-root roses \"in the middle of winter when the ground is frozen\". Container-grown: \"Plant all year round, provided the ground is neither frozen, nor very dry.\" Replant disease: when replacing roses \"dig out the soil to a depth and width of 45cm\". \"Water well in dry spells for at least two summers after planting.\"",
+     "scope": "genus",
+     "scopeNote": "Genus page for roses; The Fairy is a rose (polyantha, RHS pruning group 22)."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "bare_root": {
+      "months": {
+       "1": "possible",
+       "2": "best",
+       "3": "best",
+       "4": "possible",
+       "5": "unknown",
+       "6": "unknown",
+       "7": "unknown",
+       "8": "unknown",
+       "9": "unknown",
+       "10": "unknown",
+       "11": "best",
+       "12": "possible"
+      },
+      "summary": "Best late autumn at leaf fall (November) and late winter to early spring (February to March); midwinter possible only if the ground is not frozen; April possible but late.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: bare-root \"late autumn at leaf fall, and from late winter to early spring, before growth resumes\". Late autumn mapped to November; late winter to early spring to February-March (editorial)."
+       },
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: avoid bare-root planting \"in the middle of winter when the ground is frozen\" (December and January are possible only when not frozen; editorial reading); April lies after \"early spring\" but is recorded possible."
+       }
+      }
+     },
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "possible",
+       "4": "possible",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "possible",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Container-grown roses can be planted all year round provided the ground is neither frozen nor very dry; no month is singled out as best.",
+      "basis": {
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: \"Plant all year round, provided the ground is neither frozen, nor very dry.\" All twelve months are possible, subject to the conditions; none is described as best."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "hot_dry_weather",
+      "text": "Do not plant when the ground is very dry; water well in dry spells for at least two summers after planting.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "other",
+      "text": "Replant disease: when replacing roses, dig out a 45 cm deep and wide hole and use soil from elsewhere.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       2,
+       3,
+       11
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       7,
+       8,
+       9,
+       10,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "rudbeckia-goldsturm": {
@@ -12249,12 +13520,367 @@
   },
   "sarcococca-hookeriana-var-humilis": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Evergreen winter-flowering sarcococca with very fragrant creamy flowers (catalogue January to March) followed by black berries; best planted April and October, possible all year. Flowering months need the owner's confirmation.",
+    "missing": [
+     "Flowering months: the catalogue says January to March; the owner stated December to March on 2 December 2026 (project decision, not a source); RHS says winter without months. Needs the owner to confirm which months the library should carry.",
+     "Berry months: RHS table gives black fruit summer and autumn; recorded editorially."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Sarcococca hookeriana var. humilis",
+     "url": "https://www.rhs.org.uk/plants/96875/sarcococca-hookeriana-var-humilis/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Evergreen, \"glossy, elliptic leaves\", green in all seasons. \"creamy-white flowers with crimson anthers\" in winter; \"very fragrant\"; \"followed by black berries\" (black fruit summer and autumn). Genus text: flowers \"in winter or spring\". Cultivation: \"Grow in moderately fertile, moist but well-drained humus-rich soil in shade\"; full sun may be tolerated in damp soil. Pruning group 8. Hardiness H5. No planting month stated.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow sarcococca (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/sarcococca/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"Although they can be planted all year round, shrubs establish best when planted in spring or autumn.\" Avoid full sun unless the soil is moist, drying winds and dry poor soil. Water well in dry spells for the first couple of seasons, \"moist but not soggy\". Flowers come in winter (no months given) and are \"richly scented\".",
+     "scope": "genus",
+     "scopeNote": "Genus guide for sarcococca; this plant is a Sarcococca."
+    },
+    {
+     "id": "S3",
+     "label": "RHS: How to grow shrubs (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/shrubs/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "Deciduous shrubs: \"from autumn through to early spring, as long as the soil isn't extremely wet or frozen\". Evergreen shrubs: \"Plant evergreen shrubs in October and April\" (Quick Facts); best planted in autumn or spring. Container-grown shrubs: \"at any time during the growing season\", avoiding \"hot or dry weather\". \"Newly planted shrubs should be watered regularly for at least the first two years\".",
+     "scope": "group",
+     "scopeNote": "Group guide for shrubs; this plant is an evergreen shrub (S1), so the evergreen wording (October and April) applies as supporting evidence."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "possible",
+       "4": "best",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "best",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Planting is possible all year; best in April and October (spring and autumn). Avoid hot or dry weather and frozen ground.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2",
+         "S3"
+        ],
+        "note": "S3: evergreen shrubs \"in October and April\"; S2: \"shrubs establish best when planted in spring or autumn\". April and October are the months both agree on; other spring and autumn months are recorded possible (editorial)."
+       },
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: \"they can be planted all year round\". Frozen ground is not mentioned by S2; it is an editorial common-sense condition."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "hot_dry_weather",
+      "text": "Avoid dry, poor soil and drying winds; water well in dry spells for the first couple of seasons, keeping soil moist but not soggy.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "cold_wind",
+      "text": "Plant where sheltered from drying winds.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground (not stated by RHS for this plant).",
+      "level": "E",
+      "sources": [
+       "S3"
+      ],
+      "note": "Editorial common-sense condition; the shrub guide quotes frozen soil only for deciduous shrubs."
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       1,
+       2,
+       3
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "scent",
+      "months": [
+       1,
+       2,
+       3
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS: \"very fragrant\" flowers; months follow the catalogue flowering months."
+     },
+     {
+      "type": "evergreen_structure",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS foliage: evergreen, green in all seasons."
+     },
+     {
+      "type": "fruit_berries",
+      "months": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "level": "E",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS colour table: black fruit in summer and autumn; mapped Jun-Nov (editorial)."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       4,
+       10
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       3,
+       6,
+       7,
+       8,
+       9,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "Months of flowering, scent, evergreen_structure interest recorded in the interest section."
+     }
+    ]
    }
   },
   "scabiosa-butterfly-blue": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Long-flowering pale blue scabious, July to September (catalogue; RHS early summer into autumn). Best planted in spring; autumn possible.",
+    "missing": [
+     "Catalogue flowering July to September versus RHS early summer into autumn: catalogue kept.",
+     "No scabious growing guide read."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Scabiosa 'Butterfly Blue'",
+     "url": "https://www.rhs.org.uk/plants/140073/scabiosa-butterfly-blue/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous; green spring to autumn. \"pale blue, pincushion flowers over a long period from early summer into autumn.\" Cultivation: \"Grow in full sun and protect from winter wet.\" Pruning: \"deadhead to prolong flowering, cut down stems in autumn.\" Hardiness H4 (-10 to -5). No planting month stated.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Hardy-through-most-of-the-UK (H4) herbaceous perennial that needs winter-wet protection, so autumn planting is conservative."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "best",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "possible",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Best Mar, Apr; other months possible if the ground is not frozen or waterlogged.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2 gives March to early May. Because this plant's own RHS page warns about winter wet, October is recorded as possible rather than best (conservative editorial rule used for every plant whose own page warns of winter wet)."
+       },
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "Container-grown perennials can be planted at other times \"as long as the ground isn't frozen or waterlogged\"."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "winter_wet",
+      "text": "Protect from winter wet.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     },
+     {
+      "key": "frost_tender",
+      "text": "Hardiness H4 only (hardy through most of the UK, -10 to -5).",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "sesleria-autumnalis": {
@@ -12425,7 +14051,95 @@
   },
   "stachys-byzantina-silver-carpet": {
    "research": {
-    "status": "not_researched"
+    "status": "partial",
+    "checkedOn": "2026-12-13",
+    "summary": "Evergreen silvery groundcover grown for foliage, with no flowering on the RHS page. RHS gives no planting months and the perennials guide is NOT applied to this evergreen, so planting stays unknown.",
+    "missing": [
+     "Planting windows: not stated; unknown (evergreen groundcover that dislikes winter wet: generic rule NOT applied).",
+     "Flowering: not described by RHS; catalogue gives none."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Stachys byzantina 'Silver Carpet'",
+     "url": "https://www.rhs.org.uk/plants/94455/stachys-byzantina-silver-carpet/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Evergreen; grey, silver and white in spring, summer, autumn and winter (colour table). The colour table lists no flowers and the page does not describe flowering. Cultivation: \"Grow in well-drained moderately fertile soil in full sun with protection from excessive winter wet\". Pruning: \"No pruning required\". Hardiness H7. No planting month stated (rooted sections removed in spring is division).",
+     "scope": "plant"
+    }
+   ],
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "foliage",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS colour table: grey, silver and white foliage in all four seasons."
+     },
+     {
+      "type": "evergreen_structure",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS foliage: evergreen."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "Months of foliage, evergreen_structure interest recorded in the interest section."
+     }
+    ]
    }
   },
   "stipa-gigantea": {
@@ -13244,7 +14958,149 @@
   },
   "verbascum-chaixii-album": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Spires of white flowers with purple stamens, June to August (catalogue and RHS). Planting follows the RHS perennials guide.",
+    "missing": [
+     "RHS text partly paraphrased; confirm wording at the URL before approval.",
+     "Longevity: not stated; genus includes biennials, so treat copy about permanence cautiously.",
+     "No genus growing guide read."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Verbascum chaixii 'Album'",
+     "url": "https://www.rhs.org.uk/plants/78507/verbascum-chaixii-album/details",
+     "checked": "2026-12-13",
+     "quote": "NOTE: parts of this page were returned as paraphrase; confirm at the URL. Foliage: semi-evergreen; green in all seasons. Listed as a \"Herbaceous Perennial\", not described as short-lived. \"Pure white flowers with purple stamens\" from June through August. Cultivation: alkaline, poor, well-drained soil in full sun; tolerates drought; in fertile soil it grows large and needs support. Pruning: \"Remove faded flower spikes.\" Hardiness H6. No planting month stated (root cuttings in winter are propagation advice).",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "RHS classes this verbascum as a herbaceous perennial (H6), so the perennials guide is applied to container-grown plants; the genus includes biennials but the page does not say this plant is one."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "best",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "best",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Best Mar, Apr and Oct; other months possible if the ground is not frozen or waterlogged.",
+      "basis": {
+       "best": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "RHS months for spring and autumn planting; May and September are only partly covered so they are recorded as possible (about half-month rule)."
+       },
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "Container-grown perennials can be planted at other times \"as long as the ground isn't frozen or waterlogged\"."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "heavy_wet_soil",
+      "text": "Needs poor, well-drained, alkaline soil in full sun; drought tolerant.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       6,
+       7,
+       8
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4,
+       10
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       9,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       6,
+       7,
+       8
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "verbena-bonariensis": {
@@ -13406,7 +15262,148 @@
   },
   "veronica-longifolia": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Purplish-blue speedwell spikes, flowers July to September (catalogue; RHS late summer and early autumn). Planting follows the RHS perennials guide.",
+    "missing": [
+     "Catalogue flowering from July versus RHS late summer: catalogue kept.",
+     "No genus growing guide read."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Veronica longifolia",
+     "url": "https://www.rhs.org.uk/plants/18847/veronica-longifolia/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous; green spring to autumn. \"densely packed spikes of tiny, tubular, purplish-blue flowers in late summer and early autumn.\" Cultivation: \"Grow in loamy, moderately fertile, moist but well-drained soil in full sun or partial shade.\" Pruning: \"Cut down once flowering finished.\" Hardiness H7. No planting month stated (division in autumn or spring is propagation advice).",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Hardy (H7) deciduous perennial; the perennials guide is applied to container-grown plants."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "best",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "best",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Best Mar, Apr and Oct; other months possible if the ground is not frozen or waterlogged.",
+      "basis": {
+       "best": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "RHS months for spring and autumn planting; May and September are only partly covered so they are recorded as possible (about half-month rule)."
+       },
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "Container-grown perennials can be planted at other times \"as long as the ground isn't frozen or waterlogged\"."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Needs moist but well-drained soil.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4,
+       10
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       9,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "veronicastrum-album": {
