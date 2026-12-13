@@ -109,6 +109,18 @@
       } catch (e) { sn.why = "The " + label + " snapshot could not be read (not valid JSON)."; }
       S.snaps[env] = sn;
     }
+    /* Live has no per-plant report of its own (the report is test-login-only and Live is public). When a valid record says Live runs the same build as Preview, and the Preview snapshot is valid, Live shows Preview's result, labelled as such. */
+    const lv = S.snaps.live, pv = S.snaps.preview;
+    if (lv && !lv.ok && pv && pv.ok) {
+      try {
+        const r = await fetch("./data/engine/live-same-build.json", { cache: "no-store" });
+        if (r.ok) {
+          const d = await r.json(), tree = x => x && /^[0-9a-f]{40}$/.test(x.tree || "") && /^[0-9a-f]{40}$/.test(x.commit || "");
+          if (d && d.schema === "engine-same-build/1" && d.environment === "live" && d.sameAs === "preview" && tree(d.live) && tree(d.preview) && d.live.tree === d.preview.tree && !isNaN(Date.parse(d.verifiedOn)))
+            S.snaps.live = { env: "live", label: "Live", ok: true, doc: pv.doc, via: d };
+        }
+      } catch (e) { /* stays Unknown */ }
+    }
   }
   function engineFor(p, env) {
     const sn = S.snaps[env];
@@ -136,7 +148,7 @@
   PC.cardHtml = function (p) {
     const a = EDITORIAL ? itemsOf(p.id) : [], dr = a.filter(i => status(i) !== "approved").length;
     const care = a.length ? '<span class="pcCare' + (dr ? " hasDraft" : "") + '" title="' + a.length + " care item(s), " + (a.length - dr) + " approved, " + dr + ' draft">Care ' + a.length + (dr ? " · " + dr + " draft" : "") + "</span>" : "";
-    const eng = ENVS.map(([env, label]) => { const e = engineFor(p, env), sn = S.snaps[env], tip = label + " engine: " + ENG_TEXT[e.st] + (e.st === "unknown" ? ". " + e.why : e.st === "conditional" ? " (" + e.r.conditions.eligible + " of " + e.r.conditions.total + " conditions)" : "") + (sn && sn.ok ? ". Snapshot " + sn.doc.retrievedAt.slice(0, 10) + ", commit " + sn.doc.build.commit.slice(0, 7) : "") + ". Eligible plants may be considered by the engine; they are not guaranteed to appear in a design.";
+    const eng = ENVS.map(([env, label]) => { const e = engineFor(p, env), sn = S.snaps[env], tip = label + " engine: " + ENG_TEXT[e.st] + (e.st === "unknown" ? ". " + e.why : e.st === "conditional" ? " (" + e.r.conditions.eligible + " of " + e.r.conditions.total + " conditions)" : "") + (sn && sn.via ? ". Same build as Preview (checked " + sn.via.verifiedOn + ")" : sn && sn.ok ? ". Snapshot " + sn.doc.retrievedAt.slice(0, 10) + ", commit " + sn.doc.build.commit.slice(0, 7) : "") + ". Eligible plants may be considered by the engine; they are not guaranteed to appear in a design.";
       return '<span class="pcEg" role="img" aria-label="' + esc(label + " engine: " + ENG_TEXT[e.st]) + '" title="' + esc(tip) + '"><i class="pcDot ' + DOT[e.st] + '"></i><b>' + label + "</b></span>"; }).join("");
     return '<div class="pcRow">' + care + '<span class="pcEng">' + eng + "</span></div>";
   };
@@ -191,7 +203,7 @@
       else if (e.st === "eligible") txt = "Eligible for the " + label + " engine.";
       else if (e.st === "no") txt = "Not eligible for the " + label + " engine.";
       else txt = "Eligible for the " + label + " engine in " + e.r.conditions.eligible + " of " + e.r.conditions.total + " conditions." + ((e.r.exclusions || []).length ? " Not eligible: " + e.r.exclusions.map(cond).join("; ") + "." : "");
-      const sn = S.snaps[env], meta = sn && sn.ok ? '<span class="pcMeta">Snapshot ' + esc(sn.doc.retrievedAt.slice(0, 10)) + ", commit " + esc(sn.doc.build.commit.slice(0, 7)) + ", gate " + esc(sn.doc.engine.plantGate || sn.doc.engine.line) + (sn.doc.policy ? ", policy " + esc(sn.doc.policy.version) : "") + "</span>" : "";
+      const sn = S.snaps[env], meta = sn && sn.via ? '<span class="pcMeta">Same build as Preview (Live ' + esc(sn.via.live.commit.slice(0, 7)) + ", Preview " + esc(sn.via.preview.commit.slice(0, 7)) + ", identical code tree, checked " + esc(sn.via.verifiedOn) + "). Live has no separate per-plant report; this is Preview's result.</span>" : sn && sn.ok ? '<span class="pcMeta">Snapshot ' + esc(sn.doc.retrievedAt.slice(0, 10)) + ", commit " + esc(sn.doc.build.commit.slice(0, 7)) + ", gate " + esc(sn.doc.engine.plantGate || sn.doc.engine.line) + (sn.doc.policy ? ", policy " + esc(sn.doc.policy.version) : "") + "</span>" : "";
       return '<div class="pcEngRow"><i class="pcDot ' + DOT[e.st] + '"></i><div><b>' + label + " engine:</b> " + esc(txt) + meta + "</div></div>";
     }).join("");
     return '<section class="pcSec"><h3>Composition engine</h3>' + rows + '<div class="pcMeta">' + EXPLAIN + "</div></section>";

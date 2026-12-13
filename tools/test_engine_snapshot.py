@@ -76,7 +76,9 @@ class Repository(unittest.TestCase):
         for env in E.ENVS:
             f = REPO / 'data/engine' / f'{env}.json'
             if f.is_file(): self.assertEqual(E.validate(json.loads(f.read_text()), IDS, env), [])
-        self.assertEqual(sorted(p.name for p in (REPO / 'data/engine').iterdir() if p.name not in ('preview.json', 'live.json')), ['README.md'])
+        self.assertEqual(sorted(p.name for p in (REPO / 'data/engine').iterdir() if p.name not in ('preview.json', 'live.json')), ['README.md', 'live-same-build.json'])
+        rec = json.loads((REPO / 'data/engine/live-same-build.json').read_text())   # the one hand-kept record: Live runs the same build as Preview (identical git tree)
+        self.assertEqual((rec['schema'], rec['environment'], rec['sameAs']), ('engine-same-build/1', 'live', 'preview')); self.assertEqual(rec['live']['tree'], rec['preview']['tree'])
 
     def test_test_fixtures_are_confined_to_tests(self):
         """The sample snapshots (commit c4253022ab, plant ids p-alpha...) exist only inside tools/test_care_ui.py's temporary site. Nothing shipped may contain them."""
