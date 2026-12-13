@@ -490,8 +490,31 @@ def quality(doc):
                 needs_attention=sum(1 for v in recs.values() if attention(v)))
 
 
+MANIFEST = TIMING.with_name('timing.manifest.json')
+
+
+def manifest_for(raw):
+    """The small integrity record the Control Centre checks before it installs a downloaded timing.json: the file's own SHA-256 and size, plus
+    counts of sections that are approved AND still valid. It is derived, never edited by hand."""
+    doc = json.loads(raw)
+    ok = {s: sum(1 for r in doc['plants'].values() if valid_approval(r, s)) for s in SECTIONS}
+    return dict(schema=doc['schema'], file='timing.json', sha256=hashlib.sha256(raw).hexdigest(), bytes=len(raw), plants=len(doc['plants']), updated=doc.get('updated'), approvedValid=ok)
+
+
+def write_manifest():
+    MANIFEST.write_text(json.dumps(manifest_for(TIMING.read_bytes()), indent=1) + '\n', encoding='utf-8')
+
+
+def cmd_manifest(a):
+    write_manifest(); print('wrote', MANIFEST.name)
+
+
 def cmd_check(a):
     doc = load(a.timing); errs = validate(doc, load_plants())
+    if a.timing == str(TIMING):
+        want = manifest_for(TIMING.read_bytes())
+        have = json.loads(MANIFEST.read_text(encoding='utf-8')) if MANIFEST.exists() else None
+        if have != want: errs.append('data/timing.manifest.json is missing or stale: run `python3 tools/timing_tool.py manifest` and commit it with timing.json')
     missing = sorted(set(load_plants()) - set(doc['plants']))
     if missing: errs.append(f'{len(missing)} catalogue plant(s) have no record (run init): {missing[:5]}')
     if errs: print('\n'.join(errs)); sys.exit(f'{len(errs)} problem(s) in {a.timing}')
@@ -529,7 +552,7 @@ def cmd_put(a):
     errs = validate_record(a.id, rec, plants[a.id])
     if errs: print('\n'.join(errs)); sys.exit(f'refused: {len(errs)} problem(s); nothing written')
     doc['plants'][a.id] = rec; doc['updated'] = datetime.date.today().isoformat()
-    TIMING.write_text(dump(doc), encoding='utf-8'); print(f'{a.id}: draft saved ({rec["research"]["status"]})')
+    TIMING.write_text(dump(doc), encoding='utf-8'); write_manifest(); print(f'{a.id}: draft saved ({rec["research"]["status"]})')
 
 
 def cmd_apply(a):
@@ -541,7 +564,7 @@ def cmd_apply(a):
     if errs: print('\n'.join(errs)); sys.exit(f'refused: {len(errs)} problem(s); nothing written')
     lost = [(p, s) for p, r in old['plants'].items() for s in SECTIONS if (r.get(s) or {}).get('status') == 'approved' and not (new['plants'].get(p, {}).get(s))]
     if lost: sys.exit(f'refused: approved section(s) removed: {lost}. Return them to draft first.')
-    new['updated'] = datetime.date.today().isoformat(); TIMING.write_text(dump(new), encoding='utf-8')
+    new['updated'] = datetime.date.today().isoformat(); TIMING.write_text(dump(new), encoding='utf-8'); write_manifest()
     ch = [(p, s) for p, r in new['plants'].items() for s in SECTIONS if r.get(s) != (old['plants'].get(p) or {}).get(s)]
     print(f'applied: {len(ch)} section(s) changed. Review with `git diff data/timing.json`, then commit.')
 
@@ -551,6 +574,7 @@ def main():
     for name, fn in (('check', cmd_check), ('status', cmd_status)):
         p = sub.add_parser(name); p.add_argument('--timing', default=str(TIMING)); p.set_defaults(fn=fn)
     sub.add_parser('init').set_defaults(fn=cmd_init)
+    sub.add_parser('manifest').set_defaults(fn=cmd_manifest)
     p = sub.add_parser('put'); p.add_argument('id'); p.add_argument('file'); p.add_argument('--force', action='store_true'); p.set_defaults(fn=cmd_put)
     p = sub.add_parser('apply'); p.add_argument('file'); p.add_argument('--allow-stale', action='store_true'); p.set_defaults(fn=cmd_apply)
     a = ap.parse_args(); a.fn(a)

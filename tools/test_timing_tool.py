@@ -548,4 +548,28 @@ class Cli(unittest.TestCase):
         p = self.run_tool(tmp, 'put', 'no-such-plant', str(f)); self.assertNotEqual(p.returncode, 0)
 
 
+class Manifest(unittest.TestCase):
+    """data/timing.manifest.json is what the Control Centre checks before it installs a downloaded timing.json."""
+    def test_committed_manifest_matches_the_committed_file(self):
+        raw = T.TIMING.read_bytes(); have = json.loads(T.MANIFEST.read_text(encoding='utf-8'))
+        self.assertEqual(have, T.manifest_for(raw))
+        self.assertEqual(have['sha256'], __import__('hashlib').sha256(raw).hexdigest()); self.assertEqual(have['bytes'], len(raw))
+
+    def test_counts_only_approved_and_still_valid_sections(self):
+        doc = T.load(); pid = next(k for k, r in doc['plants'].items() if (r.get('planting') or {}).get('forms'))
+        doc['plants'][pid] = approve(doc['plants'][pid], 'planting')
+        m = T.manifest_for(json.dumps(doc).encode())
+        self.assertEqual(m['approvedValid']['planting'], 1 if T.valid_approval(doc['plants'][pid], 'planting') else 0)
+        doc['plants'][pid]['planting']['conditions'] = doc['plants'][pid]['planting'].get('conditions', []) + [dict(key='x', text='changed after approval', level='E', sources=[], note='n')]
+        self.assertEqual(T.manifest_for(json.dumps(doc).encode())['approvedValid']['planting'], 0, 'an edited approval does not count')
+
+    def test_check_fails_when_the_manifest_is_stale(self):
+        tmp = Path(tempfile.mkdtemp()); (tmp / 'data').mkdir()
+        for f in ('timing.json', 'plants.json'): (tmp / 'data' / f).write_bytes((REPO / 'data' / f).read_bytes())
+        (tmp / 'data' / 'timing.manifest.json').write_text(json.dumps(dict(json.loads(T.MANIFEST.read_text()), bytes=1)))
+        (tmp / 'tools').mkdir(); (tmp / 'tools' / 'timing_tool.py').write_bytes((REPO / 'tools' / 'timing_tool.py').read_bytes())
+        p = subprocess.run([sys.executable, str(tmp / 'tools' / 'timing_tool.py'), 'check'], capture_output=True, text=True, cwd=tmp)
+        self.assertNotEqual(p.returncode, 0); self.assertIn('manifest', p.stdout + p.stderr)
+
+
 if __name__ == '__main__': unittest.main()

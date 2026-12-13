@@ -44,7 +44,13 @@ python3 tools/timing_tool.py status                      # progress: researched 
 # in the browser (?editorial=1): inspect, record a conflict decision, approve or return to draft per section, Download timing.json, then
 python3 tools/timing_tool.py apply ~/Downloads/timing.json
 ```
-Public visibility: `data/timing.json` is a public file like `data/care.json`; the browser shows timing only in the editorial view. This is not access control.
+Public visibility: `data/timing.json` is a public file like `data/care.json`; the browser shows timing only in the editorial view. This is not access control: the repository is public, so every field in the file (drafts, research notes, source excerpts, draft safety classifications) is readable by anyone. See "What is public" below.
+
+## How Marketing Studio receives it (automatic, no file transfer)
+`data/timing.manifest.json` is written by `put`, `apply` and `python3 tools/timing_tool.py manifest`, and `check` (so CI) fails if it is missing or stale. It holds the file's SHA-256 and size, the plant count and how many sections are approved *and still valid*. The Control Centre pulls `data/timing.manifest.json` and `data/timing.json` from `main` about every 15 minutes, installs the data only if size, SHA-256, schema and approval counts all agree, and otherwise keeps the last good snapshot and shows the error under Settings > Plant timing. Only merged `main` is read. Approval remains a deliberate click per section per plant in this browser; nothing is approved by the sync.
+
+## What is public
+Everything in `data/timing.json` is public while the repository is public: 252 source records with 1,240 verbatim third-party excerpts, research summaries and QA notes, 5 open source conflicts, 122 draft safety classifications for 107 plants, and all draft planting and interest content. The page only shows it with `?editorial=1`. Only approved sections are ever used by Marketing Studio.
 
 ## Schema v2 (evidence and quality pass, 2026-12-13)
 - **Sources** now have `evidence`: `verified` (the page was fetched and every `excerpts[]` line is verbatim in it; `python3 tools/timing_sources.py verify` re-checks all of them against the cached pages) or `summary` (not opened; blocks approval). `note` is a condensed paraphrase and is never a quotation; the old `quote` field is gone. `facts` hold values extracted by the tool (foliage, hardiness, flowering wording).

@@ -22,3 +22,4 @@
 .ptPill.attn{border-color:#c9a84c;color:#7a5d12;background:#fbf6e6}.ptQa{font-size:12px;color:var(--muted);margin:4px 0}.ptSafeNote{font-size:12px;color:#8a4a12;margin:2px 0}
 .ptSafe.none_found{color:var(--muted)}.ptSafe b{font-weight:600}
 .ptLvl.C{background:#e3e3ea;color:#44445a}.ptAcc{margin:4px 0;padding:4px 8px;border-radius:4px;font-size:12.5px}.ptAcc.no{background:#eef0f4;border-left:3px solid #8a8fa3}.ptAcc.yes{background:#e6f2e6;border-left:3px solid #4b8a4b}.ptEdNote{margin:6px 0;padding:5px 8px;background:#f8f3e3;border-left:3px solid #c9a227;font-size:12.5px}
+.ptPill.ready{background:#e3f1e5;color:#255c31;border-color:#9cc9a5}
