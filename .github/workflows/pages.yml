@@ -33,7 +33,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir _site
-          cp -r index.html care prices data assets downloads _site/
+          cp -r index.html care prices seasonality data assets downloads _site/
           rm -rf _site/data/care-source
           # The full timing research (drafts, notes, source wording) and its audit log are not served. Only the approved snapshot (data/timing-approved.*) is.
           rm -f _site/data/timing.json _site/data/timing-audit.jsonl
