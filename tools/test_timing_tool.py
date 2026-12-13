@@ -99,7 +99,8 @@ class MonthsAndUnknown(unittest.TestCase):
     def test_marketing_consistency(self):
         r = rec(); r['marketing']['opportunities'][0]['months'] = [3, 5]; self.assertTrue(any('plant_now' in e for e in errs(r)))
         r = rec(); r['marketing']['opportunities'][1]['months'] = [5]; self.assertTrue(any('plan_ahead' in e for e in errs(r)))
-        r = rec(); r['marketing']['opportunities'].append(dict(intent='enjoy', months=[7], note='x')); self.assertTrue(any('enjoy' in e for e in errs(r)))   # catalogue months the owner has not accepted
+        r = rec(); r['marketing']['opportunities'].append(dict(intent='enjoy', months=[7], note='x')); self.assertFalse(any('enjoy' in e for e in errs(r)))   # a PROPOSAL on catalogue months the owner has not accepted yet is allowed; it never fires (see eligibility)
+        r = rec(); r['marketing']['opportunities'].append(dict(intent='enjoy', months=[12], note='x')); self.assertTrue(any('enjoy' in e for e in errs(r)))    # not a flowering month
         r = accepted(rec()); r['marketing']['opportunities'] += [dict(intent='enjoy', months=[12], note='x')]; self.assertTrue(any('enjoy' in e for e in errs(r)))
         r = accepted(rec()); r['marketing']['opportunities'] += [dict(intent='enjoy', months=[7], note='x'), dict(intent='enjoy', months=[8], note='x')]; self.assertTrue(any('once each' in e for e in errs(r)))
 
@@ -293,10 +294,12 @@ class NoRecommendationFromWeakData(unittest.TestCase):
             if 'marketing' in blocked:
                 for m in range(1, 13): self.assertFalse(T.eligibility(rr, m)['plant_now'] or T.eligibility(rr, m)['plan_ahead'], (pid, m))
 
-    def test_crocosmia_has_no_best_month(self):
+    def test_crocosmia_container_has_no_best_month_but_dormant_corms_do(self):
         f = self.doc['plants']['crocosmia-lucifer']['planting']['forms']
-        self.assertFalse(any('best' in x['months'].values() for x in f.values()))
-        self.assertEqual(self.doc['plants']['crocosmia-lucifer']['research']['status'], 'conflict')
+        self.assertFalse(any('best' in x['months'].values() for k, x in f.items() if k == 'container'))
+        self.assertEqual(self.doc['plants']['crocosmia-lucifer']['research']['status'], 'researched')       # conflict decided 2026-12-13 (genus guide over the generic bulbs page)
+        self.assertEqual({k for k, v in f['dry_bulb']['months'].items() if v == 'best'}, {'3', '4', '5'})
+        self.assertTrue(self.doc['plants']['crocosmia-lucifer']['research']['conflicts'][0]['decision'])
 
     def test_only_best_months_ever_become_plant_now(self):
         for pid, r in self.doc['plants'].items():
@@ -323,6 +326,7 @@ class NoRecommendationFromWeakData(unittest.TestCase):
     def test_catalogue_is_never_overwritten_by_the_timing_file(self):
         for pid, r in self.doc['plants'].items():
             it = next((x for x in (r.get('interest') or {}).get('items', []) if x['type'] == 'flowering'), None)
+            if it and it['precision'] == 'unspecified': self.assertEqual(pid, 'taxus-baccata-topiary'); continue      # inconspicuous flowers: no monthly item
             if it: self.assertEqual(it['months'], T.months_of(PLANTS[pid].get('floweringStart'), PLANTS[pid].get('floweringEnd')), pid)
 
 
@@ -415,8 +419,8 @@ class RealDataSafeguards(unittest.TestCase):
                 self.assertEqual(self.months(rr, 'enjoy') + self.months(rr, 'enjoy_broad'), [], pid)
             if r['research']['status'] == 'conflict' and any('interest' in c['affects'] for c in r['research']['conflicts']):
                 self.assertFalse(T.valid_approval(rr, 'interest'), pid); self.assertEqual(self.months(rr, 'enjoy') + self.months(rr, 'enjoy_broad'), [], pid)
-        for pid in ('epimedium-sulphureum', 'anemone-hadspen', 'pulmonaria-blue-ensign', 'achillea-moonshine', 'crocosmia-lucifer'):
-            self.assertEqual(self.P[pid]['research']['status'], 'conflict', pid)
+        for pid in ('epimedium-sulphureum', 'anemone-hadspen', 'pulmonaria-blue-ensign', 'achillea-moonshine', 'crocosmia-lucifer'):    # all five conflicts were closed on 2026-12-13
+            self.assertTrue(all(c.get('decision') for c in self.P[pid]['research']['conflicts']), pid); self.assertNotEqual(self.P[pid]['research']['status'], 'conflict', pid)
         sc = approve_all(self.P['sarcococca-hookeriana-var-humilis'])
         self.assertEqual(self.months(sc, 'enjoy'), [1, 2])   # December and March stay out until the owner confirms the December-March reading for marketing
         for pid, r in self.P.items():
@@ -476,7 +480,7 @@ class Provenance(unittest.TestCase):
             for x in (r.get('interest') or {}).get('items', []):
                 if x.get('fromCatalogue'): n += 1; self.assertEqual((x['level'], x['precision'], x.get('sources')), ('C', 'catalogue_months', None), pid); self.assertNotIn('monthlyAcceptance', x, pid)
                 else: self.assertNotEqual(x['level'], 'C', pid)
-        self.assertEqual(n, 104)
+        self.assertEqual(n, 103)      # 104 catalogue flowering ranges; Taxus (inconspicuous flowers) carries none as a monthly item since 2026-12-13
 
     def test_validator_rejects_mislabelled_provenance(self):
         r = rec(); r['interest']['items'][0]['level'] = 'V'; self.assertTrue(any('level C' in e for e in errs(r)))                 # catalogue months cannot claim to be source verified
@@ -520,7 +524,7 @@ class Provenance(unittest.TestCase):
     def test_no_stored_enjoy_opportunity_without_accepted_or_source_months(self):
         for pid, r in self.P.items():
             for o in (r.get('marketing') or {}).get('opportunities', []):
-                if o['intent'] == 'enjoy': self.assertLessEqual(set(o['months']), T.enjoy_months(r['interest']['items']), pid)
+                if o['intent'] == 'enjoy': self.assertLessEqual(set(o['months']), T.proposable_enjoy_months(r['interest']['items']), pid)   # proposals only; eligibility() still needs accepted/source months
 
     def test_editorial_planting_months_keep_their_provenance(self):
         ed = ver = 0
@@ -544,6 +548,117 @@ class Provenance(unittest.TestCase):
         tmp = tempfile.mkdtemp(); f = Path(tmp) / 'r.json'; f.write_text(json.dumps(accepted(rec())))
         p = subprocess.run([sys.executable, str(REPO / 'tools/timing_tool.py'), 'put', next(iter(PLANTS)), str(f)], capture_output=True, text=True, cwd=tmp)
         self.assertNotEqual(p.returncode, 0); self.assertIn('acceptance', p.stdout + p.stderr)
+
+
+ENJOY_ONLY = ('briza-media', 'campanula-persicifolia-alba' , 'epimedium-sulphureum', 'iberis-sempervirens-snowflake', 'luzula-nivea', 'lychnis-coronaria', 'malva-sylvestris',
+              'phlox-subulata-emerald-cushion-blue', 'sesleria-autumnalis')        # no best planting month recorded (campanula is replaced below)
+ENJOY_ONLY = tuple(x for x in ENJOY_ONLY if x != 'campanula-persicifolia-alba')
+NO_ENJOY = ('carex-evergold', 'hakonechloa-macra', 'taxus-baccata-topiary')
+
+
+class EnjoyIndependentOfPlanting(unittest.TestCase):
+    """Correction pass 2026-12-13: an `enjoy` opportunity can exist without any planting window. Real records, approvals on copies only."""
+    @classmethod
+    def setUpClass(cls): cls.P = T.load()['plants']
+    def months(self, rr, key): return [m for m in range(1, 13) if T.eligibility(rr, m)[key]]
+
+    def test_schema_allows_an_enjoy_only_marketing_section_without_planting(self):
+        r = rec(); r.pop('planting'); r['marketing'] = dict(status='draft', opportunities=[dict(intent='enjoy', months=[7], note='x')]); self.assertEqual(errs(r), [])
+        self.assertEqual(T.needs(r), ['interest'])
+
+    def test_enjoy_only_plants_have_a_marketing_section_and_no_planting_intents(self):
+        for pid in ENJOY_ONLY:
+            r = self.P[pid]; ops = {o['intent']: o for o in r['marketing']['opportunities']}
+            self.assertEqual(set(ops), {'enjoy'}, pid); self.assertEqual(T.needs(r), ['interest'], pid)
+            self.assertFalse(any('best' in f['months'].values() for f in ((r.get('planting') or {}).get('forms') or {}).values()), pid)
+            rr = approve_all(r); self.assertTrue(T.valid_approval(rr, 'marketing') and T.valid_approval(rr, 'interest'), pid)
+            self.assertEqual(self.months(rr, 'plant_now') + self.months(rr, 'plan_ahead'), [], pid)            # unknown planting never recommends planting
+            self.assertEqual(self.months(rr, 'enjoy'), sorted(ops['enjoy']['months']), pid)
+
+    def test_enjoy_needs_interest_and_marketing_each_approved_and_accepted_months(self):
+        r = self.P['malva-sylvestris']
+        self.assertEqual(self.months(approve_all(r, skip=('marketing',)), 'enjoy'), [])                 # interest alone
+        self.assertEqual(self.months(approve_all(r, skip=('interest',)), 'enjoy'), [])                  # marketing alone
+        self.assertEqual(self.months(approve_all(r, accept=False), 'enjoy'), [])                        # approved but the owner has not accepted the catalogue months
+        self.assertEqual(self.months(approve_all(r), 'enjoy'), [7, 8, 9])
+        rr = approve_all(r); rr['interest']['items'][0]['months'] = [1]; self.assertFalse(T.valid_approval(rr, 'interest')); self.assertEqual(self.months(rr, 'enjoy'), [])   # editing approved content voids it
+        rr = approve_all(r); rr['marketing']['opportunities'][0]['months'] = [7]; self.assertFalse(T.valid_approval(rr, 'marketing')); self.assertEqual(self.months(rr, 'enjoy'), [])
+
+    def test_plant_now_and_plan_ahead_keep_their_planting_requirements(self):
+        r = self.P['salvia-amistad']; rr = approve_all(r)
+        self.assertEqual(self.months(rr, 'plant_now'), [5, 6]); self.assertEqual(self.months(rr, 'plan_ahead'), [1, 2, 3, 4, 9, 10, 11, 12][:0] + [m for m in range(1, 13) if m not in (5, 6) and any(1 <= (b - m) % 12 <= 4 for b in (5, 6))])
+        rp = approve_all(r, skip=('planting',)); self.assertEqual(self.months(rp, 'plant_now') + self.months(rp, 'plan_ahead'), []); self.assertTrue(self.months(rp, 'enjoy'))
+        rm = approve_all(r, skip=('marketing',)); self.assertEqual(self.months(rm, 'plant_now') + self.months(rm, 'plan_ahead') + self.months(rm, 'enjoy'), [])
+        rr['planting']['forms']['container']['months']['7'] = 'best'; self.assertEqual(self.months(rr, 'plant_now') + self.months(rr, 'plan_ahead'), [])    # edit after approval voids planting intents
+        self.assertTrue(self.months(rr, 'enjoy'), 'the interest side is unaffected')
+
+    def test_no_enjoy_where_flowers_are_inconspicuous_or_interest_is_year_round(self):
+        for pid in ('carex-evergold', 'taxus-baccata-topiary'): self.assertEqual(self.months(approve_all(self.P[pid]), 'enjoy'), [], pid)    # no monthly flowering item at all
+        for pid in NO_ENJOY: self.assertNotIn('enjoy', [o['intent'] for o in (self.P[pid].get('marketing') or {}).get('opportunities', [])], pid)   # Hakonechloa keeps its catalogue item but no Enjoy is proposed; the owner should not accept it
+        self.assertNotIn('enjoy', [o['intent'] for o in (self.P['taxus-baccata-topiary'].get('marketing') or {}).get('opportunities', [])])
+
+    def test_every_stored_enjoy_proposal_equals_the_default_acceptance_and_no_plant_invents_a_planting_window(self):
+        n = 0
+        for pid, r in self.P.items():
+            for o in (r.get('marketing') or {}).get('opportunities', []):
+                if o['intent'] != 'enjoy': continue
+                n += 1; it = next(x for x in r['interest']['items'] if x['type'] == 'flowering' and x.get('fromCatalogue'))
+                self.assertEqual(sorted(o['months']), T.default_acceptance_months(it), pid)
+        self.assertEqual(n, 12)
+        for pid in ENJOY_ONLY + ('briza-media', 'sesleria-autumnalis', 'iberis-sempervirens-snowflake', 'luzula-nivea', 'epimedium-sulphureum', 'phlox-subulata-emerald-cushion-blue', 'lychnis-coronaria', 'malva-sylvestris'):
+            self.assertFalse(any('best' in f['months'].values() for f in ((self.P[pid].get('planting') or {}).get('forms') or {}).values()), pid)   # no best month invented: planting stays unknown
+
+
+class InterestConflictsAfterCorrection(unittest.TestCase):
+    def test_closed_conflicts_do_not_block_flowering_interest_and_claim_no_winter_foliage(self):
+        P = T.load()['plants']
+        for pid in ('achillea-moonshine', 'anemone-hadspen', 'epimedium-sulphureum', 'pulmonaria-blue-ensign'):
+            self.assertTrue(T.valid_approval(approve_all(P[pid]), 'interest'), pid)
+            self.assertFalse(any(x['type'] in ('foliage', 'evergreen_structure') and set(x['months']) & {12, 1, 2} for x in P[pid]['interest']['items']), pid)
+
+
+class OwnerDecisions20261213(unittest.TestCase):
+    """Owner decisions D2-D10 of 2026-12-13 as they appear in the real draft data."""
+    @classmethod
+    def setUpClass(cls): cls.P = T.load()['plants']
+    def best(self, pid): return sorted(int(m) for f in self.P[pid]['planting']['forms'].values() for m, v in f['months'].items() if v == 'best')
+
+    def test_d4_d7_october_is_possible_not_best_for_frost_sensitive_and_short_lived_plants(self):
+        for pid in ('gaura-whirling', 'leucanthemum-becky', 'alcea-rosea-halo-white'):
+            self.assertEqual(self.best(pid), [3, 4], pid); self.assertEqual(self.P[pid]['planting']['forms']['container']['months']['10'], 'possible', pid)
+            ops = {o['intent']: o['months'] for o in self.P[pid]['marketing']['opportunities']}; self.assertEqual(ops['plant_now'], [3, 4], pid); self.assertNotIn(10, ops['plant_now'] + ops['plan_ahead'], pid)
+
+    def test_d3_possible_months_never_become_plant_now(self):
+        for pid, r in self.P.items():
+            rr = approve_all(r)
+            for m in range(1, 13):
+                e = T.eligibility(rr, m)
+                if e['plant_now']: self.assertIn(m, self.best(pid), (pid, m))
+        self.assertNotIn('possible', set(self.P['salvia-amistad']['planting']['forms']['container']['months'].values()))      # tender salvia: no year-round "possible"
+
+    def test_d5_retained_catalogue_months_are_labelled_editorial_estimates(self):
+        n = 0
+        for pid, r in self.P.items():
+            for i in (r.get('interest') or {}).get('items', []):
+                cc = i.get('catalogueCheck') or {}
+                if cc.get('verdict') == 'not_comparable': n += 1; self.assertIn('EDITORIAL ESTIMATE', cc['note'], pid)
+        self.assertEqual(n, 30)
+
+    def test_d6_sarcococca_enjoy_stays_january_february_and_the_discrepancy_is_recorded(self):
+        r = self.P['sarcococca-hookeriana-var-humilis']; it = next(x for x in r['interest']['items'] if x.get('fromCatalogue'))
+        self.assertEqual(it['months'], [1, 2, 3]); self.assertEqual(T.default_acceptance_months(it), [1, 2]); self.assertIn('CATALOGUE DISCREPANCY', it['catalogueCheck']['note'])
+        sc = approve_all(r); self.assertEqual([m for m in range(1, 13) if T.eligibility(sc, m)['enjoy']], [1, 2])
+
+    def test_d10_hakonechloa_has_no_enjoy_opportunity_luzula_has(self):
+        self.assertNotIn('enjoy', [o['intent'] for o in self.P['hakonechloa-macra']['marketing']['opportunities']])
+        self.assertEqual([o['months'] for o in self.P['luzula-nivea']['marketing']['opportunities'] if o['intent'] == 'enjoy'], [[6, 7]])
+
+    def test_everything_is_still_draft_with_no_approval_records(self):
+        for pid, r in self.P.items():
+            for n in T.SECTIONS:
+                sec = r.get(n) or {}
+                self.assertEqual(sec.get('status', 'draft'), 'draft', (pid, n))
+                for k in ('approvedHash', 'approvedOn', 'approval', 'approvedDeps'): self.assertNotIn(k, sec, (pid, n))
 
 
 class Committed(unittest.TestCase):

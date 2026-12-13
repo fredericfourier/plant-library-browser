@@ -44,7 +44,7 @@
  "export": {
   "source": "data/timing.json",
   "tool": "tools/export_timing.py",
-  "sourceSha256": "e621f32163518427c45af79d9477ce2d872090dadfb683ec1e2083649b727a56"
+  "sourceSha256": "14f6bf9d63379078fdb6dc81fb6dc73da3b2e945dcd3656867aad988afb01200"
  },
  "plants": {
   "acanthus-mollis": {
@@ -55,16 +55,7 @@
   },
   "achillea-moonshine": {
    "research": {
-    "status": "conflict",
-    "conflicts": [
-     {
-      "id": "C1",
-      "affects": [
-       "interest"
-      ],
-      "decision": ""
-     }
-    ],
+    "status": "researched",
     "safetyStatus": "none_found"
    }
   },
@@ -106,16 +97,7 @@
   },
   "anemone-hadspen": {
    "research": {
-    "status": "conflict",
-    "conflicts": [
-     {
-      "id": "C1",
-      "affects": [
-       "interest"
-      ],
-      "decision": ""
-     }
-    ],
+    "status": "researched",
     "safetyStatus": "none_found"
    }
   },
@@ -199,7 +181,7 @@
   },
   "campanula-persicifolia-alba": {
    "research": {
-    "status": "partial",
+    "status": "researched",
     "safetyStatus": "none_found"
    }
   },
@@ -229,17 +211,7 @@
   },
   "crocosmia-lucifer": {
    "research": {
-    "status": "conflict",
-    "conflicts": [
-     {
-      "id": "C1",
-      "affects": [
-       "marketing",
-       "planting"
-      ],
-      "decision": ""
-     }
-    ],
+    "status": "researched",
     "safetyStatus": "none_found"
    }
   },
@@ -311,16 +283,7 @@
   },
   "epimedium-sulphureum": {
    "research": {
-    "status": "conflict",
-    "conflicts": [
-     {
-      "id": "C1",
-      "affects": [
-       "interest"
-      ],
-      "decision": ""
-     }
-    ],
+    "status": "partial",
     "safetyStatus": "none_found"
    }
   },
@@ -613,16 +576,7 @@
   },
   "pulmonaria-blue-ensign": {
    "research": {
-    "status": "conflict",
-    "conflicts": [
-     {
-      "id": "C1",
-      "affects": [
-       "interest"
-      ],
-      "decision": ""
-     }
-    ],
+    "status": "researched",
     "safetyStatus": "none_found"
    }
   },
@@ -646,7 +600,7 @@
   },
   "salvia-amistad": {
    "research": {
-    "status": "partial",
+    "status": "researched",
     "safetyStatus": "none_found"
    }
   },

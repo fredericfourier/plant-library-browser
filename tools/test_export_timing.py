@@ -9,7 +9,7 @@ import export_timing as X
 from test_timing_tool import stamp, accepted
 
 REPO = T.ROOT
-THREE = ('achillea-moonshine', 'anemone-hadspen', 'pulmonaria-blue-ensign')      # open evergreen/deciduous conflict: interest cannot be approved, marketing can
+THREE = ('achillea-moonshine', 'anemone-hadspen', 'pulmonaria-blue-ensign')      # evergreen/deciduous conflict closed on 2026-12-13 by NOT claiming winter foliage: flowering interest is approvable
 DOC = T.load()
 
 
@@ -29,26 +29,29 @@ def ev(r, m): return T.eligibility(r, m)
 
 
 class ThreePlants(unittest.TestCase):
-    """The scratch test's 36 differences: conflicted interest plus an approved marketing section whose old hash covered the interest content."""
-    def test_interest_cannot_be_approved_but_marketing_can(self):
+    """The scratch test's 36 differences: a conflicted interest plus an approved marketing section whose old hash covered the interest content. Since the 2026-12-13 correction pass the
+    evergreen/deciduous conflict is closed by not claiming winter foliage, so these plants' flowering interest can be approved; their marketing still only relies on planting."""
+    def test_interest_is_approvable_once_the_conflict_is_closed_and_marketing_still_needs_only_planting(self):
         for pid in THREE:
             r = approve_what_is_approvable(DOC['plants'][pid])
-            self.assertFalse(T.valid_approval(r, 'interest'), pid); self.assertTrue(T.valid_approval(r, 'marketing'), pid); self.assertTrue(T.valid_approval(r, 'planting'), pid)
+            self.assertTrue(T.valid_approval(r, 'interest'), pid); self.assertTrue(T.valid_approval(r, 'marketing'), pid); self.assertTrue(T.valid_approval(r, 'planting'), pid)
             self.assertEqual(T.needs(r), ['planting'], pid)             # their marketing sections only rely on planting
+            self.assertTrue(all(c.get('decision') for c in r['research']['conflicts']), pid)
+            self.assertFalse(any(x['type'] == 'foliage' and x['precision'] == 'season_mapped' and set(x['months']) & {12, 1, 2} for x in r['interest']['items']), pid)   # no winter foliage claimed
 
     def test_snapshot_gives_exactly_the_same_answers_for_all_months(self):
         full = all_approved(); snap = X.build(full)
         for pid in THREE:
             s = snap['plants'][pid]
-            self.assertNotIn('interest', s); self.assertTrue(T.valid_approval(s, 'marketing'), pid)
+            self.assertTrue(T.valid_approval(s, 'marketing'), pid)
             for m in range(1, 13): self.assertEqual(ev(full['plants'][pid], m), ev(s, m), (pid, m))
             self.assertTrue(any(ev(s, m)['plant_now'] or ev(s, m)['plan_ahead'] for m in range(1, 13)), pid)
-            self.assertFalse(any(ev(s, m)['enjoy'] or ev(s, m)['enjoy_broad'] for m in range(1, 13)), pid)
+            self.assertTrue(any(ev(s, m)['enjoy'] for m in range(1, 13)), pid)      # interest approved + months accepted: flowering Enjoy works
 
     def test_no_conflict_description_leaves_the_repository_in_the_snapshot(self):
         snap = X.build(all_approved()); text = json.dumps(snap)
         for pid in THREE:
-            self.assertEqual([c['affects'] for c in snap['plants'][pid]['research']['conflicts']], [c['affects'] for c in DOC['plants'][pid]['research']['conflicts']])
+            self.assertNotIn('conflicts', snap['plants'][pid]['research'])          # a closed conflict leaves no description in the snapshot
             for c in DOC['plants'][pid]['research']['conflicts']:
                 self.assertNotIn(c['topic'], text); self.assertNotIn('"positions"', text)
 
@@ -211,13 +214,17 @@ class ApproveCommand(Workspace):
 
     def test_refuses_conflicts_weak_evidence_unknown_and_changes_nothing(self):
         before = (self.d / 'data/timing.json').read_bytes()
-        for pid, sec in (('anemone-hadspen', 'interest'), ('crocosmia-lucifer', 'planting')):
+        d = self.doc(); c = d['plants']['anemone-hadspen']['research']['conflicts'][0]; c.pop('decision'); d['plants']['anemone-hadspen']['research']['status'] = 'conflict'      # reopen a conflict in the temporary copy
+        (self.d / 'data/timing.json').write_text(T.dump(d), encoding='utf-8'); before = (self.d / 'data/timing.json').read_bytes()
+        for pid, sec in (('anemone-hadspen', 'interest'), ('iberis-sempervirens-snowflake', 'planting')):         # open conflict; planting unknown (no section)
             p = self.run_tool('timing_tool.py', 'approve', '--list', self.lst([('lavandula-hidcote', 'planting'), (pid, sec)]), '--authorisation', self.REF)
             self.assertNotEqual(p.returncode, 0, (pid, sec)); self.assertIn('REFUSED ' + pid + '.' + sec, p.stdout)
             self.assertEqual((self.d / 'data/timing.json').read_bytes(), before, 'atomic: nothing written when any listed section is refused')
         self.assertEqual(self.audit(), [])
 
     def test_skip_refused_approves_the_rest(self):
+        d0 = self.doc(); d0['plants']['anemone-hadspen']['research']['conflicts'][0].pop('decision'); d0['plants']['anemone-hadspen']['research']['status'] = 'conflict'
+        (self.d / 'data/timing.json').write_text(T.dump(d0), encoding='utf-8')
         p = self.run_tool('timing_tool.py', 'approve', '--skip-refused', '--list', self.lst([('lavandula-hidcote', 'planting'), ('anemone-hadspen', 'interest')]), '--authorisation', self.REF)
         self.assertEqual(p.returncode, 0, p.stdout + p.stderr); d = self.doc()['plants']
         self.assertEqual(d['lavandula-hidcote']['planting']['status'], 'approved'); self.assertEqual(d['anemone-hadspen']['interest']['status'], 'draft')
@@ -273,16 +280,16 @@ class IndependentApprovalAndAuditStates(unittest.TestCase):
             for i in intents: self.assertEqual(self.months(r, i), [], (dep, i))
             self.assertEqual(T.approval_state(r, dep), 'never_approved')
 
-    def test_three_plants_never_approved_interest_stays_off_and_is_reported_never_approved(self):
+    def test_three_plants_interest_approved_enjoy_still_needs_accepted_months(self):
         for pid in THREE:
             r = approve_what_is_approvable(DOC['plants'][pid])
-            self.assertEqual(T.approval_state(r, 'interest'), 'never_approved', pid)
+            self.assertEqual(T.approval_state(r, 'interest'), 'approved', pid)
             self.assertEqual(T.approval_state(r, 'planting'), 'approved', pid)
             self.assertEqual(T.approval_state(r, 'marketing'), 'approved', pid)
-            self.assertEqual(self.months(r, 'enjoy') + self.months(r, 'enjoy_broad'), [], pid)
+            self.assertEqual(self.months(r, 'enjoy_broad'), [], pid)                 # no season-mapped (winter foliage) claim
+            self.assertEqual(self.months(r, 'enjoy'), sorted(T.enjoy_months(r['interest']['items'])), pid)
             self.assertTrue(any(ev(r, m)['plant_now'] or ev(r, m)['plan_ahead'] for m in range(1, 13)), pid)
-            snap = X.build({**DOC, 'plants': {pid: r}})['plants'][pid]
-            self.assertNotIn('interest', snap, pid)
+            raw = copy.deepcopy(r); raw['interest']['items'][0].pop('monthlyAcceptance'); self.assertEqual(self.months(approve_what_is_approvable(DOC['plants'][pid], accept=False), 'enjoy'), [], pid)   # not accepted: nothing
 
     def test_states_never_approved_approved_invalidated(self):
         r = accepted(DOC['plants'][self.PID]); ev_log = []

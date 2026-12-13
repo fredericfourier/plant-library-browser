@@ -330,7 +330,7 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
             best = set(); known_forms = (pl or {}).get('forms') or {} if isinstance(pl, dict) else {}
             for f in known_forms.values():
                 if isinstance(f, dict) and isinstance(f.get('months'), dict): best |= {int(k) for k, v in f['months'].items() if v == 'best' and k in MONTH_KEYS}
-            enjoy = enjoy_months((it or {}).get('items') or []) if isinstance(it, dict) else set()
+            enjoy = proposable_enjoy_months((it or {}).get('items') or []) if isinstance(it, dict) else set()
             seen = set()
             for n, o in enumerate(ops if isinstance(ops, list) else []):
                 ow = f'{w}.marketing.opportunities[{n}]'
@@ -342,7 +342,7 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
                 if not nfc(o.get('note')): e.append(f'{ow}: note (editorial reasoning) is required')
                 if o['intent'] == 'plant_now' and not set(ms) <= best: e.append(f'{ow}: plant_now months must all be "best" planting months for some recorded form')
                 if o['intent'] == 'plan_ahead' and not all(any(1 <= (b - m) % 12 <= 4 for b in best) for m in ms): e.append(f'{ow}: plan_ahead months must each fall 1 to 4 months before a "best" planting month')
-                if o['intent'] == 'enjoy' and not set(ms) <= enjoy: e.append(f'{ow}: enjoy months must be source-stated months or catalogue months the owner accepted (monthlyAcceptance); season-mapped, year-round or month-less interest never gives a monthly opportunity')
+                if o['intent'] == 'enjoy' and not set(ms) <= enjoy: e.append(f'{ow}: enjoy months must lie inside source-stated months or the catalogue flowering months (a proposal until the owner accepts them with monthlyAcceptance); season-mapped, year-round or month-less interest never gives a monthly opportunity')
     sf = rec.get('safety')
     if sf is not None:
         if not isinstance(sf, dict) or set(sf) - SECTION_KEYS['safety']: e.append(f'{w}.safety: not an object or unknown field(s)')
@@ -414,6 +414,16 @@ def enjoy_months(items):
         if x.get('precision') == 'source_months': out |= {m for m in x.get('months') or [] if type(m) is int}
         elif x.get('precision') == 'catalogue_months' and isinstance(x.get('monthlyAcceptance'), dict) and x['monthlyAcceptance'].get('accepted') is True:
             out |= {m for m in x['monthlyAcceptance'].get('months') or [] if type(m) is int and m in (x.get('months') or [])}
+    return out
+
+
+def proposable_enjoy_months(items):
+    """Months an `enjoy` marketing opportunity may PROPOSE: source-stated months and original catalogue flowering months. Wider than enjoy_months() on purpose: an enjoy opportunity can be
+    prepared (as a draft) before the owner has accepted the catalogue months, and an enjoy opportunity needs NO planting window. It never fires early: eligibility() still requires the month
+    to be in enjoy_months() (source-stated or owner-accepted), so months that are only proposed produce nothing. Season-mapped, year-round and month-less interest never counts."""
+    out = set()
+    for x in items or []:
+        if isinstance(x, dict) and x.get('precision') in ENJOY_PRECISION: out |= {m for m in x.get('months') or [] if type(m) is int}
     return out
 
 

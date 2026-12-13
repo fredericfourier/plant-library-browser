@@ -204,7 +204,7 @@
        "pageMonths": [
         8
        ],
-       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range."
+       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range. EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -254,9 +254,9 @@
   },
   "achillea-moonshine": {
    "research": {
-    "status": "conflict",
+    "status": "researched",
     "checkedOn": "2026-12-13",
-    "summary": "Hardy silver-grey-leaved achillea with yellow flowers June to August (catalogue); foliage listed in winter by RHS.",
+    "summary": "Hardy silver-grey-leaved achillea with yellow flowers June to August (catalogue). RHS lists the foliage habit both as evergreen and as herbaceous, so no winter foliage interest is claimed.",
     "missing": [
      "No achillea growing guide could be read, so no genus-specific planting statement.",
      "No statement on seedheads.",
@@ -278,14 +278,16 @@
       ],
       "affects": [
        "interest"
-      ]
+      ],
+      "decision": "Foliage habit (evergreen or deciduous) left unresolved and NOT claimed. No winter foliage interest is recorded, so the conflict does not affect the flowering interest, which is independently supported. Applied on the owner's instruction of 2026-12-13; the habit itself remains unknown."
      }
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
      "conflict C1 recorded and left unresolved: Evergreen or deciduous habit",
      "final pass: Enjoy months [1, 2, 6, 7, 8, 12] reduced to [6, 7, 8]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: evergreen/deciduous conflict closed by NOT claiming winter foliage; flowering interest stays usable"
     ]
    },
    "sources": [
@@ -449,21 +451,6 @@
        ],
        "note": "The RHS page and the catalogue agree; no correction proposed. (Comparison is at season level only.)"
       }
-     },
-     {
-      "type": "foliage",
-      "months": [
-       12,
-       1,
-       2
-      ],
-      "precision": "season_mapped",
-      "level": "E",
-      "sources": [
-       "S1"
-      ],
-      "sourceWording": "Colour & Scent table (foliage, tool-extracted): Winter: Grey, Silver, Green",
-      "note": "The page lists this in the Colour & Scent table by season; converting each season to months (Mar-May, Jun-Aug, Sep-Nov, Dec-Feb) is an editorial convention."
      }
     ]
    },
@@ -1223,14 +1210,16 @@
    "research": {
     "status": "partial",
     "checkedOn": "2026-12-13",
-    "summary": "Hollyhock listed by RHS as annual, biennial or short-lived perennial, flowers June to August (catalogue; RHS summer). Planting: Best March to April and October. Other months possible for pot-grown plants.",
+    "summary": "Hollyhock listed by RHS as annual, biennial or short-lived perennial, flowers June to August (catalogue; RHS summer). Planting: Best March to April; October possible. Other months possible for pot-grown plants.",
     "missing": [
      "Hollyhock rust susceptibility (V); no marketing implications recorded.",
      "Whether plants are sold as plugs, bare-root or container-grown is not known to the library."
     ],
     "qa": [
      "planting window rebuilt from the genus growing guide: Best March to April and October. Other months possible for pot-grown plants.",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "owner decision 2026-12-13: D7: short-lived plant bought as young plants; March-April best, October possible, no longevity implied",
+     "owner decision 2026-12-13: D7: planting guidance is for young plants only (March-April best, October possible where appropriate); no longevity or perennial claim is made"
     ]
    },
    "sources": [
@@ -1320,11 +1309,11 @@
        "7": "possible",
        "8": "possible",
        "9": "possible",
-       "10": "best",
+       "10": "possible",
        "11": "possible",
        "12": "possible"
       },
-      "summary": "Best March to April and October. Other months possible for pot-grown plants.",
+      "summary": "Best March to April; other months possible (October included) if the ground is not frozen or waterlogged.",
       "basis": {
        "best": {
         "level": "E",
@@ -1332,7 +1321,7 @@
          "S2",
          "S3"
         ],
-        "note": "The guide says spring or autumn without months; the months come from the RHS perennials guide. Hollyhocks are short-lived, so applying the perennial months is an editorial choice."
+        "note": "The guide says spring or autumn without months; the months come from the RHS perennials guide. Hollyhocks are short-lived, so applying the perennial months is an editorial choice. Owner decision 2026-12-13 (D7: short-lived plant bought as young plants; March-April best, October possible, no longevity implied)."
        },
        "possible": {
         "level": "V",
@@ -1391,8 +1380,7 @@
       "intent": "plant_now",
       "months": [
        3,
-       4,
-       10
+       4
       ],
       "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
      },
@@ -1401,10 +1389,6 @@
       "months": [
        1,
        2,
-       6,
-       7,
-       8,
-       9,
        11,
        12
       ],
@@ -1797,22 +1781,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Flowers to 8cm across are vivid deep rosy-purple, in crowded spherical umbels, of often up to 50 or more star-shaped flowers, in summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
-       "proposedMonths": [
-        6,
-        7,
-        8
-       ]
+       "note": "The RHS gives only a bare season ('0 or more star-shaped flowers, in summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -1868,7 +1842,7 @@
   },
   "anemone-hadspen": {
    "research": {
-    "status": "conflict",
+    "status": "researched",
     "checkedOn": "2026-12-13",
     "summary": "Hardy pink Japanese anemone, flowers August to October (catalogue). Best planted in spring; autumn possible (winter wet).",
     "missing": [
@@ -1892,12 +1866,15 @@
       ],
       "affects": [
        "interest"
-      ]
+      ],
+      "decision": "Foliage habit (evergreen or deciduous) left unresolved and NOT claimed. No winter foliage interest is recorded, so the conflict does not affect the flowering interest, which is independently supported. Applied on the owner's instruction of 2026-12-13; the habit itself remains unknown."
      }
     ],
     "qa": [
      "conflict C1 recorded and left unresolved: Evergreen or deciduous habit",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: removed a duplicate condition entry",
+     "correction pass 2026-12-13: evergreen/deciduous conflict closed by NOT claiming winter foliage; flowering interest stays usable"
     ]
    },
    "sources": [
@@ -2031,20 +2008,13 @@
       "text": "Do not plant into waterlogged ground.",
       "level": "V",
       "sources": [
+       "S2",
        "S3"
       ]
      },
      {
       "key": "hot_dry_weather",
       "text": "Avoid planting in extreme weather, especially hot, dry conditions.",
-      "level": "V",
-      "sources": [
-       "S2"
-      ]
-     },
-     {
-      "key": "waterlogged_soil",
-      "text": "Avoid waterlogged soil.",
       "level": "V",
       "sources": [
        "S2"
@@ -2084,9 +2054,8 @@
         8,
         9
        ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [8, 9]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
-        7,
         8,
         9
        ]
@@ -2143,7 +2112,8 @@
      "Because this plant's own RHS page warns about winter wet, October is recorded as possible rather than best (a conservative editorial rule used for every plant whose own page warns of winter wet; the group guide itself names autumn as a good time)."
     ],
     "qa": [
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: removed a duplicate condition entry"
     ]
    },
    "sources": [
@@ -2276,20 +2246,13 @@
       "text": "Do not plant into waterlogged ground.",
       "level": "V",
       "sources": [
+       "S2",
        "S3"
       ]
      },
      {
       "key": "hot_dry_weather",
       "text": "Avoid planting in extreme weather, especially hot, dry conditions.",
-      "level": "V",
-      "sources": [
-       "S2"
-      ]
-     },
-     {
-      "key": "waterlogged_soil",
-      "text": "Avoid waterlogged soil.",
       "level": "V",
       "sources": [
        "S2"
@@ -2768,7 +2731,7 @@
         6,
         7
        ],
-       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range."
+       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range. EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -2976,18 +2939,17 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "wider",
+       "verdict": "narrower",
        "sources": [
         "S1"
        ],
        "pageWording": "Masses of violet-blue, yellow-centred, daisy-like flowers to 2cm across, are produced in sprays from early autumn",
        "pageMonths": [
-        9
+        9,
+        10,
+        11
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
-       "proposedMonths": [
-        9
-       ]
+       "note": "RHS says flowers are produced 'from early autumn' with no end date, so it does not exclude October. Catalogue Sep-Oct lies inside the period; kept (correction pass 2026-12-13)."
       }
      },
      {
@@ -4195,7 +4157,8 @@
      "Catalogue flowering May to August versus RHS late spring to summer: catalogue kept."
     ],
     "qa": [
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: planting left unknown: not named in the RHS grass guide"
     ]
    },
    "sources": [
@@ -4367,6 +4330,21 @@
        ],
        "note": "The RHS page and the catalogue agree; no correction proposed. (Comparison is at season level only.)"
       }
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       5,
+       6,
+       7,
+       8
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
      }
     ]
    },
@@ -5031,22 +5009,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Upright stems produce rounded clusters of bell-shaped, violet-blue flowers in summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
-       "proposedMonths": [
-        6,
-        7,
-        8
-       ]
+       "note": "The RHS gives only a bare season ('ll-shaped, violet-blue flowers in summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -5096,16 +5064,18 @@
   },
   "campanula-persicifolia-alba": {
    "research": {
-    "status": "partial",
+    "status": "researched",
     "checkedOn": "2026-12-13",
-    "summary": "Evergreen white peach-leaved bellflower, flowers June to August (catalogue; RHS summer), that dislikes wet winters. RHS gives no planting months and the perennials guide is NOT applied to this evergreen perennial, so planting stays unknown.",
+    "summary": "Evergreen white peach-leaved bellflower, flowers June to August (catalogue; RHS early and mid summer), that dislikes wet winters. Planting follows the RHS perennials guide (editorial application): best March to April.",
     "missing": [
      "Planting windows: not stated; unknown (evergreen perennial that dislikes wet winters: generic rule NOT applied).",
      "RHS text only available as a paraphrase; confirm at the URL before approval.",
      "Winter foliage interest: page lists green foliage in all seasons only."
     ],
     "qa": [
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: planting: perennials guide applied (the RHS border campanula guide links to it); Mar-Apr best, Oct possible (winter wet) - editorial",
+     "owner decision 2026-12-13: D8: planting window is an editorial interpretation, distinct from plant-specific source evidence"
     ]
    },
    "sources": [
@@ -5154,8 +5124,90 @@
        }
       }
      }
+    },
+    {
+     "id": "S2",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "evidence": "verified",
+     "note": "RHS guide page, read in full from the page itself on 2026-12-13. The excerpts are the verbatim planting wording relied on; they are not the whole page.",
+     "excerpts": [
+      "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist.",
+      "They can be planted at any time as long as the ground isn't frozen or waterlogged",
+      "Barerooted plants These need to be planted at the optimum times, mentioned above.",
+      "Timing - Autumn until spring",
+      "Container-grown plants Sold throughout the year at garden centres and nurseries."
+     ],
+     "scope": "group",
+     "scopeNote": "Hardy (H7) semi-evergreen herbaceous perennial; the perennials guide is applied to container-grown plants, but the page warns of winter wet so autumn is conservative."
     }
    ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "best",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "possible",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Best March to April; other months possible if the ground is not frozen or waterlogged. October is possible, not best, because the plant dislikes wet winters.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2",
+         "S1"
+        ],
+        "note": "S2 gives March to early May for spring planting of perennials (the RHS border campanula guide links to this guide). Applying the perennials guide to this evergreen perennial is editorial. October is possible, not best, because S1 says it dislikes wet winters (the winter-wet rule)."
+       },
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "Container-grown perennials can be planted at other times 'as long as the ground isn't frozen or waterlogged'."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "winter_wet",
+      "text": "Dislikes wet winters.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
    "interest": {
     "status": "draft",
     "items": [
@@ -5208,6 +5260,38 @@
      }
     ]
    },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4
+      ],
+      "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       6,
+       7,
+       8
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
+     }
+    ]
+   },
    "safety": {
     "status": "draft",
     "items": [
@@ -5231,6 +5315,10 @@
     "missing": [
      "Best planting month: not stated for carex; unknown. Dec-Feb unknown.",
      "The grass guide notes carex can be used in winter container planting (V) but gives no planting month."
+    ],
+    "qa": [
+     "correction pass 2026-12-13: planting: RHS grass guide names the genus among cool-season grasses; autumn best (E); owner may reject the editorial link",
+     "owner decision 2026-12-13: D8: planting window is an editorial interpretation, distinct from plant-specific source evidence"
     ]
    },
    "sources": [
@@ -5290,7 +5378,8 @@
      "excerpts": [
       "Autumn is the best time to plant grasses from cool climates, such as deschampsia , festuca , helictotrichon and stipa . These come into growth in late winter and flower before mid-summer.",
       "Late spring is ideal for planting grasses from warm climates, such as miscanthus , panicum and pennisetum . These come into growth in late spring, flower after mid-summer and are usually cut back in late winter.",
-      "Water newly planted grasses regularly for at least their first growing season, especially during hot weather."
+      "Water newly planted grasses regularly for at least their first growing season, especially during hot weather.",
+      "Late winter or early spring for cool-season grasses, which come into growth early in the year. These include carex, calamagrostis, chasmanthium, deschampsia, festuca, hakonechloa, molinea and stipa."
      ],
      "scope": "group",
      "scopeNote": "The grass guide has two timing groups (cool-climate, warm-climate); this genus is named in neither, so the guide gives no timing for it. The guide refers to the perennials advice for planting method only."
@@ -5326,12 +5415,12 @@
        "6": "possible",
        "7": "possible",
        "8": "possible",
-       "9": "possible",
-       "10": "possible",
+       "9": "best",
+       "10": "best",
        "11": "possible",
        "12": "unknown"
       },
-      "summary": "No best month established; Mar-Nov possible for container plants if the ground is not frozen or waterlogged. December to February stay unknown.",
+      "summary": "Best in autumn (September and October); other months possible for container plants if the ground is not frozen or waterlogged. Winter months stay unknown.",
       "basis": {
        "possible": {
         "level": "E",
@@ -5340,6 +5429,13 @@
          "S3"
         ],
         "note": "No grass timing is stated for this genus. The perennials guide (S3) allows container-grown plants outside frost/waterlogging; applied here editorially. No month is recorded as best."
+       },
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: 'Autumn is the best time to plant grasses from cool climates' and, in the cutting-back section, the guide lists this genus among the cool-season grasses. Treating cool-season as cool-climate is an editorial interpretation; autumn mapped to September and October as for Calamagrostis; November possible."
        }
       }
      }
@@ -5420,6 +5516,29 @@
       ],
       "sourceWording": "Colour & Scent table (foliage, tool-extracted): Spring: Green, Variegated, Yellow; Summer: Green, Variegated, Yellow; Autumn: Green, Variegated, Yellow; Winter: Green, Variegated, Yellow",
       "note": "The page lists coloured foliage in all four seasons (Colour & Scent table), so it is a year-round characteristic, not a seasonal highlight."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       9,
+       10
+      ],
+      "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       5,
+       6,
+       7,
+       8
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
      }
     ]
    },
@@ -5614,7 +5733,7 @@
         6,
         7
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [6, 7]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
         6,
         7
@@ -6130,9 +6249,9 @@
   },
   "crocosmia-lucifer": {
    "research": {
-    "status": "conflict",
+    "status": "researched",
     "checkedOn": "2026-12-13",
-    "summary": "Red-orange summer crocosmia (flowers July to August in the catalogue). RHS pages conflict on the best time to plant corms (spring vs September-October), so no best planting month is recorded. Container plants: any time except hot, dry weather.",
+    "summary": "Red-orange summer crocosmia (flowers July to August in the catalogue). The RHS Crocosmia guide takes precedence: dormant corms are planted in spring (March to May, editorial mapping); container-grown plants can go in at any time except very hot or dry weather.",
     "missing": [
      "Best months for planting: unresolved (conflict C1). Needs the owner's reading, or a plant-specific RHS statement for container-grown 'Lucifer'.",
      "No statement on seedheads or winter structure.",
@@ -6155,13 +6274,15 @@
         "source": "S3",
         "says": "Plant hardy summer-flowering bulbs, such as lilies, alliums and crocosmia, in September and October"
        }
-      ]
+      ],
+      "decision": "The RHS Crocosmia growing guide takes precedence over the generic bulbs guidance (owner instruction 2026-12-13). Dormant corms: spring. Container-grown plants: any time except very hot or dry weather. The September-October wording on the generic bulbs page is not used."
      }
     ],
     "qa": [
      "planting.container.basis.possible: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"Container plants can be planted at any time, but avoid very \")",
      "Crocosmia 'Lucifer': both RHS wordings re-read on the pages and kept verbatim; no plant-specific planting time exists on the RHS profile; conflict unresolved",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: planting conflict C1 decided per owner instruction (genus guide over generic bulbs page); dry-corm form added; container stays possible only"
     ]
    },
    "sources": [
@@ -6258,7 +6379,7 @@
        "11": "possible",
        "12": "possible"
       },
-      "summary": "Container plants can be planted at any time (avoid very hot or dry weather). Best months are not recorded because the RHS pages disagree on corms.",
+      "summary": "Container plants can be planted at any time except very hot or dry weather; no month is best.",
       "basis": {
        "possible": {
         "level": "V",
@@ -6266,6 +6387,32 @@
          "S2"
         ],
         "note": "Container plants can be planted at any time, but avoid very hot or dry weather."
+       }
+      }
+     },
+     "dry_bulb": {
+      "months": {
+       "1": "unknown",
+       "2": "unknown",
+       "3": "best",
+       "4": "best",
+       "5": "best",
+       "6": "unknown",
+       "7": "unknown",
+       "8": "unknown",
+       "9": "unknown",
+       "10": "unknown",
+       "11": "unknown",
+       "12": "unknown"
+      },
+      "summary": "Plant dormant corms in spring (March to May). Other months are not stated and stay unknown.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: 'Plant corms in spring' (the RHS Crocosmia growing guide). The guide gives no months; mapping spring to March-May is the project's season convention (editorial)."
        }
       }
      }
@@ -6305,6 +6452,38 @@
        ],
        "note": "The RHS page and the catalogue agree; no correction proposed."
       }
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4,
+       5
+      ],
+      "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
      }
     ]
    },
@@ -6704,7 +6883,7 @@
         "S1"
        ],
        "pageMonths": [],
-       "note": "The RHS page gives no flowering season, so the catalogue range cannot be checked against it."
+       "note": "The RHS page gives no flowering season, so the catalogue range cannot be checked against it. EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -6930,17 +7109,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Colour & Scent table lists flowers in: Summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page gives whole seasons only (Colour & Scent table), so no month-level correction is proposed."
+       "note": "The RHS gives only a bare season ('r & Scent table lists flowers in: Summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -7028,7 +7202,8 @@
     "qa": [
      "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
      "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records.",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "owner decision 2026-12-13: D7: planting guidance is for young plants only (March-April best, October possible where appropriate); no longevity or perennial claim is made"
     ]
    },
    "sources": [
@@ -7271,7 +7446,8 @@
      "condition heavy_wet_soil removed: no sentence on the cited page supports it (\"Avoid very wet or very dry sites.\")",
      "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
      "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records.",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "owner decision 2026-12-13: D7: planting guidance is for young plants only (March-April best, October possible where appropriate); no longevity or perennial claim is made"
     ]
    },
    "sources": [
@@ -7436,17 +7612,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Colour & Scent table lists flowers in: Summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page gives whole seasons only (Colour & Scent table), so no month-level correction is proposed."
+       "note": "The RHS gives only a bare season ('r & Scent table lists flowers in: Summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -7509,7 +7680,8 @@
      "foliage removed: the Colour & Scent table does not list it as notable (not plain green) for the seasons claimed (['spring', 'autumn', 'winter'])",
      "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
      "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records.",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "owner decision 2026-12-13: D7: planting guidance is for young plants only (March-April best, October possible where appropriate); no longevity or perennial claim is made"
     ]
    },
    "sources": [
@@ -7679,22 +7851,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "The flower spikes, produced in summer, consist of white bells heavily-marked inside with deep red-purple",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
-       "proposedMonths": [
-        6,
-        7,
-        8
-       ]
+       "note": "The RHS gives only a bare season ('avily-marked inside with deep red-purple'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -7756,7 +7918,8 @@
     "qa": [
      "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
      "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records.",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "owner decision 2026-12-13: D7: planting guidance is for young plants only (March-April best, October possible where appropriate); no longevity or perennial claim is made"
     ]
    },
    "sources": [
@@ -7920,17 +8083,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Colour & Scent table lists flowers in: Summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page gives whole seasons only (Colour & Scent table), so no month-level correction is proposed."
+       "note": "The RHS gives only a bare season ('r & Scent table lists flowers in: Summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -8794,9 +8952,9 @@
   },
   "epimedium-sulphureum": {
    "research": {
-    "status": "conflict",
+    "status": "partial",
     "checkedOn": "2026-12-13",
-    "summary": "Groundcover epimedium with primrose-yellow flowers April to May (catalogue; RHS spring) and green and red spring foliage. RHS lists it both as deciduous and as an evergreen perennial, and states no planting advice, so planting stays unknown and no winter foliage interest is claimed.",
+    "summary": "Groundcover epimedium with primrose-yellow flowers April to May (catalogue; RHS spring) and green and red spring foliage. RHS lists it both as deciduous and as evergreen, so no winter foliage is claimed. RHS states no planting advice for it (searched 2026-12-13), so planting stays unknown.",
     "missing": [
      "Planting windows: not stated; unknown (generic perennial or groundcover rule NOT applied: evergreen/deciduous status is itself unclear).",
      "Evergreen or deciduous: the RHS page contradicts itself; owner may wish to check an epimedium growing guide before any winter-foliage claim.",
@@ -8819,13 +8977,16 @@
       ],
       "affects": [
        "interest"
-      ]
+      ],
+      "decision": "Foliage habit (evergreen or deciduous) left unresolved and NOT claimed. No winter foliage interest is recorded, so the conflict does not affect the flowering interest, which is independently supported. Applied on the owner's instruction of 2026-12-13; the habit itself remains unknown."
      }
     ],
     "qa": [
      "conflict C1 recorded and left unresolved: Evergreen or deciduous habit",
      "final pass: Enjoy months [3, 4, 5] reduced to [4, 5]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: evergreen/deciduous conflict closed by NOT claiming winter foliage; flowering interest stays usable",
+     "correction pass 2026-12-13: planting left unknown: no RHS planting advice found (searched 2026-12-13)"
     ]
    },
    "sources": [
@@ -8912,6 +9073,19 @@
       ],
       "sourceWording": "Colour & Scent table (foliage, tool-extracted): Spring: Green, Red",
       "note": "The page lists this in the Colour & Scent table by season; converting each season to months (Mar-May, Jun-Aug, Sep-Nov, Dec-Feb) is an editorial convention."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       4,
+       5
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
      }
     ]
    },
@@ -9079,22 +9253,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "wider",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Yellow-centred, daisy-type flower-heads 15mm in width, open white but soon turn pinkish-purple, during the summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
-       "proposedMonths": [
-        6,
-        7,
-        8
-       ]
+       "note": "The RHS gives only a bare season ('n turn pinkish-purple, during the summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict wider (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -9317,7 +9481,7 @@
         8,
         9
        ],
-       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range."
+       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range. EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -9521,17 +9685,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Colour & Scent table lists flowers in: Summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page gives whole seasons only (Colour & Scent table), so no month-level correction is proposed."
+       "note": "The RHS gives only a bare season ('r & Scent table lists flowers in: Summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -9790,7 +9949,7 @@
        "pageMonths": [
         6
        ],
-       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range."
+       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range. EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -10342,7 +10501,7 @@
    "research": {
     "status": "researched",
     "checkedOn": "2026-12-13",
-    "summary": "Airy white-pink flowering perennial, June to October (catalogue). Planting follows the RHS perennials guide; hardiness H4.",
+    "summary": "Airy white-pink flowering perennial, June to October (catalogue). Planting follows the RHS perennials guide; hardiness H4. October is possible, not best, because the plant is frost-sensitive.",
     "missing": [
      "No genus guide read.",
      "H4 hardiness: the RHS gives no statement on whether autumn planting is wise in colder areas; March-to-April and October are recorded from the perennials guide and the autumn tint note is not turned into an interest item.",
@@ -10350,7 +10509,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "owner decision 2026-12-13: D4: frost-sensitive (H4), so October is possible, not best"
     ]
    },
    "sources": [
@@ -10434,18 +10594,18 @@
        "7": "possible",
        "8": "possible",
        "9": "possible",
-       "10": "best",
+       "10": "possible",
        "11": "possible",
        "12": "possible"
       },
-      "summary": "Best Mar, Apr and Oct; other months possible if the ground is not frozen or waterlogged.",
+      "summary": "Best March to April; other months possible (October included) if the ground is not frozen or waterlogged.",
       "basis": {
        "best": {
         "level": "E",
         "sources": [
          "S2"
         ],
-        "note": "RHS gives the dates as part-months (see the excerpts); recording whole months uses the half-month rule, which is an editorial convention. RHS months for spring and autumn planting; May and September are only partly covered so they are recorded as possible (about half-month rule)."
+        "note": "RHS gives the dates as part-months (see the excerpts); recording whole months uses the half-month rule, which is an editorial convention. RHS months for spring and autumn planting; May and September are only partly covered so they are recorded as possible (about half-month rule). Owner decision 2026-12-13 (D4: frost-sensitive (H4), so October is possible, not best)."
        },
        "possible": {
         "level": "V",
@@ -10528,8 +10688,7 @@
       "intent": "plant_now",
       "months": [
        3,
-       4,
-       10
+       4
       ],
       "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
      },
@@ -10538,10 +10697,6 @@
       "months": [
        1,
        2,
-       6,
-       7,
-       8,
-       9,
        11,
        12
       ],
@@ -10741,7 +10896,7 @@
        "pageMonths": [
         6
        ],
-       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range."
+       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range. EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -10821,7 +10976,8 @@
     ],
     "qa": [
      "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"autumn planting may lead to rot over winter\")",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: removed a duplicate condition entry"
     ]
    },
    "sources": [
@@ -10955,6 +11111,7 @@
       "text": "Do not plant into waterlogged ground.",
       "level": "V",
       "sources": [
+       "S1",
        "S3"
       ]
      },
@@ -10964,14 +11121,6 @@
       "level": "V",
       "sources": [
        "S2"
-      ]
-     },
-     {
-      "key": "waterlogged_soil",
-      "text": "Avoid waterlogged soil.",
-      "level": "V",
-      "sources": [
-       "S1"
       ]
      },
      {
@@ -11066,7 +11215,8 @@
     ],
     "qa": [
      "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"autumn planting may lead to rot over winter\")",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: removed a duplicate condition entry"
     ]
    },
    "sources": [
@@ -11197,6 +11347,7 @@
       "text": "Do not plant into waterlogged ground.",
       "level": "V",
       "sources": [
+       "S1",
        "S3"
       ]
      },
@@ -11206,14 +11357,6 @@
       "level": "V",
       "sources": [
        "S2"
-      ]
-     },
-     {
-      "key": "waterlogged_soil",
-      "text": "Avoid waterlogged soil.",
-      "level": "V",
-      "sources": [
-       "S1"
       ]
      }
     ]
@@ -11242,7 +11385,7 @@
         5,
         6
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [5, 6]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
         5,
         6
@@ -11439,7 +11582,7 @@
         "S1"
        ],
        "pageMonths": [],
-       "note": "The RHS page gives no flowering season, so the catalogue range cannot be checked against it."
+       "note": "The RHS page gives no flowering season, so the catalogue range cannot be checked against it. EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -11665,7 +11808,7 @@
         8,
         9
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [6, 7, 8, 9]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
         6,
         7,
@@ -11725,7 +11868,8 @@
     ],
     "qa": [
      "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"autumn planting may lead to rot over winter\")",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: removed a duplicate condition entry"
     ]
    },
    "sources": [
@@ -11853,6 +11997,7 @@
       "text": "Do not plant into waterlogged ground.",
       "level": "V",
       "sources": [
+       "S1",
        "S3"
       ]
      },
@@ -11862,14 +12007,6 @@
       "level": "V",
       "sources": [
        "S2"
-      ]
-     },
-     {
-      "key": "waterlogged_soil",
-      "text": "Avoid waterlogged soil.",
-      "level": "V",
-      "sources": [
-       "S1"
       ]
      }
     ]
@@ -11890,22 +12027,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "wider",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "It has dark green leaves with deep, narrow lobes and produces purple-pink flowers in summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
-       "proposedMonths": [
-        6,
-        7,
-        8
-       ]
+       "note": "The RHS gives only a bare season ('d produces purple-pink flowers in summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict wider (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -12640,14 +12767,17 @@
    "research": {
     "status": "researched",
     "checkedOn": "2026-12-13",
-    "summary": "Deciduous Japanese forest grass with red-brown autumn tints persisting into winter; catalogue August to October. RHS grass guide names no timing for hakonechloa, so no best month is recorded.",
+    "summary": "Deciduous Japanese forest grass with red-brown autumn tints persisting into winter; catalogue August to October. RHS grass guide lists it as a cool-season grass, so best planting is autumn (cool-season grass per the RHS guide; editorial link).",
     "missing": [
      "Best planting month: not stated for hakonechloa; unknown. Dec-Feb unknown.",
      "Flowering is inconspicuous green sprays; the catalogue range August to October is kept over RHS \"mid- to late summer\"."
     ],
     "qa": [
      "final pass: Enjoy months [8, 9, 10, 11] reduced to [8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: planting: RHS grass guide names the genus among cool-season grasses; autumn best (E); owner may reject the editorial link",
+     "owner decision 2026-12-13: D8: planting window is an editorial interpretation, distinct from plant-specific source evidence",
+     "owner decision 2026-12-13: D10: no Enjoy opportunity (inconspicuous flowers)"
     ]
    },
    "sources": [
@@ -12682,7 +12812,8 @@
      "excerpts": [
       "Autumn is the best time to plant grasses from cool climates, such as deschampsia , festuca , helictotrichon and stipa . These come into growth in late winter and flower before mid-summer.",
       "Late spring is ideal for planting grasses from warm climates, such as miscanthus , panicum and pennisetum . These come into growth in late spring, flower after mid-summer and are usually cut back in late winter.",
-      "Water newly planted grasses regularly for at least their first growing season, especially during hot weather."
+      "Water newly planted grasses regularly for at least their first growing season, especially during hot weather.",
+      "Late winter or early spring for cool-season grasses, which come into growth early in the year. These include carex, calamagrostis, chasmanthium, deschampsia, festuca, hakonechloa, molinea and stipa."
      ],
      "scope": "group",
      "scopeNote": "The grass guide has two timing groups (cool-climate, warm-climate); this genus is named in neither, so the guide gives no timing for it. The guide refers to the perennials advice for planting method only."
@@ -12718,12 +12849,12 @@
        "6": "possible",
        "7": "possible",
        "8": "possible",
-       "9": "possible",
-       "10": "possible",
+       "9": "best",
+       "10": "best",
        "11": "possible",
        "12": "unknown"
       },
-      "summary": "No best month established; Mar-Nov possible for container plants if the ground is not frozen or waterlogged. December to February stay unknown.",
+      "summary": "Best in autumn (September and October); other months possible for container plants if the ground is not frozen or waterlogged. Winter months stay unknown.",
       "basis": {
        "possible": {
         "level": "E",
@@ -12732,6 +12863,13 @@
          "S3"
         ],
         "note": "No grass timing is stated for this genus. The perennials guide (S3) allows container-grown plants outside frost/waterlogging; applied here editorially. No month is recorded as best."
+       },
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: 'Autumn is the best time to plant grasses from cool climates' and, in the cutting-back section, the guide lists this genus among the cool-season grasses. Treating cool-season as cool-climate is an editorial interpretation; autumn mapped to September and October as for Calamagrostis; November possible."
        }
       }
      }
@@ -12783,9 +12921,10 @@
        ],
        "pageWording": "A perennial grass producing mounds of bright green leaves topped by airy sprays of green flowers in mid- to late summer.",
        "pageMonths": [
+        7,
         8
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [8]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
         8
        ]
@@ -12805,6 +12944,29 @@
       ],
       "sourceWording": "The leaves develop red-brown tints in autumn and persist into winter",
       "note": "The page gives autumn colour for the season; converting autumn to September-November is an editorial convention (no narrower months are claimed)."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       9,
+       10
+      ],
+      "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       5,
+       6,
+       7,
+       8
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
      }
     ]
    },
@@ -12964,22 +13126,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Orange and coppery-red flowers, with prominent brown centres, appear on wiry stems above the foliage in the summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
-       "proposedMonths": [
-        6,
-        7,
-        8
-       ]
+       "note": "The RHS gives only a bare season ('ry stems above the foliage in the summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -13283,7 +13435,8 @@
     ],
     "qa": [
      "condition other: supporting page wording added as an excerpt (S2, match 1.00)",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: removed a duplicate condition entry"
     ]
    },
    "sources": [
@@ -13416,15 +13569,8 @@
       "text": "Do not plant into waterlogged ground.",
       "level": "V",
       "sources": [
+       "S2",
        "S3"
-      ]
-     },
-     {
-      "key": "waterlogged_soil",
-      "text": "Dislikes waterlogged soil.",
-      "level": "V",
-      "sources": [
-       "S2"
       ]
      },
      {
@@ -13665,7 +13811,7 @@
        "pageMonths": [
         6
        ],
-       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range."
+       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range. EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -13736,7 +13882,8 @@
     "qa": [
      "condition frozen_ground removed: no sentence on the cited page supports it (\"Do not plant into frozen ground.\")",
      "condition frozen_ground: reworded to the shrub guide wording (soil not extremely wet or frozen)",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: removed a duplicate condition entry"
     ]
    },
    "sources": [
@@ -13864,15 +14011,8 @@
       "text": "Water newly planted shrubs regularly for at least the first two years.",
       "level": "V",
       "sources": [
+       "S1",
        "S2"
-      ]
-     },
-     {
-      "key": "drought",
-      "text": "Needs moist, well-drained soil; sun only if the soil stays reliably moist.",
-      "level": "V",
-      "sources": [
-       "S1"
       ]
      },
      {
@@ -13899,22 +14039,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "In summer, very large, up to 30cm across, rounded heads of sterile white flowers, opening with a hint of green, are held on strong stems",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
-       "proposedMonths": [
-        6,
-        7,
-        8
-       ]
+       "note": "The RHS gives only a bare season ('hint of green, are held on strong stems'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -13982,7 +14112,8 @@
      "condition frozen_ground removed: no sentence on the cited page supports it (\"Do not plant into frozen ground.\")",
      "condition frozen_ground: reworded to the shrub guide wording (soil not extremely wet or frozen)",
      "final pass: Enjoy months [7, 8, 9, 10, 11] reduced to [7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: removed a duplicate condition entry"
     ]
    },
    "sources": [
@@ -14113,15 +14244,8 @@
       "text": "Water newly planted shrubs regularly for at least the first two years.",
       "level": "V",
       "sources": [
+       "S1",
        "S2"
-      ]
-     },
-     {
-      "key": "drought",
-      "text": "Needs moist, well-drained soil; sun only if the soil stays reliably moist.",
-      "level": "V",
-      "sources": [
-       "S1"
       ]
      },
      {
@@ -14405,7 +14529,7 @@
        "pageMonths": [
         9
        ],
-       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range."
+       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range. EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -14475,7 +14599,8 @@
      "Can spread (V)."
     ],
     "qa": [
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: planting left unknown: no RHS planting advice found (searched 2026-12-13)"
     ]
    },
    "sources": [
@@ -14553,7 +14678,7 @@
         5,
         6
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [5, 6]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
         5,
         6
@@ -14582,6 +14707,19 @@
        "S1"
       ],
       "sourceWording": "Foliage Evergreen"
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       5,
+       6
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
      }
     ]
    },
@@ -14752,17 +14890,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Colour & Scent table lists flowers in: Summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page gives whole seasons only (Colour & Scent table), so no month-level correction is proposed."
+       "note": "The RHS gives only a bare season ('r & Scent table lists flowers in: Summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -14979,7 +15112,7 @@
         7,
         8
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [7, 8]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
         7,
         8
@@ -15221,7 +15354,7 @@
         8,
         9
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [7, 8, 9]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
         7,
         8,
@@ -15522,7 +15655,7 @@
    "research": {
     "status": "researched",
     "checkedOn": "2026-12-13",
-    "summary": "Deciduous shasta daisy, white flowers June to September (catalogue). Planting follows the RHS perennials guide; hardiness H4.",
+    "summary": "Deciduous shasta daisy, white flowers June to September (catalogue). Planting follows the RHS perennials guide; hardiness H4. October is possible, not best, because the plant is frost-sensitive.",
     "missing": [
      "No genus growing guide read.",
      "H4 hardiness: no RHS statement on planting in colder areas.",
@@ -15530,7 +15663,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "owner decision 2026-12-13: D4: frost-sensitive (H4), so October is possible, not best"
     ]
    },
    "sources": [
@@ -15607,18 +15741,18 @@
        "7": "possible",
        "8": "possible",
        "9": "possible",
-       "10": "best",
+       "10": "possible",
        "11": "possible",
        "12": "possible"
       },
-      "summary": "Best Mar, Apr and Oct; other months possible if the ground is not frozen or waterlogged.",
+      "summary": "Best March to April; other months possible (October included) if the ground is not frozen or waterlogged.",
       "basis": {
        "best": {
         "level": "E",
         "sources": [
          "S2"
         ],
-        "note": "RHS gives the dates as part-months (see the excerpts); recording whole months uses the half-month rule, which is an editorial convention. RHS months for spring and autumn planting; May and September are only partly covered so they are recorded as possible (about half-month rule)."
+        "note": "RHS gives the dates as part-months (see the excerpts); recording whole months uses the half-month rule, which is an editorial convention. RHS months for spring and autumn planting; May and September are only partly covered so they are recorded as possible (about half-month rule). Owner decision 2026-12-13 (D4: frost-sensitive (H4), so October is possible, not best)."
        },
        "possible": {
         "level": "V",
@@ -15697,8 +15831,7 @@
       "intent": "plant_now",
       "months": [
        3,
-       4,
-       10
+       4
       ],
       "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
      },
@@ -15707,10 +15840,6 @@
       "months": [
        1,
        2,
-       6,
-       7,
-       8,
-       9,
        11,
        12
       ],
@@ -15910,7 +16039,7 @@
         8,
         9
        ],
-       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range."
+       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range. EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -16116,17 +16245,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Colour & Scent table lists flowers in: Summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page gives whole seasons only (Colour & Scent table), so no month-level correction is proposed."
+       "note": "The RHS gives only a bare season ('r & Scent table lists flowers in: Summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -16403,7 +16527,9 @@
      "RHS text only available as a paraphrase; confirm at the URL before approval."
     ],
     "qa": [
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: planting left unknown: not a grass named in the RHS guide; no RHS planting advice found",
+     "owner decision 2026-12-13: D10: flowering Enjoy opportunity accepted"
     ]
    },
    "sources": [
@@ -16467,18 +16593,16 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "wider",
+       "verdict": "agrees",
        "sources": [
         "S1"
        ],
        "pageWording": "Loose clusters of small, shiny white flowers appear in early to mid-summer",
        "pageMonths": [
+        6,
         7
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
-       "proposedMonths": [
-        7
-       ]
+       "note": "RHS 'early to mid-summer' = June and July under the convention (early, mid and late take the first, second and third month of the season); the catalogue Jun-Jul agrees. Earlier record mapped it to July only: corrected (correction pass 2026-12-13)."
       }
      },
      {
@@ -16503,6 +16627,19 @@
        "S1"
       ],
       "sourceWording": "Foliage Evergreen"
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       6,
+       7
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
      }
     ]
    },
@@ -16605,11 +16742,23 @@
        "pageMonths": [
         8
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [8]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
         8
        ]
       }
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       8
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
      }
     ]
    },
@@ -16733,6 +16882,20 @@
      }
     ]
    },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
+     }
+    ]
+   },
    "safety": {
     "status": "draft",
     "items": [
@@ -16752,7 +16915,7 @@
    "research": {
     "status": "researched",
     "checkedOn": "2026-12-13",
-    "summary": "Deciduous purple moor-grass with airy summer flowers and yellow autumn colour; catalogue July to October. RHS grass guide names no timing for molinia, so no best month is recorded.",
+    "summary": "Deciduous purple moor-grass with airy summer flowers and yellow autumn colour; catalogue July to October. RHS grass guide lists it as a cool-season grass, so best planting is autumn (cool-season grass per the RHS guide; editorial link).",
     "missing": [
      "Best planting month: not stated for molinia; unknown. Dec-Feb unknown.",
      "RHS page is for the subspecies, not 'Transparent'; cultivar-specific advice not found.",
@@ -16760,7 +16923,9 @@
     ],
     "qa": [
      "final pass: Enjoy months [7, 8, 9, 10, 11] reduced to [7, 8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: planting: RHS grass guide names the genus among cool-season grasses; autumn best (E); owner may reject the editorial link",
+     "owner decision 2026-12-13: D8: planting window is an editorial interpretation, distinct from plant-specific source evidence"
     ]
    },
    "sources": [
@@ -16794,7 +16959,8 @@
      "excerpts": [
       "Autumn is the best time to plant grasses from cool climates, such as deschampsia , festuca , helictotrichon and stipa . These come into growth in late winter and flower before mid-summer.",
       "Late spring is ideal for planting grasses from warm climates, such as miscanthus , panicum and pennisetum . These come into growth in late spring, flower after mid-summer and are usually cut back in late winter.",
-      "Water newly planted grasses regularly for at least their first growing season, especially during hot weather."
+      "Water newly planted grasses regularly for at least their first growing season, especially during hot weather.",
+      "Late winter or early spring for cool-season grasses, which come into growth early in the year. These include carex, calamagrostis, chasmanthium, deschampsia, festuca, hakonechloa, molinea and stipa."
      ],
      "scope": "group",
      "scopeNote": "The grass guide has two timing groups (cool-climate, warm-climate); this genus is named in neither, so the guide gives no timing for it. The guide refers to the perennials advice for planting method only."
@@ -16830,12 +16996,12 @@
        "6": "possible",
        "7": "possible",
        "8": "possible",
-       "9": "possible",
-       "10": "possible",
+       "9": "best",
+       "10": "best",
        "11": "possible",
        "12": "unknown"
       },
-      "summary": "No best month established; Mar-Nov possible for container plants if the ground is not frozen or waterlogged. December to February stay unknown.",
+      "summary": "Best in autumn (September and October); other months possible for container plants if the ground is not frozen or waterlogged. Winter months stay unknown.",
       "basis": {
        "possible": {
         "level": "E",
@@ -16844,6 +17010,13 @@
          "S3"
         ],
         "note": "No grass timing is stated for this genus. The perennials guide (S3) allows container-grown plants outside frost/waterlogging; applied here editorially. No month is recorded as best."
+       },
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: 'Autumn is the best time to plant grasses from cool climates' and, in the cutting-back section, the guide lists this genus among the cool-season grasses. Treating cool-season as cool-climate is an editorial interpretation; autumn mapped to September and October as for Calamagrostis; November possible."
        }
       }
      }
@@ -16928,6 +17101,39 @@
       ],
       "sourceWording": "A tussocky, deciduous grass with arching, linear leaves that turn yellow in autumn, and fine sprays of small, purplish flowers in summer",
       "note": "The page gives autumn colour for the season; converting autumn to September-November is an editorial convention (no narrower months are claimed)."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       9,
+       10
+      ],
+      "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       5,
+       6,
+       7,
+       8
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
      }
     ]
    },
@@ -17105,20 +17311,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Colour & Scent table lists flowers in: Spring, Summer",
-       "pageMonths": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page gives whole seasons only (Colour & Scent table), so no month-level correction is proposed."
+       "note": "The RHS gives only a bare season ('t table lists flowers in: Spring, Summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -17334,17 +17532,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Colour & Scent table lists flowers in: Summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page gives whole seasons only (Colour & Scent table), so no month-level correction is proposed."
+       "note": "The RHS gives only a bare season ('r & Scent table lists flowers in: Summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -17574,17 +17767,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Colour & Scent table lists flowers in: Summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page gives whole seasons only (Colour & Scent table), so no month-level correction is proposed."
+       "note": "The RHS gives only a bare season ('r & Scent table lists flowers in: Summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -17800,7 +17988,7 @@
         10,
         11
        ],
-       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range."
+       "note": "The RHS wording names a single part-season, which is too coarse to confirm or correct the catalogue range. EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -18042,9 +18230,8 @@
         8,
         9
        ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [7, 8, 9]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
-        6,
         7,
         8,
         9
@@ -18805,7 +18992,8 @@
      "Catalogue flowering April to June versus RHS spring and summer: catalogue kept."
     ],
     "qa": [
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: planting left unknown: no RHS planting advice found (searched 2026-12-13)"
     ]
    },
    "sources": [
@@ -18919,6 +19107,20 @@
        "S1"
       ],
       "sourceWording": "Foliage Evergreen"
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       4,
+       5,
+       6
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
      }
     ]
    },
@@ -19094,7 +19296,7 @@
        "pageMonths": [
         6
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [6]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
         6
        ]
@@ -19346,7 +19548,7 @@
   },
   "pulmonaria-blue-ensign": {
    "research": {
-    "status": "conflict",
+    "status": "researched",
     "checkedOn": "2026-12-13",
     "summary": "Early blue-flowered lungwort, March to May (catalogue; RHS spring). Planting follows the RHS perennials guide.",
     "missing": [
@@ -19370,13 +19572,15 @@
       ],
       "affects": [
        "interest"
-      ]
+      ],
+      "decision": "Foliage habit (evergreen or deciduous) left unresolved and NOT claimed. No winter foliage interest is recorded, so the conflict does not affect the flowering interest, which is independently supported. Applied on the owner's instruction of 2026-12-13; the habit itself remains unknown."
      }
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
      "conflict C1 recorded and left unresolved: Evergreen or deciduous habit",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: evergreen/deciduous conflict closed by NOT claiming winter foliage; flowering interest stays usable"
     ]
    },
    "sources": [
@@ -20352,15 +20556,16 @@
   },
   "salvia-amistad": {
    "research": {
-    "status": "partial",
+    "status": "researched",
     "checkedOn": "2026-12-13",
-    "summary": "Flowers July to October (catalogue); aromatic foliage. Planting window left unknown: the profile rates it H3 and the Salvia guide separates hardy and tender salvias without saying which applies.",
+    "summary": "Flowers July to October (catalogue); aromatic foliage. Rated H3 by the RHS, so treated as tender-leaning: plant out in May and June after the last frost (RHS Salvia guide, editorial placement in the tender group).",
     "missing": [
-     "Planting window: unknown. Needs a statement placing 'Amistad' in the hardy (spring or autumn) or tender (after frost) group, or a plant-specific RHS or breeder statement.",
      "No statement on seedheads or winter structure."
     ],
     "qa": [
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: proposed planting window added: best May-Jun after frost (tender-leaning, editorial placement); owner to confirm tender vs hardy treatment",
+     "owner decision 2026-12-13: D9: tender approach accepted (May-June best after frost risk, frost-tender condition kept)"
     ]
    },
    "sources": [
@@ -20428,6 +20633,48 @@
      "scopeNote": "NOT applied. The guide gives different timing for hardy border salvias (spring, or autumn) and tender salvias (after frost, late May or early June). 'Amistad' is rated H3 and \"needs a sheltered spot but usually overwinters\", which does not say which group it belongs to."
     }
    ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "unknown",
+       "2": "unknown",
+       "3": "unknown",
+       "4": "unknown",
+       "5": "best",
+       "6": "best",
+       "7": "unknown",
+       "8": "unknown",
+       "9": "unknown",
+       "10": "unknown",
+       "11": "unknown",
+       "12": "unknown"
+      },
+      "summary": "Plant out after the risk of frost has passed: May and June. Other months are not stated for this plant and stay unknown.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2",
+         "S1"
+        ],
+        "note": "S2: 'Plant tender salvias after the risk of frost has passed, in late spring or early summer (late May or early June).' S1 rates Amistad H3 ('hardy in coastal and relatively mild parts of the UK') and points to its tender-salvia care video, so the tender guidance is applied. Late spring and early summer map to May and June by the project's convention. Placing Amistad in the tender group is an editorial interpretation for the owner to confirm."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frost_tender",
+      "text": "Plant out only after the risk of frost has passed.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     }
+    ]
+   },
    "interest": {
     "status": "draft",
     "items": [
@@ -20469,6 +20716,39 @@
       ],
       "sourceWording": "Fragrance Foliage",
       "note": "The page lists fragrance (Fragrance Foliage); it gives no months for it."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       5,
+       6
+      ],
+      "note": "Months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
      }
     ]
    },
@@ -20954,15 +21234,16 @@
    "research": {
     "status": "researched",
     "checkedOn": "2026-12-13",
-    "summary": "Evergreen winter-flowering sarcococca with very fragrant creamy flowers (catalogue January to March) followed by black berries; best planted April and October, possible all year. Flowering months need the owner's confirmation.",
+    "summary": "Evergreen winter-flowering sarcococca with very fragrant creamy flowers (catalogue January to March) followed by black berries; best planted April and October, possible all year. Enjoy uses January-February, the months supported by both the catalogue and the RHS; the catalogue discrepancy is recorded for later correction.",
     "missing": [
      "Berry months: RHS table gives black fruit summer and autumn; recorded editorially.",
-     "Flowering months: catalogue January-March, RHS winter (no months), owner decision December-March (2 Dec 2026). The owner needs to confirm which months the library should carry."
+     "Catalogue discrepancy: catalogue January-March, RHS winter, owner reading December-March. Enjoy stays January-February until the catalogue is corrected through the normal workflow."
     ],
     "qa": [
      "sarcococca flowering months: owner decision recorded next to the catalogue and page readings; not applied",
      "final pass: Enjoy months [1, 2, 6, 7, 8, 9, 10, 11] reduced to [1, 2]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "owner decision 2026-12-13: D6: Enjoy stays January-February; catalogue discrepancy recorded"
     ]
    },
    "sources": [
@@ -21148,12 +21429,10 @@
         2,
         12
        ],
-       "note": "Three readings differ. The catalogue says January-March. The RHS page says winter (December-February by the editorial convention) without months. The owner decided on 2 December 2026 that flowering is December-March (a project decision, not a source); the packages use that. Nothing is changed in the catalogue. Enjoy-this-month content uses only January-February, the months the catalogue and the page both support, until the owner confirms.",
+       "note": "Three readings differ. The catalogue says January-March. The RHS page says winter (December-February by the project convention) without months. The overlap, January-February, is the only period supported by both, so Enjoy uses January-February (owner decision D6, 2026-12-13). The owner's 2 December reading of December-March is a project decision, not a source: CATALOGUE DISCREPANCY to correct later through the normal catalogue workflow. Nothing is changed in the catalogue here.",
        "proposedMonths": [
-        12,
         1,
-        2,
-        3
+        2
        ]
       }
      },
@@ -21481,7 +21760,8 @@
      "Winter interest: foliage colour only, no explicit statement."
     ],
     "qa": [
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: planting left unknown: not named in the RHS grass guide"
     ]
    },
    "sources": [
@@ -21619,22 +21899,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Tall, upright panicles of creamy-white flowers appear in the summer, making an excellent base or backdrop for other plants to grow through",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
-       "proposedMonths": [
-        6,
-        7,
-        8
-       ]
+       "note": "The RHS gives only a bare season ('ackdrop for other plants to grow through'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      },
      {
@@ -21659,6 +21929,20 @@
        "S1"
       ],
       "sourceWording": "Foliage Evergreen"
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       8,
+       9,
+       10
+      ],
+      "note": "Flowering months for Enjoy this month. A proposal: it fires only for months the owner accepts for monthly marketing (monthlyAcceptance). It needs no planting window; planting stays unknown or unrecorded where the source gives none."
      }
     ]
    },
@@ -22309,22 +22593,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "wider",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "A deciduous grass to 60cm, forming a compact upright tuft of thread-like leaves, with narrow, arching, feathery pale brown flowering panicles in summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
-       "proposedMonths": [
-        6,
-        7,
-        8
-       ]
+       "note": "The RHS gives only a bare season ('pale brown flowering panicles in summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict wider (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
@@ -22618,7 +22892,8 @@
     "qa": [
      "condition waterlogged_soil: supporting page wording added as an excerpt (S2, match 1.00)",
      "condition drought: supporting page wording added as an excerpt (S2, match 0.71)",
-     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance).",
+     "correction pass 2026-12-13: catalogue flowering Mar-Apr no longer stored as a monthly item (inconspicuous flowers)"
     ]
    },
    "sources": [
@@ -22754,26 +23029,14 @@
     "items": [
      {
       "type": "flowering",
-      "months": [
-       3,
-       4
+      "months": [],
+      "precision": "unspecified",
+      "level": "E",
+      "sources": [
+       "S1"
       ],
-      "precision": "catalogue_months",
-      "level": "C",
-      "fromCatalogue": true,
-      "catalogueCheck": {
-       "verdict": "agrees",
-       "sources": [
-        "S1"
-       ],
-       "pageWording": "Colour & Scent table lists flowers in: Spring",
-       "pageMonths": [
-        3,
-        4,
-        5
-       ],
-       "note": "The RHS page and the catalogue agree; no correction proposed. (Comparison is at season level only.)"
-      }
+      "sourceWording": "Colour & Scent table lists flowers in: Spring",
+      "note": "The catalogue gives March-April but the flowers are inconspicuous, so no monthly flowering opportunity is created. Evergreen structure is year-round and never a monthly Enjoy (owner instruction 2026-12-13)."
      },
      {
       "type": "evergreen_structure",
@@ -23666,7 +23929,7 @@
         8,
         9
        ],
-       "note": "The catalogue range includes months the RHS page does not support. A narrower range is proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page months are an editorial reading of the wording (seasons: spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early, mid and late take the first, second and third month).",
+       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [8, 9]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
        "proposedMonths": [
         8,
         9
@@ -23870,17 +24133,12 @@
       "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
-       "verdict": "differs",
+       "verdict": "not_comparable",
        "sources": [
         "S1"
        ],
        "pageWording": "Colour & Scent table lists flowers in: Summer",
-       "pageMonths": [
-        6,
-        7,
-        8
-       ],
-       "note": "The catalogue range and the RHS page differ. The RHS months are proposed for review; the catalogue is not changed. Enjoy-this-month content uses only months both agree on. The page gives whole seasons only (Colour & Scent table), so no month-level correction is proposed."
+       "note": "The RHS gives only a bare season ('r & Scent table lists flowers in: Summer'), which does not clearly exclude the catalogue months, so they are retained and not narrowed. They are not confirmed at month level. Previous verdict differs (correction pass 2026-12-13). EDITORIAL ESTIMATE: the catalogue months are kept as the library's own estimate; they are not verified RHS month-level evidence (owner decision D5, 2026-12-13)."
       }
      }
     ]
