@@ -30,7 +30,10 @@ RESEARCH = ('not_researched', 'researched', 'partial', 'unknown', 'conflict')
 LEVELS = ('V', 'S', 'E')   # V = stated by a source whose page was retrieved and held verbatim; S = rests on a source summary only; E = editorial interpretation
 EVIDENCE = ('verified', 'summary')
 PRECISION = ('catalogue_months', 'source_months', 'season_mapped', 'year_round', 'unspecified')
-ENJOY_PRECISION = ('catalogue_months', 'source_months')   # only these can create a MONTHLY 'enjoy this month' opportunity
+ENJOY_PRECISION = ('catalogue_months', 'source_months')   # the only precisions that CAN reach a monthly 'enjoy this month' opportunity
+# PROVENANCE of interest months: source_months = stated by an external source page (level V); catalogue_months = the original catalogue's own flowering months (level C, NOT externally verified);
+# season_mapped = our conversion of a broad season (level E). A monthly Enjoy needs source_months, or catalogue_months the OWNER has accepted in `monthlyAcceptance`.
+ITEM_LEVEL_FOR_CATALOGUE = 'C'
 BROAD_PRECISION = ('season_mapped',)                       # editorial season conversion: broad seasonal content only, never a monthly claim
 # year_round: reported separately as a characteristic; unspecified: no months, no opportunity
 CAT_VERDICTS = ('agrees', 'narrower', 'wider', 'differs', 'not_comparable')
@@ -246,7 +249,7 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
             if not isinstance(items, list) or not items: e.append(f'{w}.interest.items must not be empty (no interest recorded = leave the section out)')
             for n, x in enumerate(items if isinstance(items, list) else []):
                 xw = f'{w}.interest.items[{n}]'
-                if not isinstance(x, dict) or set(x) - {'type', 'months', 'precision', 'sourceWording', 'level', 'sources', 'note', 'fromCatalogue', 'catalogueCheck'}: e.append(f'{xw}: bad shape'); continue
+                if not isinstance(x, dict) or set(x) - {'type', 'months', 'precision', 'sourceWording', 'level', 'sources', 'note', 'fromCatalogue', 'catalogueCheck', 'monthlyAcceptance'}: e.append(f'{xw}: bad shape'); continue
                 if x.get('type') not in reg['interest']: e.append(f'{xw}: type not in the interest registry')
                 ms = x.get('months'); pr = x.get('precision')
                 if pr not in PRECISION: e.append(f'{xw}: precision must be one of {PRECISION} (how exactly the months are known)')
@@ -258,11 +261,18 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
                 if pr == 'season_mapped' and x.get('level') != 'E': e.append(f'{xw}: converting a season into months is editorial: level must be E')
                 if x.get('fromCatalogue'):
                     if x.get('type') != 'flowering' or not cat or sorted(ms or []) != sorted(cat): e.append(f'{xw}: fromCatalogue is only for flowering and must equal the catalogue floweringStart/End ({cat})')
-                    if x.get('level') != 'V': e.append(f'{xw}: a catalogue flowering range is level V')
+                    if x.get('level') != 'C': e.append(f'{xw}: a catalogue flowering range is level C (the original catalogue record, not externally verified)')
+                    if x.get('sources'): e.append(f'{xw}: a catalogue range cites no external source; the comparison with RHS is in catalogueCheck')
                     if pr != 'catalogue_months': e.append(f'{xw}: a catalogue flowering range has precision catalogue_months')
                 else:
+                    if x.get('level') == 'C': e.append(f'{xw}: level C is only for the original catalogue flowering range')
                     refs(x.get('sources', []), xw, x.get('level'), x.get('note'), 'interest item')
+                    if 'monthlyAcceptance' in x: e.append(f'{xw}: monthlyAcceptance is only for the catalogue flowering range')
                     if pr == 'catalogue_months': e.append(f'{xw}: precision catalogue_months is only for fromCatalogue items')
+                ma = x.get('monthlyAcceptance')
+                if ma is not None and x.get('fromCatalogue'):
+                    if not isinstance(ma, dict) or set(ma) != {'accepted', 'on', 'months'} or ma.get('accepted') is not True or not nfc(ma.get('on')) or not isinstance(ma.get('months'), list) or not ma['months'] or not set(ma['months']) <= set(ms or []) or any(type(m) is not int for m in ma['months']):
+                        e.append(f'{xw}.monthlyAcceptance: needs accepted true, the date `on`, and a non-empty `months` list inside the catalogue months (the owner accepted these months for monthly marketing)')
                 cc = x.get('catalogueCheck')
                 if cc is not None:
                     if not x.get('fromCatalogue') or not isinstance(cc, dict) or set(cc) - {'verdict', 'pageWording', 'pageMonths', 'proposedMonths', 'note', 'sources'}: e.append(f'{xw}.catalogueCheck: only on the catalogue flowering item; keys verdict, pageWording, pageMonths, proposedMonths, note, sources')
@@ -284,7 +294,7 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
             best = set(); known_forms = (pl or {}).get('forms') or {} if isinstance(pl, dict) else {}
             for f in known_forms.values():
                 if isinstance(f, dict) and isinstance(f.get('months'), dict): best |= {int(k) for k, v in f['months'].items() if v == 'best' and k in MONTH_KEYS}
-            enjoy = {m for x in ((it or {}).get('items') or []) if isinstance(x, dict) and x.get('precision') in ENJOY_PRECISION for m in (x.get('months') or []) if type(m) is int} if isinstance(it, dict) else set()
+            enjoy = enjoy_months((it or {}).get('items') or []) if isinstance(it, dict) else set()
             seen = set()
             for n, o in enumerate(ops if isinstance(ops, list) else []):
                 ow = f'{w}.marketing.opportunities[{n}]'
@@ -296,7 +306,7 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
                 if not nfc(o.get('note')): e.append(f'{ow}: note (editorial reasoning) is required')
                 if o['intent'] == 'plant_now' and not set(ms) <= best: e.append(f'{ow}: plant_now months must all be "best" planting months for some recorded form')
                 if o['intent'] == 'plan_ahead' and not all(any(1 <= (b - m) % 12 <= 4 for b in best) for m in ms): e.append(f'{ow}: plan_ahead months must each fall 1 to 4 months before a "best" planting month')
-                if o['intent'] == 'enjoy' and not set(ms) <= enjoy: e.append(f'{ow}: enjoy months must all fall inside interest months whose precision is {ENJOY_PRECISION} (season-mapped, year-round or month-less interest does not create a monthly opportunity)')
+                if o['intent'] == 'enjoy' and not set(ms) <= enjoy: e.append(f'{ow}: enjoy months must be source-stated months or catalogue months the owner accepted (monthlyAcceptance); season-mapped, year-round or month-less interest never gives a monthly opportunity')
     sf = rec.get('safety')
     if sf is not None:
         if not isinstance(sf, dict) or set(sf) - SECTION_KEYS['safety']: e.append(f'{w}.safety: not an object or unknown field(s)')
@@ -353,6 +363,25 @@ def safety_flags(rec):
     return [x['kind'] for x in rec['safety']['items'] if x['kind'] != 'none_found']
 
 
+def enjoy_months(items):
+    """Months that may support a MONTHLY Enjoy opportunity: months stated by an external source (precision source_months), plus original catalogue months the owner
+    has explicitly accepted (monthlyAcceptance.months). Unaccepted catalogue months, season-mapped, year-round and month-less interest never count."""
+    out = set()
+    for x in items or []:
+        if not isinstance(x, dict): continue
+        if x.get('precision') == 'source_months': out |= {m for m in x.get('months') or [] if type(m) is int}
+        elif x.get('precision') == 'catalogue_months' and isinstance(x.get('monthlyAcceptance'), dict) and x['monthlyAcceptance'].get('accepted') is True:
+            out |= {m for m in x['monthlyAcceptance'].get('months') or [] if type(m) is int and m in (x.get('months') or [])}
+    return out
+
+
+def default_acceptance_months(item):
+    """What the editorial view offers when the owner accepts a catalogue range: the catalogue months, narrowed to the months the RHS page also supports where it disagrees."""
+    cc = item.get('catalogueCheck') or {}
+    if cc.get('verdict') in ('wider', 'differs') and cc.get('pageMonths'): return sorted(set(item['months']) & set(cc['pageMonths']))
+    return sorted(item['months'])
+
+
 def safety_status(rec):
     """'warnings' (any recorded warning, approved or draft: a draft warning is still shown), 'none_found' (no warning found in the reviewed source; NOT an assurance of safety)
     or 'not_assessed' (no safety section). It never returns anything that says a plant is safe."""
@@ -362,27 +391,36 @@ def safety_status(rec):
 
 
 def eligibility(rec, month, form=None):
-    """What Marketing Studio may do with this plant in `month` (1-12). Reads APPROVED, hash-valid sections only; draft, void, conflicted or unknown data gives no
-    recommendation. Returns dict(plant_now, plan_ahead, enjoy, conditions, forms, reasons). `conditions` must be checked by the caller (weather)."""
-    out = dict(plant_now=False, plan_ahead=False, enjoy=False, enjoy_broad=False, year_round=[], conditions=[], forms=[], reasons=[], safety=safety_flags(rec),
-               safety_status=safety_status(rec), safety_assurance=False)   # safety_assurance is always False: no field of this data is a statement that a plant is safe
-    if not rec or not valid_approval(rec, 'marketing'): out['reasons'].append('marketing section is not approved'); return out
-    ops = {o['intent']: o for o in rec['marketing']['opportunities']}
-    pl_ok, it_ok = valid_approval(rec, 'planting'), valid_approval(rec, 'interest')
-    if not pl_ok and not it_ok: out['reasons'].append('planting and interest are not approved'); return out
-    if pl_ok:
+    """What Marketing Studio may do with this plant in `month` (1-12). Reads APPROVED, hash-valid sections only; draft, void, conflicted or unknown data gives no recommendation.
+    RULES
+      plant_now / plan_ahead: planting AND marketing approved and valid; only `best` months; `possible` or unknown never. `planting_basis` says whether those months are stated by RHS (V)
+        or are an editorial recommendation (E): approving means the owner accepts the recommendation and its conditions, not that RHS stated these months.
+      enjoy (a monthly opportunity): interest approved and valid, and the month is in enjoy_months(): source-stated months, or original catalogue months the owner accepted.
+      enjoy_catalogue_pending: month lies in catalogue months NOT yet accepted: information only, never an opportunity.
+      enjoy_broad: a season-mapped month (our conversion of a broad season): broad seasonal content only, never a monthly claim.
+      year_round: characteristics present all year; never a flowering period.   safety_status/safety_assurance: none_found is never an assurance.
+    `conditions` must be checked by the caller (weather)."""
+    out = dict(plant_now=False, plan_ahead=False, enjoy=False, enjoy_catalogue_pending=False, enjoy_broad=False, year_round=[], conditions=[], forms=[], planting_basis=None, reasons=[],
+               safety=safety_flags(rec), safety_status=safety_status(rec), safety_assurance=False)   # safety_assurance is always False: no field of this data says a plant is safe
+    if not rec: out['reasons'].append('no record'); return out
+    if valid_approval(rec, 'interest'):
+        its = rec['interest']['items']
+        out['enjoy'] = month in enjoy_months(its)
+        out['enjoy_catalogue_pending'] = (not out['enjoy']) and any(month in x['months'] and x.get('precision') == 'catalogue_months' for x in its)
+        out['enjoy_broad'] = any(month in x['months'] and x.get('precision') in BROAD_PRECISION for x in its)
+        out['year_round'] = sorted({x['type'] for x in its if x.get('precision') == 'year_round'})
+    else: out['reasons'].append('interest is not approved: no enjoy this month')
+    if valid_approval(rec, 'planting') and valid_approval(rec, 'marketing'):
+        ops = {o['intent']: o for o in rec['marketing']['opportunities']}
         forms = {k: f for k, f in rec['planting']['forms'].items() if form in (None, k)}
         now = [k for k, f in forms.items() if f['months'][str(month)] == 'best']
-        ahead = any(1 <= (b - month) % 12 <= 4 for f in forms.values() for b in window_months(f, 'best'))
+        ahead = [k for k, f in forms.items() if any(1 <= (b - month) % 12 <= 4 for b in window_months(f, 'best'))]
         if 'plant_now' in ops and month in ops['plant_now']['months'] and now: out.update(plant_now=True, forms=sorted(now), conditions=[c['key'] for c in rec['planting'].get('conditions') or []])
-        if 'plan_ahead' in ops and month in ops['plan_ahead']['months'] and ahead and not out['plant_now']: out['plan_ahead'] = True
-    else: out['reasons'].append('planting is not approved: no plant now or plan ahead')
-    if it_ok and 'enjoy' in ops and month in ops['enjoy']['months'] and any(month in x['months'] and x.get('precision') in ENJOY_PRECISION for x in rec['interest']['items']): out['enjoy'] = True
-    elif not it_ok: out['reasons'].append('interest is not approved: no enjoy this month')
-    if it_ok:
-        its = rec['interest']['items']
-        out['enjoy_broad'] = any(month in x['months'] and x.get('precision') in BROAD_PRECISION for x in its)       # broad seasonal content only, not a monthly claim
-        out['year_round'] = sorted({x['type'] for x in its if x.get('precision') == 'year_round'})              # a characteristic, never a flowering period
+        if 'plan_ahead' in ops and month in ops['plan_ahead']['months'] and ahead and not out['plant_now']: out['plan_ahead'] = True; out['forms'] = sorted(ahead)
+        if out['plant_now'] or out['plan_ahead']:
+            lv = {(forms[k].get('basis') or {}).get('best', {}).get('level') for k in out['forms']}
+            out['planting_basis'] = dict(level='E' if 'E' in lv else 'V', editorial='E' in lv)
+    else: out['reasons'].append('planting and marketing are not both approved: no plant now or plan ahead')
     return out
 
 
@@ -435,7 +473,7 @@ def quality(doc):
     """Evidence-quality measures over the whole file (the before/after table of the QA report)."""
     recs = {k: v for k, v in doc['plants'].items() if v['research']['status'] != 'not_researched'}
     srcs = [s for v in recs.values() for s in v.get('sources', [])]
-    lv = {'V': 0, 'S': 0, 'E': 0}; prec = {p: 0 for p in PRECISION}; ver = {}
+    lv = {'V': 0, 'S': 0, 'E': 0, 'C': 0}; prec = {p: 0 for p in PRECISION}; ver = {}
     for v in recs.values():
         for sec in ('planting', 'interest', 'safety'):
             sx = v.get(sec) or {}
@@ -483,6 +521,8 @@ def cmd_put(a):
             if s.get('status') == 'approved' or 'approvedHash' in s or 'approvedOn' in s: sys.exit('refused: `put` only writes drafts; approvals are made one section at a time in the browser')
             s['status'] = 'draft'
     old = doc['plants'].get(a.id) or {}
+    acc = lambda r: [x.get('monthlyAcceptance') for x in ((r.get('interest') or {}).get('items') or [])]
+    if acc(rec) != acc(old) and any(acc(rec)): sys.exit('refused: `put` cannot record the owner\'s acceptance of catalogue months; accept them in the browser (editorial view) and use `apply`')
     for name in SECTIONS:
         if (old.get(name) or {}).get('status') == 'approved' and a.id in doc['plants'] and canon_json(_content(old, name)) != canon_json(_content(rec, name)) and not a.force:
             sys.exit(f'refused: {a.id}.{name} is approved and would change; return it to draft in the browser first')

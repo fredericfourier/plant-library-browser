@@ -53,7 +53,8 @@
      "No genus growing guide read."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -192,8 +193,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "not_comparable",
@@ -234,16 +234,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -294,7 +284,8 @@
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
      "conflict C1 recorded and left unresolved: Evergreen or deciduous habit",
-     "final pass: Enjoy months [1, 2, 6, 7, 8, 12] reduced to [6, 7, 8]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [1, 2, 6, 7, 8, 12] reduced to [6, 7, 8]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -440,8 +431,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -502,15 +492,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -541,7 +522,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "final pass: Enjoy months [1, 2, 6, 7, 8, 9, 12] reduced to [6, 7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [1, 2, 6, 7, 8, 9, 12] reduced to [6, 7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -688,8 +670,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -750,16 +731,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -790,7 +761,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "final pass: Enjoy months [1, 2, 6, 7, 8, 9, 12] reduced to [6, 7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [1, 2, 6, 7, 8, 9, 12] reduced to [6, 7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -936,8 +908,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -998,16 +969,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -1036,6 +997,9 @@
      "No statement on seedheads.",
      "No planting month stated; March to April taken from the perennials guide.",
      "Because this plant's own RHS page warns about winter wet, October is recorded as possible rather than best (a conservative editorial rule used for every plant whose own page warns of winter wet; the group guide itself names autumn as a good time)."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -1187,8 +1151,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -1238,16 +1201,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -1276,7 +1229,8 @@
      "Whether plants are sold as plugs, bare-root or container-grown is not known to the library."
     ],
     "qa": [
-     "planting window rebuilt from the genus growing guide: Best March to April and October. Other months possible for pot-grown plants."
+     "planting window rebuilt from the genus growing guide: Best March to April and October. Other months possible for pot-grown plants.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -1412,8 +1366,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -1456,15 +1409,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -1494,7 +1438,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "planting basis now cites the alchemilla guide (months unchanged)"
+     "planting basis now cites the alchemilla guide (months unchanged)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -1651,8 +1596,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -1706,15 +1650,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -1742,6 +1677,9 @@
      "Container-grown (potted) allium planting months: not stated, left unknown.",
      "Seedheads: not mentioned by RHS, left unknown.",
      "RHS table lists flowers in summer only; the catalogue range May to June is kept."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -1856,8 +1794,7 @@
        6
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -1911,13 +1848,6 @@
        8
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -1966,7 +1896,8 @@
      }
     ],
     "qa": [
-     "conflict C1 recorded and left unresolved: Evergreen or deciduous habit"
+     "conflict C1 recorded and left unresolved: Evergreen or deciduous habit",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -2140,8 +2071,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -2184,14 +2114,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -2219,6 +2141,9 @@
      "No statement on seedheads or winter structure.",
      "RHS lists the foliage as deciduous and semi-evergreen; no winter foliage interest is claimed.",
      "Because this plant's own RHS page warns about winter wet, October is recorded as possible rather than best (a conservative editorial rule used for every plant whose own page warns of winter wet; the group guide itself names autumn as a good time)."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -2391,8 +2316,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -2441,15 +2365,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -2480,7 +2395,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "planting window rebuilt from the genus growing guide: Best March to April (spring). Container-grown plants can be planted in other months if the ground is not frozen or waterlogged."
+     "planting window rebuilt from the genus growing guide: Best March to April (spring). Container-grown plants can be planted in other months if the ground is not frozen or waterlogged.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -2631,8 +2547,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -2673,15 +2588,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -2710,7 +2616,8 @@
      "No statement on seedheads or winter structure."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -2849,8 +2756,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "not_comparable",
@@ -2892,14 +2798,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -2929,7 +2827,8 @@
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
      "planting window rebuilt from the genus growing guide: Best March to April. Any other month is possible if the ground is not frozen or waterlogged; summer planting needs extra watering.",
-     "final pass: Enjoy months [1, 2, 9, 12] reduced to [9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [1, 2, 9, 12] reduced to [9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -3074,8 +2973,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -3129,13 +3027,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -3165,7 +3056,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "planting window rebuilt from the genus growing guide: Best March to April. Any other month is possible if the ground is not frozen or waterlogged; summer planting needs extra watering."
+     "planting window rebuilt from the genus growing guide: Best March to April. Any other month is possible if the ground is not frozen or waterlogged; summer planting needs extra watering.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -3323,8 +3215,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -3365,16 +3256,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -3406,7 +3287,8 @@
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
      "planting best basis now cites the astilbe guide (months unchanged)",
-     "final pass: Enjoy months [6, 7, 8, 9, 10, 11] reduced to [6, 7, 8]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [6, 7, 8, 9, 10, 11] reduced to [6, 7, 8]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -3568,8 +3450,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -3627,15 +3508,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -3665,7 +3537,8 @@
      "The catalogue name is Astrantia major; the RHS page read is for the cultivar 'Roma' (the plant in the catalogue)."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -3807,8 +3680,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -3858,15 +3730,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -3895,7 +3758,8 @@
      "Winter foliage: green only; no winter colour is recorded."
     ],
     "qa": [
-     "planting window rebuilt from the genus growing guide: Best September (early autumn). Other months possible if the ground is not frozen, waterlogged or parched."
+     "planting window rebuilt from the genus growing guide: Best September (early autumn). Other months possible if the ground is not frozen, waterlogged or parched.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -4025,8 +3889,7 @@
        5
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -4086,14 +3949,6 @@
        8
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       4,
-       5
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -4120,6 +3975,9 @@
     "missing": [
      "Catalogue flowering July to August versus RHS summer to early autumn: catalogue kept.",
      "No genus growing guide read."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -4263,8 +4121,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -4309,14 +4166,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -4344,6 +4193,9 @@
      "Best planting month: not stated for briza; unknown. Dec-Feb unknown.",
      "Longevity: not stated for this species (genus can be annual or perennial); unknown.",
      "Catalogue flowering May to August versus RHS late spring to summer: catalogue kept."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -4497,8 +4349,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -4516,21 +4367,6 @@
        ],
        "note": "The RHS page and the catalogue agree; no correction proposed. (Comparison is at season level only.)"
       }
-     }
-    ]
-   },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -4560,7 +4396,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "final pass: Enjoy months [3, 4, 5, 6, 7, 8] reduced to [4, 5]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [3, 4, 5, 6, 7, 8] reduced to [4, 5]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -4694,8 +4531,7 @@
        5
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -4761,14 +4597,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       4,
-       5
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -4798,7 +4626,8 @@
      "Winter structure: the genus guide (not the plant profile) supports leaving seedheads; applied to this cultivar as an interpretation."
     ],
     "qa": [
-     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [6, 7, 8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [6, 7, 8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -4971,8 +4800,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -5031,17 +4859,6 @@
        8
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -5071,7 +4888,8 @@
      "No campanula growing guide read."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -5210,8 +5028,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -5259,14 +5076,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -5294,6 +5103,9 @@
      "Planting windows: not stated; unknown (evergreen perennial that dislikes wet winters: generic rule NOT applied).",
      "RHS text only available as a paraphrase; confirm at the URL before approval.",
      "Winter foliage interest: page lists green foliage in all seasons only."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -5355,8 +5167,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -5394,20 +5205,6 @@
        "S1"
       ],
       "sourceWording": "Foliage Evergreen"
-     }
-    ]
-   },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -5652,7 +5449,8 @@
      "No statement on seedheads."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -5804,8 +5602,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -5851,14 +5648,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -5887,7 +5676,8 @@
      "No genus growing guide read."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -6027,8 +5817,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -6078,14 +5867,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -6116,7 +5897,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [5, 6]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [5, 6]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -6257,8 +6039,7 @@
        6
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -6329,14 +6110,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -6387,7 +6160,8 @@
     ],
     "qa": [
      "planting.container.basis.possible: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"Container plants can be planted at any time, but avoid very \")",
-     "Crocosmia 'Lucifer': both RHS wordings re-read on the pages and kept verbatim; no plant-specific planting time exists on the RHS profile; conflict unresolved"
+     "Crocosmia 'Lucifer': both RHS wordings re-read on the pages and kept verbatim; no plant-specific planting time exists on the RHS profile; conflict unresolved",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -6517,8 +6291,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -6532,19 +6305,6 @@
        ],
        "note": "The RHS page and the catalogue agree; no correction proposed."
       }
-     }
-    ]
-   },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -6575,7 +6335,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "condition other: supporting page wording added as an excerpt (S1, match 0.75)"
+     "condition other: supporting page wording added as an excerpt (S1, match 0.75)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -6725,8 +6486,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -6774,14 +6534,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -6809,7 +6561,8 @@
      "Winter structure: colour table gives gold and brown winter foliage but no explicit statement."
     ],
     "qa": [
-     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"Autumn is the best time to plant grasses from cool climates,\")"
+     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"Autumn is the best time to plant grasses from cool climates,\")",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -6943,8 +6696,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "not_comparable",
@@ -7000,16 +6752,6 @@
        8
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -7037,7 +6779,8 @@
      "Catalogue flowering May to June versus RHS summer only: catalogue kept; owner may wish to check."
     ],
     "qa": [
-     "planting window rebuilt from the genus growing guide: Best March to April (spring). June to August possible when plants are bought in flower and kept moist. Other months unknown."
+     "planting window rebuilt from the genus growing guide: Best March to April (spring). June to August possible when plants are bought in flower and kept moist. Other months unknown.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -7184,8 +6927,7 @@
        6
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -7257,13 +6999,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -7292,7 +7027,8 @@
     ],
     "qa": [
      "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
-     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records."
+     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -7457,8 +7193,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -7496,15 +7231,6 @@
        2
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -7544,7 +7270,8 @@
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
      "condition heavy_wet_soil removed: no sentence on the cited page supports it (\"Avoid very wet or very dry sites.\")",
      "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
-     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records."
+     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -7706,8 +7433,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -7745,14 +7471,6 @@
        2
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -7790,7 +7508,8 @@
     "qa": [
      "foliage removed: the Colour & Scent table does not list it as notable (not plain green) for the seasons claimed (['spring', 'autumn', 'winter'])",
      "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
-     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records."
+     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -7957,8 +7676,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -8001,14 +7719,6 @@
        2
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -8045,7 +7755,8 @@
     ],
     "qa": [
      "planting window rebuilt from the genus growing guide: Best March to April and October. June to August possible when bought in flower and watered. Other months unknown.",
-     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records."
+     "final pass: October changed from best to possible. RHS foxglove guide: 'Autumn planting is not recommended for small young plants'; it does not say larger container plants are fine, so no unconditional October best. Condition text states the size distinction. Same change on all four Digitalis records.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -8206,8 +7917,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -8245,14 +7955,6 @@
        2
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -8433,7 +8135,8 @@
      "No genus growing guide for echinacea could be retrieved; the earlier winter-wet caution was not on this plant's RHS page, so October is now best (as for other perennials). Owner may wish to check an echinacea guide."
     ],
     "qa": [
-     "October changed from possible to best and the winter-wet condition removed: the earlier winter-wet warning is not on this plant's RHS page"
+     "October changed from possible to best and the winter-wet condition removed: the earlier winter-wet warning is not on this plant's RHS page",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -8567,8 +8270,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -8622,15 +8324,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -8661,7 +8354,8 @@
      "No genus growing guide for echinacea could be retrieved; the earlier winter-wet caution was not on this plant's RHS page, so October is now best (as for other perennials). Owner may wish to check an echinacea guide."
     ],
     "qa": [
-     "October changed from possible to best and the winter-wet condition removed: the earlier winter-wet warning is not on this plant's RHS page"
+     "October changed from possible to best and the winter-wet condition removed: the earlier winter-wet warning is not on this plant's RHS page",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -8795,8 +8489,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -8848,15 +8541,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -8885,7 +8569,8 @@
      "No echinacea growing guide could be read."
     ],
     "qa": [
-     "final pass: Enjoy months [1, 2, 7, 8, 9, 12] reduced to [7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [1, 2, 7, 8, 9, 12] reduced to [7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -9027,8 +8712,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -9090,15 +8774,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -9149,7 +8824,8 @@
     ],
     "qa": [
      "conflict C1 recorded and left unresolved: Evergreen or deciduous habit",
-     "final pass: Enjoy months [3, 4, 5] reduced to [4, 5]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [3, 4, 5] reduced to [4, 5]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -9206,8 +8882,7 @@
        5
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -9240,19 +8915,6 @@
      }
     ]
    },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       4,
-       5
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
-     }
-    ]
-   },
    "safety": {
     "status": "draft",
     "items": [
@@ -9279,7 +8941,8 @@
      "No statement on winter foliage quality or self-seeding."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -9413,8 +9076,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -9462,15 +9124,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -9498,6 +9151,9 @@
      "No genus growing guide could be read.",
      "No statement on seedheads or winter structure.",
      "Because this plant's own RHS page warns about winter wet, October is recorded as possible rather than best (a conservative editorial rule used for every plant whose own page warns of winter wet; the group guide itself names autumn as a good time)."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -9647,8 +9303,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "not_comparable",
@@ -9687,15 +9342,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -9726,7 +9372,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -9871,8 +9518,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -9936,14 +9582,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -9975,7 +9613,8 @@
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
      "planting window rebuilt from the genus growing guide: Best March to April (spring). Other months possible (container-grown, not frozen or waterlogged); October is not recommended as best.",
-     "final pass: Enjoy months [5, 6, 7, 9, 10, 11] reduced to [5, 6, 7]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [5, 6, 7, 9, 10, 11] reduced to [5, 6, 7]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -10140,8 +9779,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "not_comparable",
@@ -10192,15 +9830,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -10246,7 +9875,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "planting window rebuilt from the genus growing guide: Best March to April (spring). Other months possible (container-grown, not frozen or waterlogged); October is not recommended as best."
+     "planting window rebuilt from the genus growing guide: Best March to April (spring). Other months possible (container-grown, not frozen or waterlogged); October is not recommended as best.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -10397,8 +10027,7 @@
        5
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -10439,14 +10068,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       4,
-       5
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -10491,7 +10112,8 @@
      "Autumn and winter planting: the euphorbia guide says blue and silvery leaved types are best not planted then; the page calls the leaves grey-green, so it is unclear whether this plant counts. Left unknown."
     ],
     "qa": [
-     "planting window rebuilt from the genus growing guide: Best March to May (spring). Other months unknown."
+     "planting window rebuilt from the genus growing guide: Best March to May (spring). Other months unknown.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -10614,8 +10236,7 @@
        5
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -10684,15 +10305,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       3,
-       4,
-       5
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -10737,7 +10349,8 @@
      "RHS table shows flowers from spring to autumn; the catalogue range June to October is kept."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -10884,8 +10497,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -10934,17 +10546,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -10974,7 +10575,8 @@
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
      "October changed from best to possible (the guide warns that autumn planting may rot on heavy soil; applied to all six geraniums)",
-     "final pass: Enjoy months [5, 6, 7, 9, 10, 11] reduced to [5, 6, 7]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [5, 6, 7, 9, 10, 11] reduced to [5, 6, 7]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -11128,8 +10730,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "not_comparable",
@@ -11191,15 +10792,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -11228,7 +10820,8 @@
      "Seedlings can become a nuisance (V)."
     ],
     "qa": [
-     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"autumn planting may lead to rot over winter\")"
+     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"autumn planting may lead to rot over winter\")",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -11404,8 +10997,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -11445,17 +11037,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6,
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -11484,7 +11065,8 @@
      "Catalogue flowering to August versus RHS late spring and early summer: catalogue kept."
     ],
     "qa": [
-     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"autumn planting may lead to rot over winter\")"
+     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"autumn planting may lead to rot over winter\")",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -11648,8 +11230,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -11690,14 +11271,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -11727,7 +11300,8 @@
     ],
     "qa": [
      "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"autumn planting may lead to rot over winter\")",
-     "autumn_colour removed: the RHS page gives no autumn foliage colour"
+     "autumn_colour removed: the RHS page gives no autumn foliage colour",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -11857,8 +11431,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "not_comparable",
@@ -11891,15 +11464,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -11928,7 +11492,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "October changed from best to possible (the guide warns that autumn planting may rot on heavy soil; applied to all six geraniums)"
+     "October changed from best to possible (the guide warns that autumn planting may rot on heavy soil; applied to all six geraniums)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -12086,8 +11651,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -12132,16 +11696,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -12170,7 +11724,8 @@
      "No Geranium sanguineum-specific guide."
     ],
     "qa": [
-     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"autumn planting may lead to rot over winter\")"
+     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"autumn planting may lead to rot over winter\")",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -12332,8 +11887,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -12376,15 +11930,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -12413,7 +11958,8 @@
      "No statement on seedheads."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -12551,8 +12097,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -12596,16 +12141,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -12631,6 +12166,9 @@
     "summary": "Hardy deciduous geum, long flowering (May to September, catalogue); sterile so it does not self-seed. Best planted spring or autumn.",
     "missing": [
      "No statement on foliage colour, seedheads or winter structure."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -12783,8 +12321,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -12840,17 +12377,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6,
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -12880,7 +12406,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "final pass: Enjoy months [5, 6, 7, 8, 9, 10, 11] reduced to [5, 6, 7, 8]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [5, 6, 7, 8, 9, 10, 11] reduced to [5, 6, 7, 8]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -13032,8 +12559,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -13092,16 +12618,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -13130,7 +12646,8 @@
      "Flowering is inconspicuous green sprays; the catalogue range August to October is kept over RHS \"mid- to late summer\"."
     ],
     "qa": [
-     "final pass: Enjoy months [8, 9, 10, 11] reduced to [8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [8, 9, 10, 11] reduced to [8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -13257,8 +12774,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -13292,20 +12808,6 @@
      }
     ]
    },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
-     }
-    ]
-   },
    "safety": {
     "status": "draft",
     "items": [
@@ -13331,7 +12833,8 @@
      "No statement on seedheads or winter structure."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -13458,8 +12961,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -13507,14 +13009,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -13546,7 +13040,8 @@
     ],
     "qa": [
      "condition waterlogged_soil: supporting page wording added as an excerpt (S2, match 0.83)",
-     "condition drought: supporting page wording added as an excerpt (S2, match 0.62)"
+     "condition drought: supporting page wording added as an excerpt (S2, match 0.62)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -13697,8 +13192,7 @@
        4
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -13745,15 +13239,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       2,
-       3,
-       4
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -13797,7 +13282,8 @@
      "The genus guide gives no months; the perennials guide months are used."
     ],
     "qa": [
-     "condition other: supporting page wording added as an excerpt (S2, match 1.00)"
+     "condition other: supporting page wording added as an excerpt (S2, match 1.00)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -13961,8 +13447,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -14005,14 +13490,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -14041,7 +13518,8 @@
     ],
     "qa": [
      "evergreen_structure removed: the RHS page does not state an evergreen habit (Foliage: not given)",
-     "planting window rebuilt from the genus growing guide: Best March to April and October. Other months possible if the ground is not frozen or parched."
+     "planting window rebuilt from the genus growing guide: Best March to April and October. Other months possible if the ground is not frozen or parched.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -14176,8 +13654,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "not_comparable",
@@ -14242,15 +13719,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    }
@@ -14267,7 +13735,8 @@
     ],
     "qa": [
      "condition frozen_ground removed: no sentence on the cited page supports it (\"Do not plant into frozen ground.\")",
-     "condition frozen_ground: reworded to the shrub guide wording (soil not extremely wet or frozen)"
+     "condition frozen_ground: reworded to the shrub guide wording (soil not extremely wet or frozen)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -14427,8 +13896,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -14475,14 +13943,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -14521,7 +13981,8 @@
     "qa": [
      "condition frozen_ground removed: no sentence on the cited page supports it (\"Do not plant into frozen ground.\")",
      "condition frozen_ground: reworded to the shrub guide wording (soil not extremely wet or frozen)",
-     "final pass: Enjoy months [7, 8, 9, 10, 11] reduced to [7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [7, 8, 9, 10, 11] reduced to [7, 8, 9]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -14684,8 +14145,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -14742,15 +14202,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -14787,7 +14238,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "planting basis now cites the hylotelephium guide (months unchanged)"
+     "planting basis now cites the hylotelephium guide (months unchanged)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -14942,8 +14394,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "not_comparable",
@@ -14995,15 +14446,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -15031,6 +14473,9 @@
      "Planting windows: not stated; unknown (evergreen sub-shrub: generic perennial rule NOT applied).",
      "Catalogue flowering from March versus RHS late spring and early summer: the early start is not RHS-supported; owner may wish to check.",
      "Can spread (V)."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -15096,8 +14541,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -15141,19 +14585,6 @@
      }
     ]
    },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
-     }
-    ]
-   },
    "safety": {
     "status": "draft",
     "items": [
@@ -15180,7 +14611,8 @@
      "No statement on seedheads."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -15317,8 +14749,7 @@
        6
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -15361,13 +14792,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -15403,7 +14827,8 @@
      "No statement on seedheads, winter structure or lifespan."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -15542,8 +14967,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -15589,14 +15013,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -15626,7 +15042,8 @@
      "No statement on seedheads."
     ],
     "qa": [
-     "planting basis now cites the kniphofia guide (months unchanged)"
+     "planting basis now cites the kniphofia guide (months unchanged)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -15791,8 +15208,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -15835,15 +15251,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -15875,7 +15282,8 @@
      "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"Plant in April or May\")",
      "planting.container.basis.unsuitable: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"Never plant in winter\")",
      "condition heavy_wet_soil: supporting page wording added as an excerpt (S2, match 0.75)",
-     "condition drought: supporting page wording added as an excerpt (S2, match 1.00)"
+     "condition drought: supporting page wording added as an excerpt (S2, match 1.00)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -16020,8 +15428,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -16093,15 +15500,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -16131,7 +15529,8 @@
      "No statement on seedheads."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -16270,8 +15669,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -16317,16 +15715,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -16357,7 +15745,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "condition other: supporting page wording added as an excerpt (S1, match 0.60)"
+     "condition other: supporting page wording added as an excerpt (S1, match 0.60)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -16507,8 +15896,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "not_comparable",
@@ -16552,16 +15940,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -16591,7 +15969,8 @@
      "No lupin growing guide read."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -16734,8 +16113,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -16778,14 +16156,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -16814,7 +16184,8 @@
      "No lupin growing guide read."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -16952,8 +16323,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -17006,14 +16376,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -17039,6 +16401,9 @@
     "missing": [
      "Planting windows: not stated; unknown (evergreen shade perennial: generic rule NOT applied).",
      "RHS text only available as a paraphrase; confirm at the URL before approval."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -17099,8 +16464,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -17142,18 +16506,6 @@
      }
     ]
    },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
-     }
-    ]
-   },
    "safety": {
     "status": "draft",
     "items": [
@@ -17178,6 +16530,9 @@
      "Planting windows: not stated; unknown (biennial or short-lived: generic rule NOT applied).",
      "Toxicity: not mentioned on the page.",
      "Flowering: catalogue July to September versus RHS summer and late summer: catalogue kept."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -17239,8 +16594,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -17256,18 +16610,6 @@
         8
        ]
       }
-     }
-    ]
-   },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -17294,6 +16636,9 @@
     "missing": [
      "Planting windows: not stated; unknown (lifespan uncertain; generic rule NOT applied).",
      "Catalogue flowering July to September versus RHS summer and autumn: catalogue kept."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -17359,8 +16704,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -17386,20 +16730,6 @@
         11
        ]
       }
-     }
-    ]
-   },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -17429,7 +16759,8 @@
      "Seedhead/winter-structure months not stated."
     ],
     "qa": [
-     "final pass: Enjoy months [7, 8, 9, 10, 11] reduced to [7, 8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [7, 8, 9, 10, 11] reduced to [7, 8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -17556,8 +16887,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -17601,21 +16931,6 @@
      }
     ]
    },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
-     }
-    ]
-   },
    "safety": {
     "status": "draft",
     "items": [
@@ -17641,7 +16956,8 @@
      "No statement on seedheads or winter structure."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -17786,8 +17102,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -17844,16 +17159,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -17883,7 +17188,8 @@
      "May need support (V); staking left to the care data."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -18025,8 +17331,7 @@
        6
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -18080,13 +17385,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -18114,7 +17412,8 @@
     ],
     "qa": [
      "foliage removed: the Colour & Scent table does not list it as notable (not plain green) for the seasons claimed (['winter'])",
-     "planting window rebuilt from the genus growing guide: Best March to May. June to October possible for container-grown plants if the soil is kept moist. November to February unknown."
+     "planting window rebuilt from the genus growing guide: Best March to May. June to October possible for container-grown plants if the soil is kept moist. November to February unknown.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -18272,8 +17571,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -18312,14 +17610,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -18350,7 +17640,8 @@
     "qa": [
      "condition heavy_wet_soil removed: no sentence on the cited page supports it (\"Grows well in poor, well-drained soil; avoid heavy wet ground.\")",
      "condition heavy_wet_soil: wording replaced by one that matches the page (\"Grows well in poor but well-drained soils in full sun.\")",
-     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [3, 4, 5, 6, 7, 8, 9, 10, 11] reduced to [8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -18495,8 +17786,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "not_comparable",
@@ -18567,15 +17857,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -18604,7 +17885,8 @@
      "No statement on seedheads or winter structure."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -18746,8 +18028,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -18797,15 +18078,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -18837,7 +18109,8 @@
     "qa": [
      "condition frozen_ground removed: no sentence on the cited page supports it (\"Do not plant into frozen ground.\")",
      "planting basis now also cites the philadelphus guide (months unchanged)",
-     "condition frozen_ground: reworded to the shrub guide wording (soil not extremely wet or frozen)"
+     "condition frozen_ground: reworded to the shrub guide wording (soil not extremely wet or frozen)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -18999,8 +18272,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -19058,14 +18330,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -19095,7 +18359,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "phlomis: the earlier \"evergreen pruning groups\" inconsistency could not be reproduced from the page text; note corrected, no conflict recorded"
+     "phlomis: the earlier \"evergreen pruning groups\" inconsistency could not be reproduced from the page text; note corrected, no conflict recorded",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -19237,8 +18502,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -19294,15 +18558,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -19331,7 +18586,8 @@
      "No phlox growing guide read."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -19467,8 +18723,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -19522,15 +18777,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -19557,6 +18803,9 @@
     "missing": [
      "Planting windows: not stated; unknown (evergreen groundcover: generic perennial rule NOT applied).",
      "Catalogue flowering April to June versus RHS spring and summer: catalogue kept."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -19621,8 +18870,7 @@
        6
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -19674,20 +18922,6 @@
      }
     ]
    },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       4,
-       5,
-       6
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
-     }
-    ]
-   },
    "safety": {
     "status": "draft",
     "items": [
@@ -19714,7 +18948,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "condition other: supporting page wording added as an excerpt (S1, match 1.00)"
+     "condition other: supporting page wording added as an excerpt (S1, match 1.00)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -19848,8 +19083,7 @@
        7
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -19893,13 +19127,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -20148,7 +19375,8 @@
     ],
     "qa": [
      "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
-     "conflict C1 recorded and left unresolved: Evergreen or deciduous habit"
+     "conflict C1 recorded and left unresolved: Evergreen or deciduous habit",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -20290,8 +19518,7 @@
        5
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -20334,15 +19561,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       3,
-       4,
-       5
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -20370,6 +19588,9 @@
      "Container-grown: no month is recorded as best; RHS says only \"all year round\". Plan-ahead copy should use the bare-root months.",
      "RHS page for Bonica lists no planting month; all months come from the rose planting page.",
      "Waterlogged soil is not mentioned by the RHS rose page; no condition recorded."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -20547,8 +19768,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -20611,17 +19831,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -20648,6 +19857,9 @@
      "Container-grown: no month is recorded as best; RHS says only \"all year round\".",
      "Catalogue flowering to November versus RHS summer into autumn: catalogue kept.",
      "RHS says the flowers are unscented (polyantha note): no scent interest is recorded."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -20823,8 +20035,7 @@
        11
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -20868,18 +20079,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9,
-       10,
-       11
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -20907,7 +20106,8 @@
      "The seedhead months are an editorial mapping of \"winter\" and late autumn."
     ],
     "qa": [
-     "final pass: Enjoy months [1, 2, 8, 9, 10, 11, 12] reduced to [8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [1, 2, 8, 9, 10, 11, 12] reduced to [8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -21073,8 +20273,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -21133,15 +20332,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -21168,6 +20358,9 @@
     "missing": [
      "Planting window: unknown. Needs a statement placing 'Amistad' in the hardy (spring or autumn) or tender (after frost) group, or a plant-specific RHS or breeder statement.",
      "No statement on seedheads or winter structure."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -21247,8 +20440,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -21280,21 +20472,6 @@
      }
     ]
    },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
-     }
-    ]
-   },
    "safety": {
     "status": "draft",
     "items": [
@@ -21321,7 +20498,8 @@
      "RHS profile table shows flowers in summer only; the catalogue range (June to September) and the description (summer through to autumn) are kept."
     ],
     "qa": [
-     "condition heavy_wet_soil removed: no sentence on the cited page supports it (\"Dislikes heavy wet clay and continually wet soil, so avoid wet ground \")"
+     "condition heavy_wet_soil removed: no sentence on the cited page supports it (\"Dislikes heavy wet clay and continually wet soil, so avoid wet ground \")",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -21473,8 +20651,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -21534,16 +20711,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -21572,7 +20739,8 @@
      "No statement on seedheads or winter structure."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -21714,8 +20882,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -21765,15 +20932,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -21803,7 +20961,8 @@
     ],
     "qa": [
      "sarcococca flowering months: owner decision recorded next to the catalogue and page readings; not applied",
-     "final pass: Enjoy months [1, 2, 6, 7, 8, 9, 10, 11] reduced to [1, 2]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [1, 2, 6, 7, 8, 9, 10, 11] reduced to [1, 2]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -21976,8 +21135,7 @@
        3
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -22077,14 +21235,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       1,
-       2
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -22110,6 +21260,9 @@
     "missing": [
      "Catalogue flowering July to September versus RHS early summer into autumn: catalogue kept.",
      "No scabious growing guide read."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -22258,8 +21411,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -22300,15 +21452,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -22336,6 +21479,9 @@
      "Best planting month: not stated for sesleria; unknown. Dec-Feb unknown.",
      "Catalogue flowering August to October versus RHS summer: catalogue range kept.",
      "Winter interest: foliage colour only, no explicit statement."
+    ],
+    "qa": [
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -22470,8 +21616,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -22514,18 +21659,6 @@
        "S1"
       ],
       "sourceWording": "Foliage Evergreen"
-     }
-    ]
-   },
-   "marketing": {
-    "status": "draft",
-    "opportunities": [
-     {
-      "intent": "enjoy",
-      "months": [
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -22770,7 +21903,8 @@
      "Bare-root or division planting not covered."
     ],
     "qa": [
-     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"Autumn is the best time to plant grasses from cool climates,\")"
+     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"Autumn is the best time to plant grasses from cool climates,\")",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -22937,8 +22071,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -23010,16 +22143,6 @@
        8
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -23049,7 +22172,8 @@
      "Self-seeding: not mentioned by RHS."
     ],
     "qa": [
-     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"Autumn is the best time to plant grasses from cool climates,\")"
+     "planting.container.basis.best: wording in quotation marks was a paraphrase, not on the page; quotation marks removed (\"Autumn is the best time to plant grasses from cool climates,\")",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -23182,8 +22306,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -23226,15 +22349,6 @@
        8
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -23265,7 +22379,8 @@
     ],
     "qa": [
      "condition frozen_ground removed: no sentence on the cited page supports it (\"Do not plant into frozen ground.\")",
-     "condition frozen_ground: reworded to the shrub guide wording (soil not extremely wet or frozen)"
+     "condition frozen_ground: reworded to the shrub guide wording (soil not extremely wet or frozen)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -23415,8 +22530,7 @@
        6
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -23472,14 +22586,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       5,
-       6
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -23511,7 +22617,8 @@
     ],
     "qa": [
      "condition waterlogged_soil: supporting page wording added as an excerpt (S2, match 1.00)",
-     "condition drought: supporting page wording added as an excerpt (S2, match 0.71)"
+     "condition drought: supporting page wording added as an excerpt (S2, match 0.71)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -23652,8 +22759,7 @@
        4
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -23717,14 +22823,6 @@
        10
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       3,
-       4
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -23752,7 +22850,8 @@
      "No statement on seedheads or winter structure."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -23890,8 +22989,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -23939,14 +23037,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -23975,7 +23065,8 @@
      "No genus growing guide read."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -24118,8 +23209,7 @@
        8
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "agrees",
@@ -24162,15 +23252,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       6,
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -24202,7 +23283,8 @@
      "condition frost_tender removed: no sentence on the cited page supports it (\"Does not reliably survive freezing winter temperatures; protect with a\")",
      "condition waterlogged_soil: supporting page wording added as an excerpt (S2, match 1.00)",
      "condition frost_tender: wording replaced by one that matches the page (\"In cold areas, protect with a dry winter mulch.\")",
-     "final pass: Enjoy months [7, 8, 9, 10, 11] reduced to [7, 8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do."
+     "final pass: Enjoy months [7, 8, 9, 10, 11] reduced to [7, 8, 9, 10]: only catalogue or source-stated months can create a monthly Enjoy claim; season-mapped months no longer do.",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -24337,8 +23419,7 @@
        10
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "narrower",
@@ -24403,16 +23484,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8,
-       9,
-       10
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -24441,7 +23512,8 @@
      "No genus growing guide read."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -24582,8 +23654,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "wider",
@@ -24629,14 +23700,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       8,
-       9
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },
@@ -24666,7 +23729,8 @@
      "No statement on seedheads or winter structure."
     ],
     "qa": [
-     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)"
+     "planting.container.basis.best: level V -> E (months come from part-month wording via the half-month rule)",
+     "provenance pass: the catalogue's own flowering months are level C (original catalogue record, not externally verified). No monthly Enjoy opportunity is stored; Enjoy is derived only from source-stated months or catalogue months the owner accepts (monthlyAcceptance)."
     ]
    },
    "sources": [
@@ -24803,8 +23867,7 @@
        9
       ],
       "precision": "catalogue_months",
-      "level": "V",
-      "sources": [],
+      "level": "C",
       "fromCatalogue": true,
       "catalogueCheck": {
        "verdict": "differs",
@@ -24847,14 +23910,6 @@
        12
       ],
       "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
-     },
-     {
-      "intent": "enjoy",
-      "months": [
-       7,
-       8
-      ],
-      "note": "Months of seasonal interest stated by the catalogue or by the source. Season-mapped, year-round or month-less interest is not used for a monthly claim. Where the catalogue range and the RHS page disagree, only months both support are used."
      }
     ]
    },

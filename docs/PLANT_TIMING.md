@@ -56,17 +56,23 @@ Public visibility: `data/timing.json` is a public file like `data/care.json`; th
 - **`research.qa`** lists what the 2026-12-13 pass changed for that plant. The editorial view shows a "needs your attention" list (conflicts, summaries, catalogue differences, unknown planting) and has filters for each.
 - `python3 tools/timing_sources.py fetch|verify` fetches and checks the pages; `tools/timing_review.py` prints discrepancies and changes nothing.
 
-## Final correction pass (2026-12-13): contract for Marketing Studio
-| Precision | Meaning | `eligibility()` output |
-|---|---|---|
-| `catalogue_months`, `source_months` | months stated by the catalogue or the source | may set `enjoy` (a monthly Enjoy opportunity) |
-| `season_mapped` | broad season converted to months by editorial convention | only `enjoy_broad` (broad seasonal content); never `enjoy` |
-| `year_round` | characteristic present all year (for example evergreen foliage) | listed in `year_round`; never a flowering period, never `enjoy` |
-| `unspecified` | interest exists, months unknown (scent, some seedheads) | nothing |
-- Marketing `enjoy` opportunities may only use months of `catalogue_months` or `source_months` items (the validator enforces it). Where the catalogue and the RHS page disagree, only months both support are used.
-- `eligibility()` also returns `safety_status` (`warnings`, `none_found`, `not_assessed`) and `safety_assurance`, which is always `False`. `none_found` means no warning in the reviewed source; it is not a statement that a plant is safe, and a missing safety section is `not_assessed`.
-- A planting month that is only `possible` (or unknown) never gives Plant now or Plan ahead. The Digitalis October month is `possible`, because RHS says autumn planting is not recommended for small young plants and gives no size threshold.
-- `python3 tools/timing_triage.py [out.csv]` sorts every attention flag into correction_required / owner_decision / insufficient_evidence / minor_editorial / ready, with the rule used. It changes nothing.
+## Provenance and monthly Enjoy eligibility (final clarification, 2026-12-13)
+Three kinds of month, never mixed:
+| Provenance | Field values | What it is | Monthly Enjoy? |
+|---|---|---|---|
+| Original catalogue months | `fromCatalogue`, level `C`, precision `catalogue_months`, no sources | the catalogue's own flowering months (`plants.json`), kept unchanged and **not externally verified**; the RHS comparison sits beside them in `catalogueCheck` | only the months the owner accepted in `monthlyAcceptance` |
+| Months stated by an external source | level `V`, precision `source_months`, `sourceWording` | a verified source page names the months | yes |
+| Months inferred from a broad season | level `E`, precision `season_mapped`, `sourceWording` | our season-to-month convention | never monthly; `enjoy_broad` only |
+Year-round characteristics (`year_round`) are listed separately and are never a flowering period; `unspecified` interest has no months and gives nothing.
+
+**Exact rule for a monthly Enjoy** (`eligibility(rec, month)['enjoy']`): the interest section is approved with a valid hash and not blocked by a conflict, AND the month is in `enjoy_months(items)`: the months of `source_months` items, plus the `monthlyAcceptance.months` of catalogue items the owner accepted. Everything else is false. `enjoy_catalogue_pending` marks a catalogue month that is not yet accepted: information only, never an opportunity. Marketing `enjoy` entries are no longer stored (they would be derived); if one is present the validator requires its months to be in `enjoy_months`.
+
+**Owner acceptance:** in the editorial view, edit mode, the catalogue flowering item has "Accept these months for monthly marketing" (months proposed = the catalogue months, narrowed to the RHS-supported months where the RHS wording is narrower). It writes `monthlyAcceptance {accepted, on, months}` into the interest section (a content change: it voids an approved interest section, so it needs the section in draft first, and it enters the hash). It is per plant; there is no bulk acceptance. `timing_tool.py put` refuses to write it; it travels through the browser download and `apply` only. Accepting does not edit the catalogue.
+
+**Planting provenance:** `planting.forms.*.basis.best.level` says whether the best months are stated by RHS for this plant (`V`) or are our editorial recommendation from general guidance (`E`, with the reasoning in `note`). `eligibility()` returns `planting_basis {level, editorial}` with every plant_now or plan_ahead. The editorial view says, under the planting and marketing sections, that approving accepts the recommendation and its conditions and does not mean RHS stated these exact months. Editorial months are kept, not downgraded.
+
+**Plant now / Plan ahead:** planting AND marketing approved and valid; only `best` months; `possible` or unknown never. **Safety:** `eligibility()` returns `safety_status` (`warnings`, `none_found`, `not_assessed`) and `safety_assurance`, always `False`.
+`python3 tools/timing_triage.py [out.csv]` sorts every attention flag into correction_required / owner_decision / insufficient_evidence / minor_editorial / ready. It changes nothing.
 
 ## Research conventions used for the first 108 draft records (editorial, for owner review)
 These were applied while researching each plant individually. They are listed so the owner can accept or change them; none is a horticultural fact.

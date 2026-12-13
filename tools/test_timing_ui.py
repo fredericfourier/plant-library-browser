@@ -93,7 +93,7 @@ class UI(unittest.TestCase):
 
     def test_detail_shows_evidence_levels_sources_and_unknown(self):
         self.open(); self.open_plant('p-alpha'); t = self.page.inner_text('#timingBox')
-        for s in ('Planting windows', 'Seasonal interest', 'Marketing opportunities', 'Plant safety', 'Directly verified', 'Editorial interpretation', 'Plan ahead', 'Plant now', 'Enjoy this month', 'Sources (1)', 'Catalogue is narrower than the RHS wording', 'NOT changed', 'toxic', 'Unknown'): self.assertIn(s, t.replace('Toxic','toxic'))
+        for s in ('Planting windows', 'Seasonal interest', 'Marketing opportunities', 'Plant safety', 'Directly verified', 'Editorial interpretation', 'Plan ahead', 'Plant now', 'Original catalogue, not externally verified', "The catalogue's own months", 'will not produce a monthly Enjoy opportunity until you accept them', 'does not mean RHS stated these exact months', 'Sources (1)', 'Catalogue is narrower than the RHS wording', 'NOT changed', 'toxic', 'Unknown'): self.assertIn(s, t.replace('Toxic','toxic'))
         self.assertEqual(self.page.locator('#timingBox .ptM.best').count(), 3); self.assertEqual(self.page.locator('#timingBox .ptM.possible').count(), 9)
 
     def test_conflict_blocks_approval_until_decided_and_other_sections_stay_separate(self):
@@ -125,6 +125,23 @@ class UI(unittest.TestCase):
         self.open(); self.open_plant('p-alpha'); self.page.click('#timingBox [data-tact=edit-mode]'); self.page.locator('#timingBox [data-tact=approve][data-sec=planting]').click(); self.page.wait_for_selector('#timingBox .ptBadge.approved')
         self.page.click('#timingBox [data-tact=draft]'); self.assertEqual(self.page.locator('#timingBox .ptBadge.approved').count(), 0)
 
+
+    def test_catalogue_acceptance_and_editorial_note(self):
+        self.open(); self.open_plant('p-alpha'); t = self.page.inner_text('#timingBox')
+        self.assertEqual(self.page.locator('#timingBox [data-tact=accept-cat]').count(), 0)                    # only in edit mode
+        self.page.click('#timingBox [data-tact=edit-mode]'); self.page.locator('#timingBox [data-tact=approve][data-sec=interest]').click(); self.page.wait_for_selector('#timingBox .ptSec.approved')
+        self.page.click('#timingBox [data-tact=accept-cat]'); self.assertIn('Return the interest section to draft first', self.page.inner_text('body'))      # acceptance is a content change: not on an approved section
+        self.page.click('#timingBox [data-tact=draft][data-sec=interest]'); self.page.click('#timingBox [data-tact=accept-cat]')
+        self.assertIn('Accepted by you on', self.page.inner_text('#timingBox')); self.assertIn('not an external source', self.page.inner_text('#timingBox'))
+        self.page.locator('#timingBox [data-tact=approve][data-sec=interest]').click(); self.page.locator('#timingBox [data-tact=approve][data-sec=planting]').click(); self.page.locator('#timingBox [data-tact=approve][data-sec=marketing]').click()
+        with self.page.expect_download() as dl: self.page.click('#timingBox [data-tact=download]')
+        f = self.tmp / 'accepted.json'; dl.value.save_as(str(f)); got = json.loads(f.read_text()); r = got['plants']['p-alpha']
+        ma = r['interest']['items'][0]['monthlyAcceptance']; self.assertEqual((ma['accepted'], ma['months']), (True, [6, 7, 8, 9]))
+        self.assertEqual(r['interest']['approvedHash'], T.section_hash(r, 'interest'))
+        self.assertEqual([m for m in range(1, 13) if T.eligibility(r, m)['enjoy']], [6, 7, 8, 9])
+        self.page.click('#timingBox [data-tact=draft][data-sec=interest]'); self.page.click('#timingBox [data-tact=withdraw-cat]'); self.assertIn('will not produce a monthly Enjoy opportunity', self.page.inner_text('#timingBox'))
+        self.page.keyboard.press('Escape'); self.page.select_option('#timingFilter', 'catpending'); self.page.wait_for_selector('.card[data-id="p-alpha"]')
+        self.assertEqual(self.page.locator('.card[data-id="p-gamma"]').count(), 0)
 
     def test_evidence_is_obvious_and_there_is_no_bulk_approval(self):
         self.open(); self.open_plant('p-beta'); t = self.page.inner_text('#timingBox')

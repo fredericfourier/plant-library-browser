@@ -27,10 +27,17 @@ def rec(**over):
         planting=dict(status='draft', forms=dict(container=dict(months=months(best=[3, 4, 10], possible=[1, 2, 5, 6, 7, 8, 9, 11, 12]), summary='Best spring and October; possible otherwise.',
                       basis=dict(best=dict(level='V', sources=['S1']), possible=dict(level='E', sources=['S1'], note='Container plants can go in at other times if not frozen.')))),
                       conditions=[dict(key='frozen_ground', text='Not in frozen ground.', level='V', sources=['S1'])]),
-        interest=dict(status='draft', items=[dict(type='flowering', months=[6, 7, 8, 9], precision='catalogue_months', level='V', fromCatalogue=True)]),
-        marketing=dict(status='draft', opportunities=[dict(intent='plant_now', months=[3, 4, 10], note='Best months.'), dict(intent='plan_ahead', months=[11, 12, 1, 2], note='Before spring.'),
-                                                      dict(intent='enjoy', months=[7, 8], note='Peak flower.')]))
+        interest=dict(status='draft', items=[dict(type='flowering', months=[6, 7, 8, 9], precision='catalogue_months', level='C', fromCatalogue=True)]),
+        marketing=dict(status='draft', opportunities=[dict(intent='plant_now', months=[3, 4, 10], note='Best months.'), dict(intent='plan_ahead', months=[11, 12, 1, 2], note='Before spring.')]))
     r.update(over); return r
+
+
+def accepted(r, months=None):
+    """A copy of the record in which the owner has accepted the catalogue flowering months for monthly marketing (what the browser's accept button writes)."""
+    r = copy.deepcopy(r)
+    for x in r['interest']['items']:
+        if x.get('fromCatalogue'): x['monthlyAcceptance'] = dict(accepted=True, on='2026-12-13', months=months or T.default_acceptance_months(x))
+    return r
 
 
 def approve(r, *names):
@@ -86,8 +93,9 @@ class MonthsAndUnknown(unittest.TestCase):
     def test_marketing_consistency(self):
         r = rec(); r['marketing']['opportunities'][0]['months'] = [3, 5]; self.assertTrue(any('plant_now' in e for e in errs(r)))
         r = rec(); r['marketing']['opportunities'][1]['months'] = [5]; self.assertTrue(any('plan_ahead' in e for e in errs(r)))
-        r = rec(); r['marketing']['opportunities'][2]['months'] = [12]; self.assertTrue(any('enjoy' in e for e in errs(r)))
-        r = rec(); r['marketing']['opportunities'].append(dict(intent='enjoy', months=[7], note='x')); self.assertTrue(any('once each' in e for e in errs(r)))
+        r = rec(); r['marketing']['opportunities'].append(dict(intent='enjoy', months=[7], note='x')); self.assertTrue(any('enjoy' in e for e in errs(r)))   # catalogue months the owner has not accepted
+        r = accepted(rec()); r['marketing']['opportunities'] += [dict(intent='enjoy', months=[12], note='x')]; self.assertTrue(any('enjoy' in e for e in errs(r)))
+        r = accepted(rec()); r['marketing']['opportunities'] += [dict(intent='enjoy', months=[7], note='x'), dict(intent='enjoy', months=[8], note='x')]; self.assertTrue(any('once each' in e for e in errs(r)))
 
 
 class Approval(unittest.TestCase):
@@ -130,7 +138,8 @@ class Eligibility(unittest.TestCase):
     def test_approved_gives_recommendations(self):
         e = T.eligibility(self.full, 3); self.assertTrue(e['plant_now']); self.assertEqual(e['forms'], ['container']); self.assertEqual(e['conditions'], ['frozen_ground'])
         self.assertTrue(T.eligibility(self.full, 12)['plan_ahead']); self.assertFalse(T.eligibility(self.full, 12)['plant_now'])
-        self.assertTrue(T.eligibility(self.full, 7)['enjoy']); self.assertFalse(T.eligibility(self.full, 3)['enjoy'])
+        e = T.eligibility(self.full, 7)    # catalogue months the owner has not accepted: shown as pending, never a monthly opportunity
+        self.assertFalse(e['enjoy']); self.assertTrue(e['enjoy_catalogue_pending'])
 
     def test_possible_months_are_not_plant_now(self):
         self.assertFalse(T.eligibility(self.full, 6)['plant_now'])       # 'possible' is technically fine but not a recommendation
@@ -194,13 +203,13 @@ class InterestPrecision(unittest.TestCase):
         self.assertTrue(any('precision must be' in e for e in base(self.item(months=[3]))))
 
     def test_year_round_and_monthless_interest_never_create_enjoy(self):
-        r = rec(); r['interest']['items'] += [dict(type='evergreen_structure', months=list(range(1, 13)), precision='year_round', level='V', sources=['S1']),
+        r = accepted(rec()); r['interest']['items'] += [dict(type='evergreen_structure', months=list(range(1, 13)), precision='year_round', level='V', sources=['S1']),
                                               dict(type='scent', months=[], precision='unspecified', level='V', sources=['S1'])]
         self.assertEqual(errs(r), [])
-        r['marketing']['opportunities'][2]['months'] = [12]; self.assertTrue(any('enjoy months must all fall inside' in e for e in errs(r)))   # December exists only as year-round interest
-        full = approve(r, 'planting', 'interest', 'marketing') if not errs(r) else None
-        r['marketing']['opportunities'][2]['months'] = [7]; full = approve(r, 'planting', 'interest', 'marketing')
+        r['marketing']['opportunities'].append(dict(intent='enjoy', months=[12], note='x')); self.assertTrue(any('enjoy months' in e for e in errs(r)))   # December exists only as year-round interest
+        r['marketing']['opportunities'].pop(); full = approve(r, 'planting', 'interest', 'marketing')
         self.assertTrue(T.eligibility(full, 7)['enjoy']); self.assertFalse(T.eligibility(full, 12)['enjoy']); self.assertFalse(T.eligibility(full, 2)['enjoy'])
+        self.assertEqual(T.eligibility(full, 12)['year_round'], ['evergreen_structure'])
 
     def test_catalogue_check_rules(self):
         r = rec(); cc = dict(verdict='narrower', pageWording='in summer', pageMonths=[6, 7, 8], proposedMonths=[6, 7, 8, 9, 10], note='Proposed for review; catalogue unchanged.', sources=['S1'])
@@ -211,7 +220,7 @@ class InterestPrecision(unittest.TestCase):
 
     def test_wider_catalogue_months_are_not_used_for_enjoy(self):
         # build.py logic lives in the migration; the invariant tested here is that marketing never exceeds the interest items
-        r = rec(); r['marketing']['opportunities'][2]['months'] = [7, 8, 9, 10]; self.assertTrue(any('enjoy months' in e for e in errs(r)))
+        r = accepted(rec()); r['marketing']['opportunities'].append(dict(intent='enjoy', months=[7, 8, 9, 10], note='x')); self.assertTrue(any('enjoy months' in e for e in errs(r)))
 
 
 class Safety(unittest.TestCase):
@@ -310,9 +319,9 @@ class Quality(unittest.TestCase):
         q = T.quality(T.load()); self.assertEqual(q['plants'], 108); self.assertEqual(q['sources_summary_only'], 0); self.assertEqual(q['claims_by_level']['S'], 0)
 
 
-def approve_all(rec, skip=()):
-    """Approve every section of a COPY of a real record (what the owner's clicks would do), except the sections in `skip`."""
-    rr = copy.deepcopy(rec)
+def approve_all(rec, skip=(), accept=True):
+    """Approve every section of a COPY of a real record (what the owner's clicks would do), except the sections in `skip`. accept=True also simulates the owner accepting the catalogue months."""
+    rr = accepted(rec) if accept and rec.get('interest') else copy.deepcopy(rec)
     for n in T.SECTIONS:
         if rr.get(n) and n not in skip: rr[n].update(status='approved', approvedHash=T.section_hash(rr, n), approvedOn='2026-12-13')
     return rr
@@ -433,6 +442,88 @@ class RealDataSafeguards(unittest.TestCase):
         self.assertEqual(sum(1 for r in self.P.values() for n in T.SECTIONS if (r.get(n) or {}).get('status') == 'approved'), 0)
         js = (T.ROOT / 'timing' / 'timing.js').read_text(encoding='utf-8').lower()
         for w in ('approve all', 'approveall', 'bulk'): self.assertNotIn(w, js)
+
+
+class Provenance(unittest.TestCase):
+    """Final clarification: catalogue months vs source-stated months vs editorial months, and what each may do. Real committed records, approvals simulated on copies."""
+    doc = None
+    @classmethod
+    def setUpClass(cls): cls.doc = T.load(); cls.P = cls.doc['plants']
+
+    def test_catalogue_months_are_level_C_with_no_external_source(self):
+        n = 0
+        for pid, r in self.P.items():
+            for x in (r.get('interest') or {}).get('items', []):
+                if x.get('fromCatalogue'): n += 1; self.assertEqual((x['level'], x['precision'], x.get('sources')), ('C', 'catalogue_months', None), pid); self.assertNotIn('monthlyAcceptance', x, pid)
+                else: self.assertNotEqual(x['level'], 'C', pid)
+        self.assertEqual(n, 104)
+
+    def test_validator_rejects_mislabelled_provenance(self):
+        r = rec(); r['interest']['items'][0]['level'] = 'V'; self.assertTrue(any('level C' in e for e in errs(r)))                 # catalogue months cannot claim to be source verified
+        r = rec(); r['interest']['items'][0]['sources'] = ['S1']; self.assertTrue(any('cites no external source' in e for e in errs(r)))
+        r = rec(); r['interest']['items'].append(dict(type='foliage', months=[4], precision='season_mapped', level='C', sources=['S1'], sourceWording='spring')); self.assertTrue(errs(r))
+        r = rec(); r['interest']['items'][0]['monthlyAcceptance'] = dict(accepted=True, on='2026-12-13', months=[1]); self.assertTrue(any('monthlyAcceptance' in e for e in errs(r)))   # outside the catalogue months
+        r = rec(); r['interest']['items'][0]['monthlyAcceptance'] = dict(accepted=True, on='2026-12-13', months=[]); self.assertTrue(any('monthlyAcceptance' in e for e in errs(r)))
+
+    def test_unaccepted_catalogue_months_never_give_a_monthly_enjoy_on_any_real_plant(self):
+        pending = 0
+        for pid, r in self.P.items():
+            rr = approve_all(r, accept=False)
+            for m in range(1, 13):
+                e = T.eligibility(rr, m); self.assertFalse(e['enjoy'], (pid, m))
+                pending += e['enjoy_catalogue_pending']
+        self.assertGreater(pending, 200)
+
+    def test_accepted_catalogue_months_give_enjoy_only_inside_the_accepted_months(self):
+        r = rec(); a = accepted(r, months=[7, 8]); full = approve(a, 'planting', 'interest', 'marketing'); self.assertEqual(errs(full), [])
+        self.assertEqual([m for m in range(1, 13) if T.eligibility(full, m)['enjoy']], [7, 8])
+        self.assertTrue(T.eligibility(full, 6)['enjoy_catalogue_pending'])                  # catalogue month the owner did not accept: pending, not an opportunity
+        self.assertEqual(T.enjoy_months(r['interest']['items']), set())                      # nothing accepted, nothing offered
+        w = copy.deepcopy(full); w['interest']['items'][0]['monthlyAcceptance']['months'] = [6, 7, 8]; self.assertFalse(T.valid_approval(w, 'interest'))   # changing the acceptance voids the approval
+        d = copy.deepcopy(full); del d['interest']['items'][0]['monthlyAcceptance']; self.assertFalse(T.valid_approval(d, 'interest'))
+
+    def test_source_stated_months_give_enjoy_without_acceptance(self):
+        r = rec(); r['interest']['items'].append(dict(type='fruit_berries', months=[10, 11], precision='source_months', level='V', sources=['S1'], sourceWording='Berries ripen in October and November'))
+        full = approve(r, 'planting', 'interest', 'marketing'); self.assertEqual(errs(full), [])
+        self.assertEqual([m for m in range(1, 13) if T.eligibility(full, m)['enjoy']], [10, 11])
+
+    def test_real_accepted_months_follow_the_page_where_the_catalogue_is_wider(self):
+        sc = approve_all(self.P['sarcococca-hookeriana-var-humilis']); self.assertEqual([m for m in range(1, 13) if T.eligibility(sc, m)['enjoy']], [1, 2])
+        ce = approve_all(self.P['cerastium-tomentosum']); self.assertEqual([m for m in range(1, 13) if T.eligibility(ce, m)['enjoy']], [5, 6])
+
+    def test_season_mapped_and_year_round_stay_out_of_monthly_enjoy_even_when_accepted(self):
+        for pid, r in self.P.items():
+            rr = approve_all(r); allowed = T.enjoy_months((rr.get('interest') or {}).get('items', []))
+            only_mapped = {m for x in (r.get('interest') or {}).get('items', []) if x['precision'] in ('season_mapped', 'year_round') for m in x['months']} - allowed
+            for m in only_mapped: self.assertFalse(T.eligibility(rr, m)['enjoy'], (pid, m))
+
+    def test_no_stored_enjoy_opportunity_without_accepted_or_source_months(self):
+        for pid, r in self.P.items():
+            for o in (r.get('marketing') or {}).get('opportunities', []):
+                if o['intent'] == 'enjoy': self.assertLessEqual(set(o['months']), T.enjoy_months(r['interest']['items']), pid)
+
+    def test_editorial_planting_months_keep_their_provenance(self):
+        ed = ver = 0
+        for pid, r in self.P.items():
+            if not r.get('planting'): continue
+            lv = {f['basis']['best']['level'] for f in r['planting']['forms'].values() if 'best' in f['months'].values()}
+            self.assertLessEqual(lv, {'V', 'E'}, pid)
+            for f in r['planting']['forms'].values():
+                if 'best' in f['months'].values(): self.assertIn('best', f['basis'], pid)
+            rr = approve_all(r)
+            if T.blocked(rr, 'planting') or T.blocked(rr, 'marketing') or not r.get('marketing'): continue
+            for m in range(1, 13):
+                e = T.eligibility(rr, m)
+                if e['plant_now'] or e['plan_ahead']:
+                    self.assertEqual(e['planting_basis']['editorial'], 'E' in lv, (pid, m)); self.assertIn(e['planting_basis']['level'], ('V', 'E'))
+                    ed += 'E' in lv; ver += 'E' not in lv
+        self.assertGreater(ed, 100); self.assertGreater(ver, 5)                              # real data contains both editorial and source-stated windows, and both stay labelled
+        e = T.eligibility(approve_all(self.P['salvia-caradonna']), 4); self.assertTrue(e['plant_now'] and e['planting_basis']['editorial'])
+
+    def test_put_refuses_to_record_the_owners_acceptance(self):
+        tmp = tempfile.mkdtemp(); f = Path(tmp) / 'r.json'; f.write_text(json.dumps(accepted(rec())))
+        p = subprocess.run([sys.executable, str(REPO / 'tools/timing_tool.py'), 'put', next(iter(PLANTS)), str(f)], capture_output=True, text=True, cwd=tmp)
+        self.assertNotEqual(p.returncode, 0); self.assertIn('acceptance', p.stdout + p.stderr)
 
 
 class Committed(unittest.TestCase):
