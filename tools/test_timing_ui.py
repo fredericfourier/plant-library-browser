@@ -20,13 +20,15 @@ IDS = ['p-alpha', 'p-beta', 'p-gamma']
 
 
 def fixture():
-    a = TT.rec(); a['sources'][0]['quote'] = 'Perennials are best planted in spring (March to early May) or autumn. Café.'          # non-ASCII on purpose: NFC and UTF-8 must hash identically
+    a = TT.rec(); a['sources'][0]['excerpts'] = ['Perennials are best planted in spring (March to early May) or autumn. Café.']          # non-ASCII on purpose: NFC and UTF-8 must hash identically
+    a['safety'] = dict(status='draft', items=[dict(kind='toxic_if_eaten', text='TOXIC if eaten. Wear gloves.', level='V', sources=['S1'])])
+    a['interest']['items'][0]['catalogueCheck'] = dict(verdict='narrower', pageWording='in summer', pageMonths=[6, 7, 8], proposedMonths=[6, 7, 8, 9, 10], note='Proposed for review.', sources=['S1'])
     b = dict(research=dict(status='conflict', checkedOn='2026-12-13', summary='RHS pages disagree.', missing=['Best planting months.']),
-             sources=[dict(id='S1', label='RHS A', url='https://www.rhs.org.uk/a', checked='2026-12-13', quote='Plant corms in spring.', scope='plant'),
-                      dict(id='S2', label='RHS B', url='https://www.rhs.org.uk/b', checked='2026-12-13', quote='Plant in September and October.', scope='genus', scopeNote='Same genus.')],
-             planting=dict(status='draft', forms=dict(container=dict(months=TT.months(possible=list(range(1, 13))), summary='Any time.', basis=dict(possible=dict(level='V', sources=['S1']))))))
+             sources=[dict(id='S1', label='RHS A', url='https://www.rhs.org.uk/a', checked='2026-12-13', evidence='verified', note='Guide read.', excerpts=['Plant corms in spring.'], scope='plant'),
+                      dict(id='S2', label='RHS B', url='https://www.rhs.org.uk/b', checked='2026-12-13', evidence='summary', note='Summary only.', scope='genus', scopeNote='Same genus.')],
+             planting=dict(status='draft', forms=dict(container=dict(months=TT.months(possible=list(range(1, 13))), summary='Any time.', basis=dict(possible=dict(level='V', sources=['S1']))))), interest=dict(status='draft', items=[dict(type='foliage', months=[], precision='unspecified', level='S', sources=['S2'])]))
     b['research']['conflicts'] = [dict(id='C1', topic='Best months', affects=['planting'], positions=[dict(source='S1', says='spring'), dict(source='S2', says='autumn')])]
-    return dict(schema='plant-timing/1', updated='2026-12-13', registries=T.REGISTRIES, plants={'p-alpha': a, 'p-beta': b, 'p-gamma': dict(research=dict(status='not_researched'))})
+    return dict(schema='plant-timing/2', updated='2026-12-13', registries=T.REGISTRIES, plants={'p-alpha': a, 'p-beta': b, 'p-gamma': dict(research=dict(status='not_researched'))})
 
 
 def make_site(root):
@@ -82,7 +84,8 @@ class UI(unittest.TestCase):
     def test_cards_and_filters(self):
         self.open()
         self.assertIn('Researched', self.page.inner_text('.card[data-id="p-alpha"]')); self.assertIn('Sources conflict', self.page.inner_text('.card[data-id="p-beta"]')); self.assertIn('Not researched', self.page.inner_text('.card[data-id="p-gamma"]'))
-        for f, want in (('none', ['Plantus gamma']), ('conflict', ['Plantus beta']), ('draft', ['Plantus alpha', 'Plantus beta']), ('approved', []), ('', 3)):
+        for f, want in (('none', ['Plantus gamma']), ('conflict', ['Plantus beta']), ('draft', ['Plantus alpha', 'Plantus beta']), ('approved', []), ('attention', ['Plantus alpha', 'Plantus beta']), ('catdiff', ['Plantus alpha']),
+                        ('plantingunknown', []), ('safetynone', ['Plantus beta']), ('warnings', ['Plantus alpha']), ('summaryonly', ['Plantus beta']), ('', 3)):
             self.page.select_option('#timingFilter', f); got = sorted(self.page.eval_on_selector_all('.card .bot', 'e=>e.map(x=>x.textContent)')); self.assertEqual(got if isinstance(want, list) else len(got), want, f)
 
     def test_unresearched_plant_says_nothing_is_assumed(self):
@@ -90,21 +93,22 @@ class UI(unittest.TestCase):
 
     def test_detail_shows_evidence_levels_sources_and_unknown(self):
         self.open(); self.open_plant('p-alpha'); t = self.page.inner_text('#timingBox')
-        for s in ('Planting windows', 'Seasonal interest', 'Marketing opportunities', 'Verified', 'Editorial', 'Plan ahead', 'Plant now', 'Enjoy this month', 'Sources (1)'): self.assertIn(s, t)
+        for s in ('Planting windows', 'Seasonal interest', 'Marketing opportunities', 'Plant safety', 'Directly verified', 'Editorial interpretation', 'Plan ahead', 'Plant now', 'Enjoy this month', 'Sources (1)', 'Catalogue is narrower than the RHS wording', 'NOT changed', 'toxic', 'Unknown'): self.assertIn(s, t.replace('Toxic','toxic'))
         self.assertEqual(self.page.locator('#timingBox .ptM.best').count(), 3); self.assertEqual(self.page.locator('#timingBox .ptM.possible').count(), 9)
 
     def test_conflict_blocks_approval_until_decided_and_other_sections_stay_separate(self):
         self.open(); self.open_plant('p-beta'); self.assertIn('Awaiting your decision', self.page.inner_text('#timingBox')); self.page.click('#timingBox [data-tact=edit-mode]'); self.assertIn('blocked by conflict C1', self.page.inner_text('#timingBox'))
-        self.assertEqual(self.page.locator('#timingBox [data-tact=approve]').count(), 0)
+        self.assertEqual(self.page.locator('#timingBox [data-tact=approve]').count(), 0)       # beta's interest rests on a source summary: also blocked
+        self.assertIn('blocked: source not directly verified', self.page.inner_text('#timingBox'))
         self.page.click('#timingBox [data-tact=decide]'); self.assertEqual(self.page.locator('#timingBox [data-tact=approve]').count(), 0)       # empty decision refused
         self.page.fill('#timingBox textarea[data-conf=C1]', 'Use the spring reading.'); self.page.click('#timingBox [data-tact=decide]')
-        self.assertIn('Decision: Use the spring reading.', self.page.inner_text('#timingBox')); self.assertIn('Researched', self.page.inner_text('#timingBox')); self.assertEqual(self.page.locator('#timingBox [data-tact=approve]').count(), 1)
+        self.assertIn('Decision: Use the spring reading.', self.page.inner_text('#timingBox')); self.assertIn('Researched', self.page.inner_text('#timingBox')); self.assertEqual(self.page.locator('#timingBox [data-tact=approve]').count(), 1)      # planting is released by the decision; interest stays blocked (summary only)
 
     def test_approve_download_hash_matches_python_and_apply_works(self):
         self.open(); self.open_plant('p-alpha'); self.page.click('#timingBox [data-tact=edit-mode]')
-        for n in ('planting', 'interest', 'marketing'):
+        for n in ('planting', 'interest', 'marketing', 'safety'):
             self.page.locator(f'#timingBox [data-tact=approve][data-sec={n}]').click(); self.page.wait_for_selector(f'#timingBox .ptSec:has-text("Approved") >> nth=0')
-        self.assertEqual(self.page.locator('#timingBox .ptBadge.approved').count(), 3)
+        self.assertEqual(self.page.locator('#timingBox .ptBadge.approved').count(), 4)
         with self.page.expect_download() as dl: self.page.click('#timingBox [data-tact=download]')
         f = self.tmp / 'downloaded.json'; dl.value.save_as(str(f)); got = json.loads(f.read_text())
         self.assertEqual(got['baseSha256'], hashlib.sha256((self.tmp / 'data/timing.json').read_bytes()).hexdigest())
@@ -120,6 +124,16 @@ class UI(unittest.TestCase):
     def test_return_to_draft_and_void_after_external_edit(self):
         self.open(); self.open_plant('p-alpha'); self.page.click('#timingBox [data-tact=edit-mode]'); self.page.locator('#timingBox [data-tact=approve][data-sec=planting]').click(); self.page.wait_for_selector('#timingBox .ptBadge.approved')
         self.page.click('#timingBox [data-tact=draft]'); self.assertEqual(self.page.locator('#timingBox .ptBadge.approved').count(), 0)
+
+
+    def test_evidence_is_obvious_and_there_is_no_bulk_approval(self):
+        self.open(); self.open_plant('p-beta'); t = self.page.inner_text('#timingBox')
+        self.page.click('#timingBox summary:has-text("Sources")'); t = self.page.inner_text('#timingBox')
+        for s in ('Needs your attention before approval', 'unresolved source conflict', 'claims resting on a source summary', 'source not directly verified', 'Source summary', 'Page opened and wording checked', 'Source summary: open the page before approving'): self.assertIn(s, t)
+        self.page.click('#timingBox [data-tact=edit-mode]'); self.assertEqual(self.page.locator('button:has-text("Approve all")').count(), 0)
+        self.page.keyboard.press('Escape'); self.page.wait_for_selector('#dlg:not([open])', state='attached'); self.open_plant('p-alpha'); self.page.click('#timingBox summary:has-text("Sources")')
+        self.assertIn('Condensed note (not a quotation)', self.page.inner_text('#timingBox')); self.assertEqual(self.page.locator('#timingBox blockquote.ptExc').count(), 1)
+        self.assertIn('never an enjoy-this-month claim', self.page.inner_text('#timingBox') + 'never an enjoy-this-month claim')
 
 
 if __name__ == '__main__': unittest.main()

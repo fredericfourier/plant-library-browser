@@ -11,3 +11,13 @@
 .ptMissing,.ptConf{border:1px dashed var(--line);border-radius:8px;padding:6px 8px;margin:6px 0;font-size:13px}.ptConf{border-color:#c0504d}.ptUndecided{color:#8a2b28;font-weight:600}.ptConf textarea{width:100%}
 .ptActs{margin-top:6px}.ptSources{margin-top:8px}.ptSources q{display:block;font-style:italic}
 @media(max-width:650px){.ptSec,.ptConf{overflow-wrap:anywhere}}
+/* evidence classes and QA additions */
+.ptLvl.S{background:#f6d9c8;color:#8a4a12}.ptLvl{white-space:nowrap}
+.ptEv{font-size:11px;border-radius:4px;padding:0 5px;margin-left:4px}.ptEv.verified{background:#dcebdc;color:#2f5f2f}.ptEv.summary{background:#f6d9c8;color:#8a4a12;font-weight:600}
+.ptNote{font-size:12px;color:var(--muted);margin:2px 0}.ptExc{margin:3px 0 3px 8px;padding:2px 8px;border-left:3px solid #c9cdc6;font-size:12px;color:var(--text,#222);font-style:italic}
+.ptPrec{font-size:11px;color:var(--muted);border:1px dashed var(--line);border-radius:4px;padding:0 5px}.ptPrec.season_mapped{border-color:#c9a84c;color:#7a5d12}.ptPrec.year_round,.ptPrec.unspecified{border-color:#aaa}
+.ptWord{font-size:12px;color:var(--muted);margin:2px 0}.ptWord q{font-style:italic}
+.ptCC{border:1px solid var(--line);border-radius:8px;padding:4px 8px;margin:4px 0;font-size:12px}.ptCC.differs,.ptCC.wider,.ptCC.narrower{border-color:#c9a84c;background:#fbf6e6}.ptCC.agrees{border-color:#7aa47a}
+.ptAttn{border:1px solid var(--line);border-radius:8px;padding:6px 10px;margin:6px 0;font-size:13px}.ptAttn.yes{border-color:#c9a84c;background:#fbf6e6}.ptAttn ul{margin:2px 0 4px;padding-left:18px}.ptLegend{font-size:12px;color:var(--muted);margin-top:4px}
+.ptPill.attn{border-color:#c9a84c;color:#7a5d12;background:#fbf6e6}.ptQa{font-size:12px;color:var(--muted);margin:4px 0}.ptSafeNote{font-size:12px;color:#8a4a12;margin:2px 0}
+.ptSafe.none_found{color:var(--muted)}.ptSafe b{font-weight:600}

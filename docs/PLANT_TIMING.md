@@ -1,4 +1,4 @@
-# Plant timing data for Marketing Studio (`data/timing.json`, schema `plant-timing/1`)
+# Plant timing data for Marketing Studio (`data/timing.json`, schema `plant-timing/2`)
 
 Audience: maintainers and coding agents. Purpose: individually researched, sourced facts about **when each plant can be planted** and **when it offers seasonal interest**, so Marketing Studio can later
 produce honest "Plant now", "Plan ahead" and "Enjoy this month" content. Nothing here is read by the engine, the planting package, the PDFs or the result page. `plants.json` and `care.json` are not changed.
@@ -46,6 +46,16 @@ python3 tools/timing_tool.py apply ~/Downloads/timing.json
 ```
 Public visibility: `data/timing.json` is a public file like `data/care.json`; the browser shows timing only in the editorial view. This is not access control.
 
+## Schema v2 (evidence and quality pass, 2026-12-13)
+- **Sources** now have `evidence`: `verified` (the page was fetched and every `excerpts[]` line is verbatim in it; `python3 tools/timing_sources.py verify` re-checks all of them against the cached pages) or `summary` (not opened; blocks approval). `note` is a condensed paraphrase and is never a quotation; the old `quote` field is gone. `facts` hold values extracted by the tool (foliage, hardiness, flowering wording).
+- **Claim levels:** `V` stated by a verified source; `S` rests on a source summary (cannot be approved); `E` editorial interpretation with a note (for example seasons to months, the half-month rule, combining a genus guide with the perennials guide).
+- **Interest precision** per item: `catalogue_months`, `source_months`, `season_mapped` (level E, keeps `sourceWording`), `year_round` (all 12 months) or `unspecified` (no months). Only the first three can feed an Enjoy-this-month claim. Scent and "known but no months" never do.
+- **`catalogueCheck`** on a flowering item compares the catalogue months with the RHS wording (`agrees|narrower|wider|differs|not_comparable`) and records a `proposedMonths` for review. The catalogue is never overwritten, and enjoy months are limited to months both agree on.
+- **`safety` section** (fourth, independently approved): `toxic_if_eaten`, `toxic_to_pets`, `skin_eye_irritant`, `skin_allergen`, `other_warning`, or `none_found` (must be the only item, needs a verified source and the words "not evidence of safety"). A missing section means not assessed. `safety_flags()` returns approved kinds only. Nothing here generates copy.
+- **Weak data cannot be approved or used:** a section with an `S` claim or a non-verified source cannot be approved, and `eligibility()` ignores an approval that is weak. Unresolved conflicts, drafts, unknown and `possible` months yield no recommendation.
+- **`research.qa`** lists what the 2026-12-13 pass changed for that plant. The editorial view shows a "needs your attention" list (conflicts, summaries, catalogue differences, unknown planting) and has filters for each.
+- `python3 tools/timing_sources.py fetch|verify` fetches and checks the pages; `tools/timing_review.py` prints discrepancies and changes nothing.
+
 ## Research conventions used for the first 108 draft records (editorial, for owner review)
 These were applied while researching each plant individually. They are listed so the owner can accept or change them; none is a horticultural fact.
 1. **No generic inheritance.** A group source (for example the RHS perennials planting guide) is cited as `scope: group` with a `scopeNote`, and was only used after checking the individual plant's own RHS profile for a restriction. Where the plant is an evergreen groundcover or evergreen sub-shrub (heuchera, epimedium, bergenia, dianthus, iberis, phlox subulata, stachys, euphorbia wulfenii, campanula persicifolia alba), a biennial or short-lived plant (foxgloves, hollyhock, rose campion, mallow), a plant with no cultivation text, or a plant a source does not cover, **planting is left unknown** and the record is `partial`.
@@ -54,6 +64,6 @@ These were applied while researching each plant individually. They are listed so
 4. **Possible months for container plants:** the perennials guide says container-grown perennials can go in at any time if the ground is not frozen or waterlogged, so other months are `possible`, never `best`. December to February are left unknown where the source does not address them (grasses, ferns, yew).
 5. **Grasses:** the RHS grass guide names stipa, deschampsia, festuca and helictotrichon (autumn best) and miscanthus, panicum and pennisetum (late spring best). Genera it does not name (molinia, sesleria, hakonechloa, carex, briza) get no `best` month. Calamagrostis uses its own genus guide (autumn, while the ground is warm).
 6. **Roses** use the RHS rose planting page (bare-root: late autumn at leaf fall and late winter to early spring; container: all year if neither frozen nor very dry). No month is `best` for containers.
-7. **Evidence limits:** the page reader used for research returns summaries, not verbatim pages. `quote` fields are therefore condensed wording noted from the page; entries whose reader output was explicitly a paraphrase say so inside the quote. The owner should open the source URL before approving any section.
+7. **Evidence limits (superseded by schema v2):** in the first pass the page reader used for research returns summaries, not verbatim pages. `quote` fields are therefore condensed wording noted from the page; entries whose reader output was explicitly a paraphrase say so inside the quote. The owner should open the source URL before approving any section.
 8. **Catalogue flowering months are kept** where they differ from RHS wording (RHS gives seasons, not months) and the difference is listed in the plant's `missing` notes; they are not a source conflict.
-9. **Safety:** toxicity and irritant warnings (yew, foxgloves, delphinium, lupins, hellebores, euphorbias) are recorded in `missing` as notes for copywriters. The data model has no safety section yet; this is a candidate for Slice 2.
+9. **Safety (superseded by the v2 `safety` section):** toxicity and irritant warnings (yew, foxgloves, delphinium, lupins, hellebores, euphorbias) are recorded in `missing` as notes for copywriters. The data model has no safety section yet; this is a candidate for Slice 2.

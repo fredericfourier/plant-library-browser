@@ -22,12 +22,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TIMING = ROOT / 'data/timing.json'
 PLANTS = ROOT / 'data/plants.json'
-SCHEMA = 'plant-timing/1'
+SCHEMA = 'plant-timing/2'
 STATES = ('best', 'possible', 'unsuitable', 'unknown')
 KNOWN = ('best', 'possible', 'unsuitable')
-SECTIONS = ('planting', 'interest', 'marketing')
+SECTIONS = ('planting', 'interest', 'marketing', 'safety')
 RESEARCH = ('not_researched', 'researched', 'partial', 'unknown', 'conflict')
-LEVELS = ('V', 'E')
+LEVELS = ('V', 'S', 'E')   # V = stated by a source whose page was retrieved and held verbatim; S = rests on a source summary only; E = editorial interpretation
+EVIDENCE = ('verified', 'summary')
+PRECISION = ('catalogue_months', 'source_months', 'season_mapped', 'year_round', 'unspecified')
+ENJOY_PRECISION = ('catalogue_months', 'source_months', 'season_mapped')   # year-round and month-less interest never creates an 'enjoy this month' opportunity
+CAT_VERDICTS = ('agrees', 'narrower', 'wider', 'differs', 'not_comparable')
 SCOPES = ('plant', 'genus', 'group', 'catalogue')
 INTENTS = ('plan_ahead', 'plant_now', 'enjoy')
 STATUSES = ('draft', 'approved')
@@ -42,8 +46,11 @@ REGISTRIES = dict(
     conditions={'frozen_ground': 'Frozen ground', 'waterlogged_soil': 'Waterlogged soil', 'drought': 'Drought or dry soil', 'hot_dry_weather': 'Hot or dry weather', 'heavy_wet_soil': 'Heavy or wet soil',
                 'winter_wet': 'Winter wet', 'cold_wind': 'Cold or exposed position', 'frost_tender': 'Frost tender', 'other': 'Other'},
     interest={'flowering': 'Flowers', 'foliage': 'Foliage', 'evergreen_structure': 'Evergreen structure', 'autumn_colour': 'Autumn colour', 'fruit_berries': 'Fruit or berries',
-              'seedheads': 'Seedheads', 'winter_structure': 'Winter structure', 'stems': 'Coloured or architectural stems', 'scent': 'Scent'})
-SECTION_KEYS = dict(planting={'status', 'forms', 'conditions', 'approvedHash', 'approvedOn'}, interest={'status', 'items', 'approvedHash', 'approvedOn'}, marketing={'status', 'opportunities', 'approvedHash', 'approvedOn'})
+              'seedheads': 'Seedheads', 'winter_structure': 'Winter structure', 'stems': 'Coloured or architectural stems', 'scent': 'Scent'},
+    safety={'toxic_if_eaten': 'Toxic or harmful if eaten', 'toxic_to_pets': 'Toxic or harmful to pets', 'skin_eye_irritant': 'Skin or eye irritant', 'skin_allergen': 'Skin allergen',
+            'other_warning': 'Other handling or contact warning', 'none_found': 'No specific concern found in the reviewed sources (not a statement that the plant is safe)'})
+SECTION_KEYS = dict(planting={'status', 'forms', 'conditions', 'approvedHash', 'approvedOn'}, interest={'status', 'items', 'approvedHash', 'approvedOn'}, marketing={'status', 'opportunities', 'approvedHash', 'approvedOn'},
+                    safety={'status', 'items', 'approvedHash', 'approvedOn'})
 
 
 def nfc(s): return unicodedata.normalize('NFC', s or '').strip()
@@ -72,7 +79,7 @@ def months_of(a, b):
 
 def _cited(rec, ids):
     by = {s['id']: s for s in rec.get('sources') or []}
-    return [{k: by[i].get(k, '') for k in ('id', 'label', 'url', 'quote', 'scope', 'scopeNote')} for i in sorted(set(ids)) if i in by]
+    return [{k: by[i].get(k, '') for k in ('id', 'label', 'url', 'evidence', 'note', 'excerpts', 'facts', 'scope', 'scopeNote')} for i in sorted(set(ids)) if i in by]
 
 
 def _ids_in(o):
@@ -93,7 +100,7 @@ def _content(rec, name):
 
 
 def section_hash(rec, name):
-    """SHA-256 of everything Marketing Studio could rely on for one section: its content and the cited source records (id, label, url, quote, scope, scopeNote).
+    """SHA-256 of everything Marketing Studio could rely on for one section: its content and the cited source records (id, label, url, evidence, note, excerpts, facts, scope, scopeNote).
     Dates checked, research notes, flags and status are not hashed. The marketing hash also covers the planting and interest content it is derived from.
     care/timing.js builds the identical string."""
     c = _content(rec, name)
@@ -101,9 +108,24 @@ def section_hash(rec, name):
     return hashlib.sha256((name + '\n' + canon_json(c)).encode('utf-8')).hexdigest()
 
 
+def weak(rec, name):
+    """Reasons a section cannot be approved yet because its evidence is not directly verified: a claim that rests on a source summary (level S), or a cited source
+    that has not been opened. The marketing section is only as strong as the planting and interest sections it is derived from."""
+    out = []
+    for sec in ((name,) if name != 'marketing' else ('marketing', 'planting', 'interest')):
+        body = {k: v for k, v in (rec.get(sec) or {}).items() if k not in ('status', 'approvedHash', 'approvedOn')}
+        lv = []
+        for f in (body.get('forms') or {}).values(): lv += [b.get('level') for b in (f.get('basis') or {}).values()]
+        lv += [c.get('level') for c in body.get('conditions') or []] + [i.get('level') for i in body.get('items') or []]
+        if 'S' in lv: out.append(f'{sec} has claims resting on a source summary')
+        by = {s['id']: s for s in rec.get('sources') or []}
+        if any(by.get(i, {}).get('evidence') != 'verified' for i in _ids_in(body)): out.append(f'{sec} cites a source whose page has not been directly verified')
+    return sorted(set(out))
+
+
 def valid_approval(rec, name):
     s = rec.get(name) or {}
-    return s.get('status') == 'approved' and s.get('approvedHash') == section_hash(rec, name) and not blocked(rec, name)
+    return s.get('status') == 'approved' and s.get('approvedHash') == section_hash(rec, name) and not blocked(rec, name) and not weak(rec, name)
 
 
 def blocked(rec, name):
@@ -117,7 +139,7 @@ def window_months(form, state):
 def known_content(rec, name):
     s = rec.get(name) or {}
     if name == 'planting': return any(any(v in KNOWN for v in f['months'].values()) for f in (s.get('forms') or {}).values())
-    if name == 'interest': return bool(s.get('items'))
+    if name in ('interest', 'safety'): return bool(s.get('items'))
     return bool(s.get('opportunities'))
 
 
@@ -125,32 +147,38 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
     """Error strings for one plant's record."""
     e, w = [], f'plants.{pid}'
     if not isinstance(rec, dict): return [f'{w}: not an object']
-    extra = set(rec) - {'research', 'sources', 'planting', 'interest', 'marketing'}
+    extra = set(rec) - {'research', 'sources', 'planting', 'interest', 'marketing', 'safety'}
     if extra: e.append(f'{w}: unknown field(s) {sorted(extra)} (no inheritance, defaults or group fields are allowed)')
     r = rec.get('research')
     if not isinstance(r, dict): return e + [f'{w}: research is required']
-    if set(r) - {'status', 'checkedOn', 'summary', 'missing', 'conflicts'}: e.append(f'{w}.research: unknown field(s)')
+    if set(r) - {'status', 'checkedOn', 'summary', 'missing', 'conflicts', 'qa'}: e.append(f'{w}.research: unknown field(s)')
     rs = r.get('status')
     if rs not in RESEARCH: e.append(f'{w}.research.status must be one of {RESEARCH}')
     if rs != 'not_researched':
         if not DATE.match(str(r.get('checkedOn') or '')): e.append(f'{w}.research.checkedOn (YYYY-MM-DD) is required once researched')
         if not nfc(r.get('summary')): e.append(f'{w}.research.summary is required once researched')
+    if not isinstance(r.get('qa', []), list) or not all(isinstance(x, str) for x in r.get('qa', [])): e.append(f'{w}.research.qa must be a list of strings')
     if not isinstance(r.get('missing', []), list) or not all(isinstance(x, str) for x in r.get('missing', [])): e.append(f'{w}.research.missing must be a list of strings')
     conflicts = r.get('conflicts', [])
     srcs = rec.get('sources', [])
     if not isinstance(srcs, list): return e + [f'{w}.sources must be a list']
-    ids = set()
+    ids = set(); ev = {}
     for n, s in enumerate(srcs):
         sw = f'{w}.sources[{n}]'
         if not isinstance(s, dict): e.append(f'{sw}: not an object'); continue
-        if set(s) - {'id', 'label', 'url', 'checked', 'quote', 'scope', 'scopeNote'}: e.append(f'{sw}: unknown field(s)')
+        if set(s) - {'id', 'label', 'url', 'checked', 'evidence', 'note', 'excerpts', 'facts', 'scope', 'scopeNote'}: e.append(f'{sw}: unknown field(s)')
         if not SID.match(str(s.get('id'))): e.append(f'{sw}: id must look like S1')
         elif s['id'] in ids: e.append(f'{sw}: duplicate source id {s["id"]}')
-        else: ids.add(s['id'])
+        else: ids.add(s['id']); ev[s['id']] = s.get('evidence')
         if not nfc(s.get('label')): e.append(f'{sw}: label is required')
         if not URL.match(str(s.get('url') or '')): e.append(f'{sw}: url must be an https link')
         if not DATE.match(str(s.get('checked') or '')): e.append(f'{sw}: checked (YYYY-MM-DD) is required')
-        if not nfc(s.get('quote')): e.append(f'{sw}: quote (the relevant source wording) is required')
+        if not nfc(s.get('note')): e.append(f'{sw}: note (a condensed description of what the source says; NOT a quotation) is required')
+        ex = s.get('excerpts', [])
+        if not isinstance(ex, list) or not all(isinstance(x, str) and nfc(x) for x in ex): e.append(f'{sw}: excerpts must be a list of non-empty strings (verbatim source wording)')
+        if s.get('evidence') not in EVIDENCE: e.append(f'{sw}: evidence must be one of {EVIDENCE}')
+        elif s['evidence'] == 'verified' and not (isinstance(ex, list) and ex): e.append(f'{sw}: a verified source needs at least one verbatim excerpt (tools/timing_sources.py verify checks them against the page)')
+        if 'facts' in s and not isinstance(s['facts'], dict): e.append(f'{sw}: facts must be an object')
         if s.get('scope') not in SCOPES: e.append(f'{sw}: scope must be one of {SCOPES}')
         if s.get('scope') in ('genus', 'group') and not nfc(s.get('scopeNote')): e.append(f'{sw}: a genus or group source needs scopeNote saying why it applies to THIS plant')
     if rs == 'not_researched' and (srcs or any(rec.get(k) for k in SECTIONS)): e.append(f'{w}: a not_researched record must be empty')
@@ -170,11 +198,13 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
     if rs == 'conflict' and not unresolved: e.append(f'{w}.research.status is "conflict" but no conflict is unresolved')
 
     def refs(lst, where, level, note, kind):
-        if level not in LEVELS: e.append(f'{where}: level must be V or E'); return
+        if level not in LEVELS: e.append(f'{where}: level must be one of {LEVELS}'); return
         if not isinstance(lst, list) or not all(isinstance(x, str) for x in lst): e.append(f'{where}: sources must be a list of source ids'); return
         for x in lst:
             if x not in ids: e.append(f'{where}: unknown source id {x}')
-        if level == 'V' and not lst: e.append(f'{where}: a verified (V) {kind} must cite at least one source')
+        if level in ('V', 'S') and not lst: e.append(f'{where}: a V or S {kind} must cite at least one source')
+        if level == 'V' and any(ev.get(x) != 'verified' for x in lst if x in ids): e.append(f'{where}: level V needs every cited source to be verified; use S for a source summary')
+        if level == 'S' and lst and all(ev.get(x) == 'verified' for x in lst if x in ids): e.append(f'{where}: every cited source is verified; use V (stated by the source) or E (your interpretation)')
         if level == 'E' and not nfc(note): e.append(f'{where}: an editorial (E) {kind} needs a note explaining the interpretation')
 
     pl = rec.get('planting')
@@ -214,14 +244,35 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
             if not isinstance(items, list) or not items: e.append(f'{w}.interest.items must not be empty (no interest recorded = leave the section out)')
             for n, x in enumerate(items if isinstance(items, list) else []):
                 xw = f'{w}.interest.items[{n}]'
-                if not isinstance(x, dict) or set(x) - {'type', 'months', 'level', 'sources', 'note', 'fromCatalogue'}: e.append(f'{xw}: bad shape'); continue
+                if not isinstance(x, dict) or set(x) - {'type', 'months', 'precision', 'sourceWording', 'level', 'sources', 'note', 'fromCatalogue', 'catalogueCheck'}: e.append(f'{xw}: bad shape'); continue
                 if x.get('type') not in reg['interest']: e.append(f'{xw}: type not in the interest registry')
-                ms = x.get('months')
-                if not isinstance(ms, list) or not ms or any(type(v) is not int or not 1 <= v <= 12 for v in ms) or len(set(ms)) != len(ms): e.append(f'{xw}: months must be a non-empty list of distinct integers 1-12')
+                ms = x.get('months'); pr = x.get('precision')
+                if pr not in PRECISION: e.append(f'{xw}: precision must be one of {PRECISION} (how exactly the months are known)')
+                if not isinstance(ms, list) or any(type(v) is not int or not 1 <= v <= 12 for v in ms) or len(set(ms)) != len(ms): e.append(f'{xw}: months must be a list of distinct integers 1-12')
+                elif not ms and pr != 'unspecified': e.append(f'{xw}: months may only be empty when precision is "unspecified" (interest is known but its months are not)')
+                elif ms and pr == 'unspecified': e.append(f'{xw}: precision "unspecified" means no months are recorded')
+                elif pr == 'year_round' and sorted(ms) != list(range(1, 13)): e.append(f'{xw}: year_round must list all twelve months')
+                if pr in ('source_months', 'season_mapped') and not nfc(x.get('sourceWording')): e.append(f'{xw}: sourceWording (the source wording the months come from) is required for {pr}')
+                if pr == 'season_mapped' and x.get('level') != 'E': e.append(f'{xw}: converting a season into months is editorial: level must be E')
                 if x.get('fromCatalogue'):
                     if x.get('type') != 'flowering' or not cat or sorted(ms or []) != sorted(cat): e.append(f'{xw}: fromCatalogue is only for flowering and must equal the catalogue floweringStart/End ({cat})')
                     if x.get('level') != 'V': e.append(f'{xw}: a catalogue flowering range is level V')
-                else: refs(x.get('sources', []), xw, x.get('level'), x.get('note'), 'interest item')
+                    if pr != 'catalogue_months': e.append(f'{xw}: a catalogue flowering range has precision catalogue_months')
+                else:
+                    refs(x.get('sources', []), xw, x.get('level'), x.get('note'), 'interest item')
+                    if pr == 'catalogue_months': e.append(f'{xw}: precision catalogue_months is only for fromCatalogue items')
+                cc = x.get('catalogueCheck')
+                if cc is not None:
+                    if not x.get('fromCatalogue') or not isinstance(cc, dict) or set(cc) - {'verdict', 'pageWording', 'pageMonths', 'proposedMonths', 'note', 'sources'}: e.append(f'{xw}.catalogueCheck: only on the catalogue flowering item; keys verdict, pageWording, pageMonths, proposedMonths, note, sources')
+                    else:
+                        if cc.get('verdict') not in CAT_VERDICTS: e.append(f'{xw}.catalogueCheck.verdict must be one of {CAT_VERDICTS}')
+                        if cc.get('verdict') != 'not_comparable' and not nfc(cc.get('pageWording')): e.append(f'{xw}.catalogueCheck.pageWording (the source wording compared) is required')
+                        if not nfc(cc.get('note')): e.append(f'{xw}.catalogueCheck.note is required')
+                        for k in ('pageMonths', 'proposedMonths'):
+                            v = cc.get(k, [])
+                            if not isinstance(v, list) or any(type(m) is not int or not 1 <= m <= 12 for m in v): e.append(f'{xw}.catalogueCheck.{k} must be a list of months')
+                        for sid in cc.get('sources', []):
+                            if sid not in ids: e.append(f'{xw}.catalogueCheck: unknown source id {sid}')
     mk = rec.get('marketing')
     if mk is not None:
         if not isinstance(mk, dict) or set(mk) - SECTION_KEYS['marketing']: e.append(f'{w}.marketing: not an object or unknown field(s)')
@@ -231,7 +282,7 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
             best = set(); known_forms = (pl or {}).get('forms') or {} if isinstance(pl, dict) else {}
             for f in known_forms.values():
                 if isinstance(f, dict) and isinstance(f.get('months'), dict): best |= {int(k) for k, v in f['months'].items() if v == 'best' and k in MONTH_KEYS}
-            enjoy = {m for x in ((it or {}).get('items') or []) if isinstance(x, dict) for m in (x.get('months') or []) if type(m) is int} if isinstance(it, dict) else set()
+            enjoy = {m for x in ((it or {}).get('items') or []) if isinstance(x, dict) and x.get('precision') in ENJOY_PRECISION for m in (x.get('months') or []) if type(m) is int} if isinstance(it, dict) else set()
             seen = set()
             for n, o in enumerate(ops if isinstance(ops, list) else []):
                 ow = f'{w}.marketing.opportunities[{n}]'
@@ -243,7 +294,25 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
                 if not nfc(o.get('note')): e.append(f'{ow}: note (editorial reasoning) is required')
                 if o['intent'] == 'plant_now' and not set(ms) <= best: e.append(f'{ow}: plant_now months must all be "best" planting months for some recorded form')
                 if o['intent'] == 'plan_ahead' and not all(any(1 <= (b - m) % 12 <= 4 for b in best) for m in ms): e.append(f'{ow}: plan_ahead months must each fall 1 to 4 months before a "best" planting month')
-                if o['intent'] == 'enjoy' and not set(ms) <= enjoy: e.append(f'{ow}: enjoy months must all fall inside recorded interest months')
+                if o['intent'] == 'enjoy' and not set(ms) <= enjoy: e.append(f'{ow}: enjoy months must all fall inside interest months whose precision is {ENJOY_PRECISION} (year-round or month-less interest does not create an opportunity)')
+    sf = rec.get('safety')
+    if sf is not None:
+        if not isinstance(sf, dict) or set(sf) - SECTION_KEYS['safety']: e.append(f'{w}.safety: not an object or unknown field(s)')
+        else:
+            items = sf.get('items') or []
+            if not isinstance(items, list) or not items: e.append(f'{w}.safety.items must not be empty (not assessed = leave the section out)')
+            kinds = [x.get('kind') for x in items if isinstance(x, dict)]
+            for n, x in enumerate(items if isinstance(items, list) else []):
+                xw = f'{w}.safety.items[{n}]'
+                if not isinstance(x, dict) or set(x) - {'kind', 'text', 'level', 'sources', 'note'}: e.append(f'{xw}: bad shape'); continue
+                if x.get('kind') not in reg['safety']: e.append(f'{xw}: kind not in the safety registry'); continue
+                if not nfc(x.get('text')): e.append(f'{xw}: text (what the source says) is required')
+                refs(x.get('sources', []), xw, x.get('level'), x.get('note'), 'safety item')
+                if x['kind'] == 'none_found':
+                    if len(items) != 1: e.append(f'{xw}: none_found must be the only safety item')
+                    if x.get('level') == 'E' or not x.get('sources'): e.append(f'{xw}: none_found must name the reviewed source(s); it records that nothing was found there, not that the plant is safe')
+                    if 'not evidence of safety' not in (x.get('note') or '').lower(): e.append(f'{xw}: none_found note must say that absence of a warning is not evidence of safety')
+            if len(set(kinds)) != len(kinds): e.append(f'{w}.safety: each kind may appear once')
     for name in SECTIONS:
         s = rec.get(name)
         if s is None: continue
@@ -256,6 +325,7 @@ def validate_record(pid, rec, plant, reg=REGISTRIES):
             elif s['approvedHash'] != section_hash(rec, name): e.append(f'{sw}: approvedHash does not match the content (edited after approval; return it to draft)')
             if not DATE.match(str(s.get('approvedOn') or '')): e.append(f'{sw}: approved section needs approvedOn (YYYY-MM-DD)')
             if blocked(rec, name): e.append(f'{sw}: approved while source conflict(s) {blocked(rec, name)} are unresolved')
+            if weak(rec, name): e.append(f'{sw}: cannot be approved: {weak(rec, name)}')
             if rs in ('not_researched',): e.append(f'{sw}: cannot be approved for a plant that has not been researched')
         elif 'approvedHash' in s or 'approvedOn' in s: e.append(f'{sw}: a draft must not carry approvedHash or approvedOn')
     return e
@@ -274,10 +344,17 @@ def validate(doc, plants):
     return errs
 
 
+def safety_flags(rec):
+    """Approved safety kinds for a plant, or [] when the section is missing, draft, void or only 'none_found'. [] means NOT ASSESSED OR NO WARNING RECORDED, never 'safe'.
+    Marketing Studio must not publish a safety claim from this automatically; it is preparation for reviewed copy."""
+    if not rec or not valid_approval(rec, 'safety'): return []
+    return [x['kind'] for x in rec['safety']['items'] if x['kind'] != 'none_found']
+
+
 def eligibility(rec, month, form=None):
     """What Marketing Studio may do with this plant in `month` (1-12). Reads APPROVED, hash-valid sections only; draft, void, conflicted or unknown data gives no
     recommendation. Returns dict(plant_now, plan_ahead, enjoy, conditions, forms, reasons). `conditions` must be checked by the caller (weather)."""
-    out = dict(plant_now=False, plan_ahead=False, enjoy=False, conditions=[], forms=[], reasons=[])
+    out = dict(plant_now=False, plan_ahead=False, enjoy=False, conditions=[], forms=[], reasons=[], safety=safety_flags(rec))
     if not rec or not valid_approval(rec, 'marketing'): out['reasons'].append('marketing section is not approved'); return out
     ops = {o['intent']: o for o in rec['marketing']['opportunities']}
     pl_ok, it_ok = valid_approval(rec, 'planting'), valid_approval(rec, 'interest')
@@ -289,7 +366,7 @@ def eligibility(rec, month, form=None):
         if 'plant_now' in ops and month in ops['plant_now']['months'] and now: out.update(plant_now=True, forms=sorted(now), conditions=[c['key'] for c in rec['planting'].get('conditions') or []])
         if 'plan_ahead' in ops and month in ops['plan_ahead']['months'] and ahead and not out['plant_now']: out['plan_ahead'] = True
     else: out['reasons'].append('planting is not approved: no plant now or plan ahead')
-    if it_ok and 'enjoy' in ops and month in ops['enjoy']['months'] and any(month in x['months'] for x in rec['interest']['items']): out['enjoy'] = True
+    if it_ok and 'enjoy' in ops and month in ops['enjoy']['months'] and any(month in x['months'] and x.get('precision') in ENJOY_PRECISION for x in rec['interest']['items']): out['enjoy'] = True
     elif not it_ok: out['reasons'].append('interest is not approved: no enjoy this month')
     return out
 
@@ -298,7 +375,7 @@ def eligibility(rec, month, form=None):
 def load_plants(): return {p['id']: p for p in json.loads(PLANTS.read_text(encoding='utf-8'))['plants']}
 def load(path=None): return json.loads(Path(path or TIMING).read_text(encoding='utf-8'))
 def file_sha(p): return hashlib.sha256(Path(p).read_bytes()).hexdigest()
-REC_ORDER = ('research', 'sources', 'planting', 'interest', 'marketing')
+REC_ORDER = ('research', 'sources', 'planting', 'interest', 'marketing', 'safety')
 
 
 def dump(doc):
@@ -318,6 +395,48 @@ def counts(doc, plants=None):
     return c
 
 
+def attention(rec):
+    """Reasons a record needs the owner's attention before any approval (used by `quality` and mirrored by the browser's 'Needs attention' filter)."""
+    r = rec['research']; out = []
+    if r['status'] == 'not_researched': return ['not researched']
+    if r['status'] == 'conflict': out.append('unresolved source conflict')
+    if not known_content(rec, 'planting'): out.append('planting unknown')
+    if not known_content(rec, 'safety'): out.append('safety not assessed')
+    lv = []
+    for sec in ('planting', 'interest', 'safety'):
+        sx = rec.get(sec) or {}
+        for f in (sx.get('forms') or {}).values(): lv += [b.get('level') for b in (f.get('basis') or {}).values()]
+        lv += [c.get('level') for c in sx.get('conditions') or []] + [i.get('level') for i in sx.get('items') or []]
+    if 'S' in lv: out.append('claims resting on a source summary')
+    if any(s.get('evidence') != 'verified' for s in rec.get('sources', [])): out.append('source not directly verified')
+    for i in (rec.get('interest') or {}).get('items', []):
+        cc = i.get('catalogueCheck')
+        if cc and cc.get('verdict') in ('narrower', 'wider', 'differs'): out.append('catalogue flowering months differ from the source'); break
+    if any(i.get('precision') == 'unspecified' for i in (rec.get('interest') or {}).get('items', [])): out.append('interest months not established')
+    return out
+
+
+def quality(doc):
+    """Evidence-quality measures over the whole file (the before/after table of the QA report)."""
+    recs = {k: v for k, v in doc['plants'].items() if v['research']['status'] != 'not_researched'}
+    srcs = [s for v in recs.values() for s in v.get('sources', [])]
+    lv = {'V': 0, 'S': 0, 'E': 0}; prec = {p: 0 for p in PRECISION}; ver = {}
+    for v in recs.values():
+        for sec in ('planting', 'interest', 'safety'):
+            sx = v.get(sec) or {}
+            for f in (sx.get('forms') or {}).values():
+                for b in (f.get('basis') or {}).values(): lv[b['level']] += 1
+            for c in sx.get('conditions') or []: lv[c['level']] += 1
+            for i in sx.get('items') or []:
+                lv[i['level']] += 1
+                if sec == 'interest': prec[i['precision']] += 1; ver[i.get('catalogueCheck', {}).get('verdict')] = ver.get(i.get('catalogueCheck', {}).get('verdict'), 0) + 1
+    return dict(plants=len(recs), sources=len(srcs), sources_verified=sum(1 for s in srcs if s.get('evidence') == 'verified'), sources_summary_only=sum(1 for s in srcs if s.get('evidence') != 'verified'),
+                claims_by_level=lv, interest_by_precision=prec, catalogue_flowering_checks={k: n for k, n in ver.items() if k},
+                planting_known=sum(1 for v in recs.values() if known_content(v, 'planting')), planting_best=sum(1 for v in recs.values() if any('best' in f['months'].values() for f in ((v.get('planting') or {}).get('forms') or {}).values())),
+                safety_assessed=sum(1 for v in recs.values() if known_content(v, 'safety')),
+                needs_attention=sum(1 for v in recs.values() if attention(v)))
+
+
 def cmd_check(a):
     doc = load(a.timing); errs = validate(doc, load_plants())
     missing = sorted(set(load_plants()) - set(doc['plants']))
@@ -326,7 +445,8 @@ def cmd_check(a):
     print('timing.json OK:', counts(doc, load_plants()))
 
 
-def cmd_status(a): print(json.dumps(counts(load(a.timing), load_plants()), indent=1))
+def cmd_status(a):
+    d = load(a.timing); print(json.dumps(counts(d, load_plants()), indent=1)); print(json.dumps(quality(d), indent=1))
 
 
 def cmd_init(a):
