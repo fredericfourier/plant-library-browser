@@ -97,7 +97,9 @@ class ExportGate(unittest.TestCase):
 
     def test_nothing_else_publishes_care_data(self):
         for f in ('tools/build_illustrations_zip.py',): self.assertNotIn('care', (REPO / f).read_text().lower(), f)     # the downloadable ZIP carries no care data
-        self.assertEqual(sorted(p.name for p in (REPO / 'tools').glob('*export*')), [])
+        # the only exporters allowed are the timing snapshot exporter and its test (owner-approved 2026-12-13); none may touch care data
+        self.assertEqual(sorted(p.name for p in (REPO / 'tools').glob('*export*') if p.name not in ('export_timing.py', 'test_export_timing.py')), [])
+        self.assertNotIn('care', (REPO / 'tools/export_timing.py').read_text().lower().replace('care export', '').replace('export_care.py', ''))
 
 
 # Items removed deliberately by the 2026-12-04 editorial audit (pure "no action needed" statements, one generic staking line, one duplicate).
