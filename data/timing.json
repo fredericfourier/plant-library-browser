@@ -2102,7 +2102,185 @@
   },
   "calamagrostis-karl-foerster": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Deciduous upright grass, bronze then brown plumes June to October (catalogue). RHS calamagrostis guide: plant in autumn while the ground is warm; seedheads left through autumn and winter.",
+    "missing": [
+     "Dec-Feb planting: not stated; unknown.",
+     "Cutting-back date differs: profile says early spring, guide says late Jan/Feb; not a planting conflict, recorded for copywriters.",
+     "Winter structure: the genus guide (not the plant profile) supports leaving seedheads; applied to this cultivar as an interpretation."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Calamagrostis × acutiflora 'Karl Foerster'",
+     "url": "https://www.rhs.org.uk/plants/72074/calamagrostis-x-acutiflora-karl-foerster/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous, green in spring, summer and autumn. Flowers bronze in summer, brown in autumn; no winter entries in the colour table. Cultivation: \"Easy to grow in most moist, humus-rich, well-drained fertile soils, but will tolerate all but the poorest soils\". Pruning: \"Cut back old stems to the ground in early spring before growth resumes\". Hardiness H6 (-20 to -15). No planting month stated.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow calamagrostis (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/calamagrostis/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"For best results, plant in autumn while the ground is still relatively warm\". \"They prefer soil that stays moist during summer.\" \"Calamagrostis thrive in full sun.\" \"Water newly planted calamagrostis as needed for at least the first year, especially in warm weather and dry spells\". Cut down \"at the end of winter (late Jan/Feb)\". Seedheads: \"leave them in place for as long as possible, through autumn and winter.\"",
+     "scope": "genus",
+     "scopeNote": "Genus guide for calamagrostis; this plant is a Calamagrostis."
+    },
+    {
+     "id": "S3",
+     "label": "RHS: How to grow ornamental grasses (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/grasses/ornamental/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"Autumn is the best time to plant grasses from cool climates, such as deschampsia, festuca, helictotrichon and stipa.\" \"Late spring is ideal for planting grasses from warm climates, such as miscanthus, panicum and pennisetum.\" \"Water newly planted grasses regularly for at least their first growing season, especially during hot weather.\" Most like \"an open, sunny position in light, moist but free-draining, moderately fertile soil.\" Planting method: the guide refers readers to its advice on planting perennials, \"such as grasses\".",
+     "scope": "group",
+     "scopeNote": "Calamagrostis is not named among the cool or warm genera, so this guide supports only the general grass advice (watering, soil)."
+    },
+    {
+     "id": "S4",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "The grass guide points to perennials planting advice \"such as grasses\"; used for months other than autumn as an interpretation."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "unknown",
+       "2": "unknown",
+       "3": "possible",
+       "4": "possible",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "best",
+       "10": "best",
+       "11": "possible",
+       "12": "unknown"
+      },
+      "summary": "Best in autumn; other months possible for container plants if the ground is not frozen or waterlogged. Winter months stay unknown.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: \"For best results, plant in autumn while the ground is still relatively warm\". Autumn mapped editorially to Sep-Nov; November recorded possible because the ground may no longer be warm."
+       },
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S4"
+        ],
+        "note": "Container-grown plants any time while the ground is not frozen or waterlogged (perennials guide, which the grass guide points to). Applying it to this grass is an interpretation; Dec-Feb unknown."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S4"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S4"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Water regularly through the first growing season, especially in hot weather.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "seedheads",
+      "months": [
+       10,
+       11,
+       12,
+       1,
+       2
+      ],
+      "level": "E",
+      "sources": [
+       "S2"
+      ],
+      "note": "Genus guide: leave seedheads in place \"through autumn and winter\" and cut down late Jan/Feb. Months mapped editorially (late autumn and winter, Oct-Feb)."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       9,
+       10
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       5,
+       6,
+       7,
+       8
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "Months of flowering, seedheads interest recorded in the interest section."
+     }
+    ]
    }
   },
   "campanula-lactiflora-prichards-variety": {
@@ -2117,7 +2295,171 @@
   },
   "carex-evergold": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Evergreen variegated sedge grown for year-round striped foliage; flowers brown and inconspicuous. RHS grass guide mentions carex only as an evergreen for winter containers and gives no timing.",
+    "missing": [
+     "Best planting month: not stated for carex; unknown. Dec-Feb unknown.",
+     "The grass guide notes carex can be used in winter container planting (V) but gives no planting month."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Carex oshimensis 'Evergold'",
+     "url": "https://www.rhs.org.uk/plants/45191/carex-oshimensis-evergold-v/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Evergreen; green, variegated, yellow in all four seasons (colour table). \"Flower spikes appear in the summer and are brown and inconspicuous.\" Cultivation: \"Easy to grow in most moist but well-drained fertile soils\". Pruning: \"In summer cut out any dead leaves\". Hardiness H7. No planting month stated (division in early summer is propagation advice).",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow ornamental grasses (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/grasses/ornamental/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"Autumn is the best time to plant grasses from cool climates, such as deschampsia, festuca, helictotrichon and stipa.\" \"Late spring is ideal for planting grasses from warm climates, such as miscanthus, panicum and pennisetum.\" \"Water newly planted grasses regularly for at least their first growing season, especially during hot weather.\" Most like \"an open, sunny position in light, moist but free-draining, moderately fertile soil.\" Planting method: the guide refers readers to its advice on planting perennials, \"such as grasses\".",
+     "scope": "group",
+     "scopeNote": "The grass guide has two timing groups (cool-climate, warm-climate); this genus is named in neither, so the guide gives no timing for it. The guide refers to the perennials advice for planting method only."
+    },
+    {
+     "id": "S3",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Container-grown plants any time while the ground is not frozen or waterlogged; applied to this grass as an interpretation."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "unknown",
+       "2": "unknown",
+       "3": "possible",
+       "4": "possible",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "possible",
+       "11": "possible",
+       "12": "unknown"
+      },
+      "summary": "No best month established; Mar-Nov possible for container plants if the ground is not frozen or waterlogged. December to February stay unknown.",
+      "basis": {
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S2",
+         "S3"
+        ],
+        "note": "No grass timing is stated for this genus. The perennials guide (S3) allows container-grown plants outside frost/waterlogging; applied here editorially. No month is recorded as best."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Water regularly through the first growing season, especially in hot weather.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "foliage",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS colour table: green, variegated, yellow foliage in all four seasons."
+     },
+     {
+      "type": "evergreen_structure",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS foliage: evergreen."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "Months of foliage, evergreen_structure interest recorded in the interest section."
+     }
+    ]
    }
   },
   "cenolophium-denudatum": {
@@ -2411,7 +2753,184 @@
   },
   "deschampsia-goldtau": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Compact evergreen grass with golden plumes June to September (catalogue). Cool-climate deschampsia: best planted in autumn per the RHS grass guide.",
+    "missing": [
+     "Dec-Feb planting: not stated; unknown.",
+     "Winter structure: colour table gives gold and brown winter foliage but no explicit statement."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Deschampsia cespitosa 'Goldtau'",
+     "url": "https://www.rhs.org.uk/plants/114437/deschampsia-cespitosa-goldtau/details/",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Evergreen (\"a compact, evergreen, mound-forming grass\"). Flowers in summer grey, silver, green or brown; in autumn gold (\"plumes turn to a warm golden colour as they mature\"). Winter foliage gold and brown in the colour table. Cultivation: \"Grows well in well-drained to moist but well-drained, humus-rich soils in full sun or partial shade\"; prefers acid conditions. Pruning: \"Cut back old stems to the ground in early spring before growth resumes.\" Hardiness H5 (-15 to -10). No planting month stated.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow ornamental grasses (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/grasses/ornamental/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"Autumn is the best time to plant grasses from cool climates, such as deschampsia, festuca, helictotrichon and stipa.\" \"Late spring is ideal for planting grasses from warm climates, such as miscanthus, panicum and pennisetum.\" \"Water newly planted grasses regularly for at least their first growing season, especially during hot weather.\" Most like \"an open, sunny position in light, moist but free-draining, moderately fertile soil.\" Planting method: the guide refers readers to its advice on planting perennials, \"such as grasses\".",
+     "scope": "group",
+     "scopeNote": "The guide names deschampsia among cool-climate grasses; this plant is a Deschampsia."
+    },
+    {
+     "id": "S3",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "The grass guide points to perennials planting advice \"such as grasses\"; used for months other than autumn as an interpretation."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "unknown",
+       "2": "unknown",
+       "3": "possible",
+       "4": "possible",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "best",
+       "10": "best",
+       "11": "possible",
+       "12": "unknown"
+      },
+      "summary": "Best in autumn; other months possible for container plants if the ground is not frozen or waterlogged. Winter months stay unknown.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: \"Autumn is the best time to plant grasses from cool climates, such as deschampsia, festuca, helictotrichon and stipa.\" Autumn mapped editorially to Sep-Nov; November recorded possible."
+       },
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S3"
+        ],
+        "note": "Container-grown plants any time while the ground is not frozen or waterlogged (perennials guide, which the grass guide points to). Applying it to this grass is an interpretation; Dec-Feb unknown."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Water regularly through the first growing season, especially in hot weather.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       6,
+       7,
+       8,
+       9
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "evergreen_structure",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS foliage: evergreen."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       9,
+       10
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       5,
+       6,
+       7,
+       8
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "Months of flowering, evergreen_structure interest recorded in the interest section."
+     }
+    ]
    }
   },
   "dianthus-mrs-sinkins": {
@@ -2421,7 +2940,53 @@
   },
   "digitalis-ferruginea": {
    "research": {
-    "status": "not_researched"
+    "status": "partial",
+    "checkedOn": "2026-12-13",
+    "summary": "Rusty foxglove, a vigorous biennial or short-lived perennial with yellow-brown spires June to August (catalogue; RHS summer); toxic if eaten. RHS gives no planting months and the plant may be short-lived, so planting stays unknown and the perennials guide is NOT applied.",
+    "missing": [
+     "Planting windows: not stated; unknown (perennials guide NOT applied: biennial or perennial, often treated as a biennial).",
+     "Safety: toxic if eaten, toxic to pets; marketing copy must carry a safety note.",
+     "No genus growing guide read."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Digitalis ferruginea",
+     "url": "https://www.rhs.org.uk/plants/41734/digitalis-ferruginea/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: semi-evergreen. \"A vigorous biennial or perennial forming a rosette of dark green lance-shaped leaves\"; \"A perennial but often treated as a biennial.\" \"tubular bell-shaped yellow-brown flowers 3.5cm in length in summer.\" Cultivation: \"Will grow in almost any soil or situation except very wet or very dry; ideal site is a humus-rich soil in partial shade.\" Pruning: cut back main spike as it fades. \"TOXIC if eaten. Wear gloves.\" Hardiness H6. No planting month stated (seed in late spring, division in early spring are propagation advice).",
+     "scope": "plant"
+    }
+   ],
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       6,
+       7,
+       8
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       6,
+       7,
+       8
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "digitalis-lutea": {
@@ -2545,7 +3110,157 @@
   },
   "dryopteris-filix-mas": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Deciduous male fern grown for green fronds spring to autumn. Planting follows the RHS fern guide (spring or autumn).",
+    "missing": [
+     "Months for spring and autumn are editorial mappings of the guide's seasons.",
+     "Summer and winter planting: not stated; unknown.",
+     "No flowers (fern); catalogue has no flowering months."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Dryopteris filix-mas",
+     "url": "https://www.rhs.org.uk/plants/114462/i-dryopteris-filix-mas-i/details/",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous (\"A robust deciduous fern\"); green in spring, summer and autumn, nothing in winter (colour table). Cultivation: \"Easy to grow in most cool, moist, lightly shaded sites and will grow in full sun if given plenty of moisture.\" Pruning: dead or damaged fronds may be removed. Hardiness H7. No planting month stated; toxicity not mentioned.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow ferns (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/ferns/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"Ferns are best planted in spring or autumn.\" Waterlogged soil or overcrowding can make ferns prone to rot. \"Water newly planted ferns regularly for at least their first year.\" Ferns like soil rich in organic matter. Some ferns die back in winter (deciduous); \"Many are evergreen.\"",
+     "scope": "group",
+     "scopeNote": "Group guide for ferns; applies to this plant because it is a fern (RHS profile type)."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "unknown",
+       "2": "unknown",
+       "3": "best",
+       "4": "best",
+       "5": "best",
+       "6": "unknown",
+       "7": "unknown",
+       "8": "unknown",
+       "9": "best",
+       "10": "best",
+       "11": "possible",
+       "12": "unknown"
+      },
+      "summary": "Best in spring and early autumn; other months are not stated and stay unknown.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: \"best planted in spring or autumn\" with no months given; spring mapped to Mar-May and autumn to Sep-Oct (editorial). November is recorded possible because it is late autumn."
+       },
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "Late autumn lies inside the \"autumn\" in S2 but is more exposed to cold and wet; recorded possible (editorial)."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "waterlogged_soil",
+      "text": "Waterlogged soil makes ferns prone to rot.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Water newly planted ferns regularly for at least the first year; dry conditions brown the fronds.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "foliage",
+      "months": [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "level": "E",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS colour table: green foliage spring, summer and autumn; mapped Mar-Nov (editorial)."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4,
+       5,
+       9,
+       10
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "note": "Months of foliage, evergreen_structure interest recorded in the interest section."
+     }
+    ]
    }
   },
   "echinacea-powwow-white": {
@@ -3526,7 +4241,173 @@
   },
   "euphorbia-fireglow": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Orange-red bracts May to July (catalogue; RHS early summer) with red autumn tints; sap is an irritant. Planting follows the RHS perennials guide.",
+    "missing": [
+     "Safety: sap irritant, harmful if eaten; marketing copy must carry a safety note.",
+     "Catalogue flowering May to July versus RHS early summer: catalogue kept.",
+     "No genus growing guide read."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Euphorbia griffithii 'Fireglow'",
+     "url": "https://www.rhs.org.uk/plants/89512/euphorbia-griffithii-fireglow/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous; autumn foliage green and red. \"showy orange-red flowers in early summer.\" Cultivation: \"Grow in moist, humus-rich soil in light dappled shade.\" \"may have the potential to become a nuisance on light soils if not managed well.\" Pruning: cut flowering shoots to ground level in late summer or autumn. \"IRRITANT to skin/eye; harmful if eaten. Wear gloves.\" Hardiness H7. No planting month stated (division early spring, cuttings spring or early summer are propagation advice).",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Hardy (H7) deciduous herbaceous euphorbia, spreading; the perennials guide is applied to container-grown plants."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "best",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "best",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Best Mar, Apr and Oct; other months possible if the ground is not frozen or waterlogged.",
+      "basis": {
+       "best": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "RHS months for spring and autumn planting; May and September are only partly covered so they are recorded as possible (about half-month rule)."
+       },
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "Container-grown perennials can be planted at other times \"as long as the ground isn't frozen or waterlogged\"."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Needs moist, humus-rich soil in dappled shade.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     },
+     {
+      "key": "other",
+      "text": "Can spread and become a nuisance on light soils (RHS).",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       5,
+       6,
+       7
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "autumn_colour",
+      "months": [
+       9,
+       10,
+       11
+      ],
+      "level": "E",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS colour table: green and red autumn foliage; autumn mapped Sep-Nov (editorial)."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4,
+       10
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       9,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       5,
+       6,
+       7,
+       9,
+       10,
+       11
+      ],
+      "note": "Months of flowering, autumn_colour interest recorded in the interest section."
+     }
+    ]
    }
   },
   "euphorbia-polychroma": {
@@ -4100,7 +4981,168 @@
   },
   "geranium-psilostemon": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Magenta-and-black armenian cranesbill, flowers June to August (catalogue); red autumn tint. Best planted in spring (genus guide); autumn possible on free-draining soil.",
+    "missing": [
+     "Whether this plant's soil is heavy cannot be known by the library; autumn is therefore recorded possible, not best.",
+     "No month statements in either page; spring and autumn windows come from the perennials guide."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Geranium psilostemon",
+     "url": "https://www.rhs.org.uk/plants/7919/i-geranium-psilostemon-i/details/",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous; red autumn tint. Flowers magenta-crimson with black centres, summer. Cultivation: \"Grow in any, moderately fertile soil apart from waterlogged soils. Full sun or partial shade is best but shade is tolerated.\" Pruning: remove flowered stems and old leaves for fresh leaves and flowers. Hardiness H7. No planting month stated (division in spring is propagation advice).",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow hardy geraniums (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/geranium/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"Container-grown hardy geraniums can be planted at any time if soil is not waterlogged.\" Planting in spring helps them establish more quickly; on heavy soil early spring is best \"since autumn planting may lead to rot over winter\". Water new plants through their first spring and summer.",
+     "scope": "genus",
+     "scopeNote": "The guide is for hardy geraniums; this plant is a hardy Geranium."
+    },
+    {
+     "id": "S3",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Hardy (H7) deciduous geranium; the RHS geranium guide says container plants can go in at any time unless waterlogged, with spring preferred on heavy soil."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "best",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "possible",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Best Mar, Apr; other months possible if the ground is not frozen or waterlogged.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: container-grown hardy geraniums can be planted any time if the soil is not waterlogged; spring helps them establish more quickly and, on heavy soil, \"autumn planting may lead to rot over winter\". Spring (Mar-Apr, from S3) is best; October is possible, not best, because soil type is unknown."
+       },
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S3"
+        ],
+        "note": "Container-grown perennials can be planted at other times \"as long as the ground isn't frozen or waterlogged\"."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "heavy_wet_soil",
+      "text": "On heavy soil prefer spring planting; autumn planting may lead to rot over winter.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       6,
+       7,
+       8
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "autumn_colour",
+      "months": [
+       9,
+       10,
+       11
+      ],
+      "level": "E",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS: tinted red in autumn; autumn mapped Sep-Nov (editorial)."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "note": "Months of flowering, autumn_colour interest recorded in the interest section."
+     }
+    ]
    }
   },
   "geranium-rozanne": {
@@ -4429,7 +5471,141 @@
   },
   "hakonechloa-macra": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Deciduous Japanese forest grass with red-brown autumn tints persisting into winter; catalogue August to October. RHS grass guide names no timing for hakonechloa, so no best month is recorded.",
+    "missing": [
+     "Best planting month: not stated for hakonechloa; unknown. Dec-Feb unknown.",
+     "Flowering is inconspicuous green sprays; the catalogue range August to October is kept over RHS \"mid- to late summer\"."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Hakonechloa macra",
+     "url": "https://www.rhs.org.uk/plants/33668/hakonechloa-macra/details/",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous; leaves \"develop red-brown tints in autumn and persist into winter\" (colour table: brown/red in autumn and winter). \"airy sprays of green flowers in mid- to late summer\". Cultivation: \"Easy to grow in most moist, humus-rich, well-drained fertile soils in sun or shade.\" Pruning: \"Cut back old, flowered stems and dead foliage at the base in late winter.\" Hardiness H7. No planting month stated.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow ornamental grasses (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/grasses/ornamental/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"Autumn is the best time to plant grasses from cool climates, such as deschampsia, festuca, helictotrichon and stipa.\" \"Late spring is ideal for planting grasses from warm climates, such as miscanthus, panicum and pennisetum.\" \"Water newly planted grasses regularly for at least their first growing season, especially during hot weather.\" Most like \"an open, sunny position in light, moist but free-draining, moderately fertile soil.\" Planting method: the guide refers readers to its advice on planting perennials, \"such as grasses\".",
+     "scope": "group",
+     "scopeNote": "The grass guide has two timing groups (cool-climate, warm-climate); this genus is named in neither, so the guide gives no timing for it. The guide refers to the perennials advice for planting method only."
+    },
+    {
+     "id": "S3",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Container-grown plants any time while the ground is not frozen or waterlogged; applied to this grass as an interpretation."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "unknown",
+       "2": "unknown",
+       "3": "possible",
+       "4": "possible",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "possible",
+       "11": "possible",
+       "12": "unknown"
+      },
+      "summary": "No best month established; Mar-Nov possible for container plants if the ground is not frozen or waterlogged. December to February stay unknown.",
+      "basis": {
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S2",
+         "S3"
+        ],
+        "note": "No grass timing is stated for this genus. The perennials guide (S3) allows container-grown plants outside frost/waterlogging; applied here editorially. No month is recorded as best."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Water regularly through the first growing season, especially in hot weather.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       8,
+       9,
+       10
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "autumn_colour",
+      "months": [
+       10,
+       11,
+       12
+      ],
+      "level": "E",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS: red-brown tints in autumn persisting into winter; months mapped Oct-Dec (editorial)."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       10,
+       11,
+       12
+      ],
+      "note": "Months of autumn_colour interest recorded in the interest section."
+     }
+    ]
    }
   },
   "helenium-moerheim": {
@@ -5451,7 +6627,154 @@
   },
   "kniphofia-tawny-king": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Orange-and-cream red hot poker, flowers July to October (catalogue; RHS mid summer to early autumn). Best planted in spring; autumn possible.",
+    "missing": [
+     "No kniphofia growing guide read.",
+     "Catalogue flowering to October versus RHS \"early autumn\": catalogue kept.",
+     "No statement on seedheads."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Kniphofia 'Tawny King'",
+     "url": "https://www.rhs.org.uk/plants/115125/kniphofia-tawny-king/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous. \"dull orange buds opening to cream flowers from mid summer to early autumn.\" Cultivation: \"Grow in full sun and fertile, moist but well-drained soil that isn't too wet over winter.\" Pruning: cut down old flower stems after flowering; tidy old leaves in mid-spring. Hardiness H5 (-15 to -10). No planting month stated (division late spring is propagation advice).",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Hardy-in-most-places (H5) herbaceous perennial; the perennials guide is applied to container-grown plants but the page warns against winter wet, so autumn is conservative."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "possible",
+       "2": "possible",
+       "3": "best",
+       "4": "best",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "possible",
+       "11": "possible",
+       "12": "possible"
+      },
+      "summary": "Best Mar, Apr; other months possible if the ground is not frozen or waterlogged.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2 gives March to early May as the spring window. Because this plant's own RHS page warns about winter wet, October is recorded as possible rather than best (conservative editorial rule used for every plant whose own page warns of winter wet)."
+       },
+       "possible": {
+        "level": "V",
+        "sources": [
+         "S2"
+        ],
+        "note": "Container-grown perennials can be planted at other times \"as long as the ground isn't frozen or waterlogged\"."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "winter_wet",
+      "text": "Soil must not be too wet over winter.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     },
+     {
+      "key": "frost_tender",
+      "text": "Hardiness H5 (hardy in most places in the UK even in severe winters).",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "lavandula-hidcote": {
@@ -5812,7 +7135,144 @@
   },
   "molinia-transparent": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Deciduous purple moor-grass with airy summer flowers and yellow autumn colour; catalogue July to October. RHS grass guide names no timing for molinia, so no best month is recorded.",
+    "missing": [
+     "Best planting month: not stated for molinia; unknown. Dec-Feb unknown.",
+     "RHS page is for the subspecies, not 'Transparent'; cultivar-specific advice not found.",
+     "Seedhead/winter-structure months not stated."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Molinia caerulea subsp. arundinacea (RHS page for the subspecies, not the cultivar)",
+     "url": "https://www.rhs.org.uk/plants/48168/molinia-caerulea-subsp-arundinacea/details/",
+     "checked": "2026-12-13",
+     "quote": "Page is for the subspecies, not the cultivar 'Transparent'. Foliage: Deciduous (\"A tussocky, deciduous grass\"). \"fine sprays of small, purplish flowers in summer\"; leaves \"turn yellow in autumn\". Cultivation: \"Will grow in any moderately fertile, moist but well-drained soil but prefers acidic soil\". Pruning: \"Remove dead foliage and old flowered stems in spring\". Hardiness H7. No planting month stated.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow ornamental grasses (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/grasses/ornamental/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"Autumn is the best time to plant grasses from cool climates, such as deschampsia, festuca, helictotrichon and stipa.\" \"Late spring is ideal for planting grasses from warm climates, such as miscanthus, panicum and pennisetum.\" \"Water newly planted grasses regularly for at least their first growing season, especially during hot weather.\" Most like \"an open, sunny position in light, moist but free-draining, moderately fertile soil.\" Planting method: the guide refers readers to its advice on planting perennials, \"such as grasses\".",
+     "scope": "group",
+     "scopeNote": "The grass guide has two timing groups (cool-climate, warm-climate); this genus is named in neither, so the guide gives no timing for it. The guide refers to the perennials advice for planting method only."
+    },
+    {
+     "id": "S3",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Container-grown plants any time while the ground is not frozen or waterlogged; applied to this grass as an interpretation."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "unknown",
+       "2": "unknown",
+       "3": "possible",
+       "4": "possible",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "possible",
+       "11": "possible",
+       "12": "unknown"
+      },
+      "summary": "No best month established; Mar-Nov possible for container plants if the ground is not frozen or waterlogged. December to February stay unknown.",
+      "basis": {
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S2",
+         "S3"
+        ],
+        "note": "No grass timing is stated for this genus. The perennials guide (S3) allows container-grown plants outside frost/waterlogging; applied here editorially. No month is recorded as best."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Water regularly through the first growing season, especially in hot weather.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       7,
+       8,
+       9,
+       10
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "autumn_colour",
+      "months": [
+       10,
+       11
+      ],
+      "level": "E",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS: leaves \"turn yellow in autumn\"; autumn mapped Sep-Nov, narrowed editorially to Oct-Nov (late autumn colour); cultivar-specific timing not stated."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "note": "Months of flowering, autumn_colour interest recorded in the interest section."
+     }
+    ]
    }
   },
   "nepeta-walkers-low": {
@@ -6552,7 +8012,191 @@
   },
   "polystichum-setiferum": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Evergreen soft shield fern with green fronds all year. Planting follows the RHS fern guide (spring or autumn); winter wet noted on its own page.",
+    "missing": [
+     "Months for spring and autumn are editorial mappings of the guide's seasons.",
+     "Summer and winter planting: not stated; unknown."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Polystichum setiferum",
+     "url": "https://www.rhs.org.uk/plants/13490/polystichum-setiferum/details",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Evergreen; green in all four seasons (colour table). Cultivation: \"Easy to grow in most cool, fertile, moist, humus-rich, shaded soils. Protect crowns from excessive winter wet.\" Pruning: dead or damaged fronds may be removed. Hardiness H7. No planting month stated.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow ferns (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/ferns/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"Ferns are best planted in spring or autumn.\" Waterlogged soil or overcrowding can make ferns prone to rot. \"Water newly planted ferns regularly for at least their first year.\" Ferns like soil rich in organic matter. Some ferns die back in winter (deciduous); \"Many are evergreen.\"",
+     "scope": "group",
+     "scopeNote": "Group guide for ferns; applies to this plant because it is a fern (RHS profile type)."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "unknown",
+       "2": "unknown",
+       "3": "best",
+       "4": "best",
+       "5": "best",
+       "6": "unknown",
+       "7": "unknown",
+       "8": "unknown",
+       "9": "best",
+       "10": "possible",
+       "11": "possible",
+       "12": "unknown"
+      },
+      "summary": "Best in spring and early autumn; other months are not stated and stay unknown.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: \"best planted in spring or autumn\" with no months given; spring mapped to Mar-May and autumn to Sep-Oct (editorial). Because this plant's own RHS page warns about winter wet, October is recorded as possible rather than best (conservative editorial rule used for every plant whose own page warns of winter wet)."
+       },
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "Late autumn lies inside the \"autumn\" in S2 but is more exposed to cold and wet; recorded possible (editorial)."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "waterlogged_soil",
+      "text": "Waterlogged soil makes ferns prone to rot.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Water newly planted ferns regularly for at least the first year; dry conditions brown the fronds.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "winter_wet",
+      "text": "Protect crowns from excessive winter wet.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "foliage",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS colour table: green foliage in all four seasons."
+     },
+     {
+      "type": "evergreen_structure",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS foliage: evergreen."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       3,
+       4,
+       5,
+       9
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       1,
+       2,
+       6,
+       7,
+       8,
+       11,
+       12
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "Months of foliage, evergreen_structure interest recorded in the interest section."
+     }
+    ]
    }
   },
   "pulmonaria-blue-ensign": {
@@ -7292,7 +8936,168 @@
   },
   "sesleria-autumnalis": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Evergreen perennial grass with creamy-white summer flower panicles; catalogue August to October. RHS grass guide names no timing for sesleria, so no best month is recorded.",
+    "missing": [
+     "Best planting month: not stated for sesleria; unknown. Dec-Feb unknown.",
+     "Catalogue flowering August to October versus RHS summer: catalogue range kept.",
+     "Winter interest: foliage colour only, no explicit statement."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Sesleria autumnalis",
+     "url": "https://www.rhs.org.uk/plants/71003/sesleria-autumnalis/details/",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Evergreen (\"An evergreen perennial grass\"); yellow-green foliage in winter (colour table). \"Tall, upright panicles of creamy-white flowers appear in the summer.\" Cultivation: \"Grow in a moderately fertile, moist but well-drained soil. Intolerant of acid soil.\" Pruning: \"Remove dead foliage and old flowered stems in spring.\" Hardiness H7. No planting month stated.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow ornamental grasses (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/grasses/ornamental/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"Autumn is the best time to plant grasses from cool climates, such as deschampsia, festuca, helictotrichon and stipa.\" \"Late spring is ideal for planting grasses from warm climates, such as miscanthus, panicum and pennisetum.\" \"Water newly planted grasses regularly for at least their first growing season, especially during hot weather.\" Most like \"an open, sunny position in light, moist but free-draining, moderately fertile soil.\" Planting method: the guide refers readers to its advice on planting perennials, \"such as grasses\".",
+     "scope": "group",
+     "scopeNote": "The grass guide has two timing groups (cool-climate, warm-climate); this genus is named in neither, so the guide gives no timing for it. The guide refers to the perennials advice for planting method only."
+    },
+    {
+     "id": "S3",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "Container-grown plants any time while the ground is not frozen or waterlogged; applied to this grass as an interpretation."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "unknown",
+       "2": "unknown",
+       "3": "possible",
+       "4": "possible",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "possible",
+       "10": "possible",
+       "11": "possible",
+       "12": "unknown"
+      },
+      "summary": "No best month established; Mar-Nov possible for container plants if the ground is not frozen or waterlogged. December to February stay unknown.",
+      "basis": {
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S2",
+         "S3"
+        ],
+        "note": "No grass timing is stated for this genus. The perennials guide (S3) allows container-grown plants outside frost/waterlogging; applied here editorially. No month is recorded as best."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Water regularly through the first growing season, especially in hot weather.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     },
+     {
+      "key": "other",
+      "text": "Intolerant of acid soil.",
+      "level": "V",
+      "sources": [
+       "S1"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       8,
+       9,
+       10
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     },
+     {
+      "type": "evergreen_structure",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "level": "V",
+      "sources": [
+       "S1"
+      ],
+      "note": "RHS foliage: evergreen."
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "enjoy",
+      "months": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "note": "Months of flowering, evergreen_structure interest recorded in the interest section."
+     }
+    ]
    }
   },
   "stachys-byzantina-silver-carpet": {
@@ -7487,7 +9292,155 @@
   },
   "stipa-tenuissima": {
    "research": {
-    "status": "not_researched"
+    "status": "researched",
+    "checkedOn": "2026-12-13",
+    "summary": "Deciduous feathery stipa, flowering June to September (catalogue; RHS summer). Cool-climate stipa: best planted in autumn per the RHS grass guide. H4 only.",
+    "missing": [
+     "Dec-Feb planting: not stated; unknown.",
+     "Seedhead and winter months: RHS gives none; the pale brown plumes may persist but this is unrecorded.",
+     "Self-seeding: not mentioned by RHS."
+    ]
+   },
+   "sources": [
+    {
+     "id": "S1",
+     "label": "RHS plant profile: Stipa tenuissima (Nassella tenuissima)",
+     "url": "https://www.rhs.org.uk/plants/58857/stipa-tenuissima/details/",
+     "checked": "2026-12-13",
+     "quote": "Foliage: Deciduous (\"A deciduous grass to 60cm\"). \"narrow, arching, feathery pale brown flowering panicles in summer.\" Cultivation: \"Grow in medium to light, moderately fertile soil in full sun\". Pruning: wait until early spring rather than late autumn. Hardiness H4 (-10 to -5). Name status: Correct. No planting month stated.",
+     "scope": "plant"
+    },
+    {
+     "id": "S2",
+     "label": "RHS: How to grow ornamental grasses (growing guide)",
+     "url": "https://www.rhs.org.uk/plants/types/grasses/ornamental/growing-guide",
+     "checked": "2026-12-13",
+     "quote": "\"Autumn is the best time to plant grasses from cool climates, such as deschampsia, festuca, helictotrichon and stipa.\" \"Late spring is ideal for planting grasses from warm climates, such as miscanthus, panicum and pennisetum.\" \"Water newly planted grasses regularly for at least their first growing season, especially during hot weather.\" Most like \"an open, sunny position in light, moist but free-draining, moderately fertile soil.\" Planting method: the guide refers readers to its advice on planting perennials, \"such as grasses\".",
+     "scope": "group",
+     "scopeNote": "The guide names stipa among cool-climate grasses; this plant is a Stipa (RHS accepted name Stipa tenuissima)."
+    },
+    {
+     "id": "S3",
+     "label": "RHS: Perennials: Planting Guide",
+     "url": "https://www.rhs.org.uk/plants/types/perennials/planting",
+     "checked": "2026-12-13",
+     "quote": "Perennials are best planted in spring (March to early May) or autumn (late September to October), while the ground is moist. Container-grown plants: any time, \"as long as the ground isn't frozen or waterlogged\". Keep plants well watered, especially in the first year.",
+     "scope": "group",
+     "scopeNote": "The grass guide points to perennials planting advice \"such as grasses\"; used for months other than autumn as an interpretation."
+    }
+   ],
+   "planting": {
+    "status": "draft",
+    "forms": {
+     "container": {
+      "months": {
+       "1": "unknown",
+       "2": "unknown",
+       "3": "possible",
+       "4": "possible",
+       "5": "possible",
+       "6": "possible",
+       "7": "possible",
+       "8": "possible",
+       "9": "best",
+       "10": "best",
+       "11": "possible",
+       "12": "unknown"
+      },
+      "summary": "Best in autumn; other months possible for container plants if the ground is not frozen or waterlogged. Winter months stay unknown.",
+      "basis": {
+       "best": {
+        "level": "E",
+        "sources": [
+         "S2"
+        ],
+        "note": "S2: \"Autumn is the best time to plant grasses from cool climates, such as deschampsia, festuca, helictotrichon and stipa.\" Autumn mapped editorially to Sep-Nov; November recorded possible."
+       },
+       "possible": {
+        "level": "E",
+        "sources": [
+         "S3"
+        ],
+        "note": "Container-grown plants any time while the ground is not frozen or waterlogged (perennials guide, which the grass guide points to). Applying it to this grass is an interpretation; Dec-Feb unknown."
+       }
+      }
+     }
+    },
+    "conditions": [
+     {
+      "key": "frozen_ground",
+      "text": "Do not plant into frozen ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "waterlogged_soil",
+      "text": "Do not plant into waterlogged ground.",
+      "level": "V",
+      "sources": [
+       "S3"
+      ]
+     },
+     {
+      "key": "drought",
+      "text": "Water regularly through the first growing season, especially in hot weather.",
+      "level": "V",
+      "sources": [
+       "S2"
+      ]
+     }
+    ]
+   },
+   "interest": {
+    "status": "draft",
+    "items": [
+     {
+      "type": "flowering",
+      "months": [
+       6,
+       7,
+       8,
+       9
+      ],
+      "level": "V",
+      "fromCatalogue": true
+     }
+    ]
+   },
+   "marketing": {
+    "status": "draft",
+    "opportunities": [
+     {
+      "intent": "plant_now",
+      "months": [
+       9,
+       10
+      ],
+      "note": "All months recorded as best for planting; the planting section holds the evidence. Conditions listed there must be checked on the day."
+     },
+     {
+      "intent": "plan_ahead",
+      "months": [
+       5,
+       6,
+       7,
+       8
+      ],
+      "note": "Months 1 to 4 before a best planting month (mechanical rule); a post should present it as planning, not planting."
+     },
+     {
+      "intent": "enjoy",
+      "months": [
+       6,
+       7,
+       8,
+       9
+      ],
+      "note": "Months of flowering interest recorded in the interest section."
+     }
+    ]
    }
   },
   "syringa-meyeri-palibin": {
