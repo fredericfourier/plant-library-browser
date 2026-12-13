@@ -11,6 +11,20 @@ PLANTS = T.load_plants()
 PLANT = dict(id='p-1', floweringStart=6, floweringEnd=9)
 
 
+def load_draft():
+    """data/timing.json as it was before approval: every section draft, no approval fields, no monthly acceptance. The behaviour tests below describe that
+    baseline (approval is simulated on top of it); the approved committed state is covered by the Approved class."""
+    doc = T.load()
+    for r in doc['plants'].values():
+        for n in T.SECTIONS:
+            sec = r.get(n)
+            if sec:
+                sec['status'] = 'draft'
+                for k in ('approvedHash', 'approvedOn', 'approval', 'approvedDeps'): sec.pop(k, None)
+        for i in (r.get('interest') or {}).get('items', []): i.pop('monthlyAcceptance', None)
+    return doc
+
+
 def months(**kw):
     m = {str(i): 'unknown' for i in range(1, 13)}
     for st, lst in kw.items():
@@ -275,7 +289,7 @@ class NoRecommendationFromWeakData(unittest.TestCase):
     """Deliverable: unknown, conflicted, draft or insufficiently evidenced data cannot produce a marketing recommendation (checked on the real committed file)."""
     doc = None
     @classmethod
-    def setUpClass(cls): cls.doc = T.load()
+    def setUpClass(cls): cls.doc = load_draft()
 
     def none_of(self, e): return not (e['plant_now'] or e['plan_ahead'] or e['enjoy'])
 
@@ -355,7 +369,7 @@ class RealDataSafeguards(unittest.TestCase):
     """Future data contract for Marketing Studio, tested on the REAL committed records with approvals simulated on copies. Slice 2 is not implemented here."""
     doc = None
     @classmethod
-    def setUpClass(cls): cls.doc = T.load(); cls.P = cls.doc['plants']
+    def setUpClass(cls): cls.doc = load_draft(); cls.P = cls.doc['plants']
 
     def months(self, rr, key): return [m for m in range(1, 13) if T.eligibility(rr, m)[key]]
 
@@ -464,7 +478,7 @@ class RealDataSafeguards(unittest.TestCase):
             if rr3.get('interest') and not T.blocked(rr3, 'interest'): rr3['interest']['items'][0]['months'] = [1]; self.assertFalse(T.valid_approval(rr3, 'interest'), pid); self.assertFalse(any(T.eligibility(rr3, m)['enjoy'] for m in range(1, 13)), pid)
 
     def test_no_bulk_approval_anywhere(self):
-        self.assertEqual(sum(1 for r in self.P.values() for n in T.SECTIONS if (r.get(n) or {}).get('status') == 'approved'), 0)
+        self.assertEqual(sum(1 for r in self.P.values() for n in T.SECTIONS if (r.get(n) or {}).get('status') == 'approved'), 0, 'the draft baseline has no approvals')
         self.assertFalse((T.ROOT / 'timing').exists(), 'the Plant Browser has no timing approval interface')
 
 
@@ -472,7 +486,7 @@ class Provenance(unittest.TestCase):
     """Final clarification: catalogue months vs source-stated months vs editorial months, and what each may do. Real committed records, approvals simulated on copies."""
     doc = None
     @classmethod
-    def setUpClass(cls): cls.doc = T.load(); cls.P = cls.doc['plants']
+    def setUpClass(cls): cls.doc = load_draft(); cls.P = cls.doc['plants']
 
     def test_catalogue_months_are_level_C_with_no_external_source(self):
         n = 0
@@ -559,7 +573,7 @@ NO_ENJOY = ('carex-evergold', 'hakonechloa-macra', 'taxus-baccata-topiary')
 class EnjoyIndependentOfPlanting(unittest.TestCase):
     """Correction pass 2026-12-13: an `enjoy` opportunity can exist without any planting window. Real records, approvals on copies only."""
     @classmethod
-    def setUpClass(cls): cls.P = T.load()['plants']
+    def setUpClass(cls): cls.P = load_draft()['plants']
     def months(self, rr, key): return [m for m in range(1, 13) if T.eligibility(rr, m)[key]]
 
     def test_schema_allows_an_enjoy_only_marketing_section_without_planting(self):
@@ -611,7 +625,7 @@ class EnjoyIndependentOfPlanting(unittest.TestCase):
 
 class InterestConflictsAfterCorrection(unittest.TestCase):
     def test_closed_conflicts_do_not_block_flowering_interest_and_claim_no_winter_foliage(self):
-        P = T.load()['plants']
+        P = load_draft()['plants']
         for pid in ('achillea-moonshine', 'anemone-hadspen', 'epimedium-sulphureum', 'pulmonaria-blue-ensign'):
             self.assertTrue(T.valid_approval(approve_all(P[pid]), 'interest'), pid)
             self.assertFalse(any(x['type'] in ('foliage', 'evergreen_structure') and set(x['months']) & {12, 1, 2} for x in P[pid]['interest']['items']), pid)
@@ -620,7 +634,7 @@ class InterestConflictsAfterCorrection(unittest.TestCase):
 class OwnerDecisions20261213(unittest.TestCase):
     """Owner decisions D2-D10 of 2026-12-13 as they appear in the real draft data."""
     @classmethod
-    def setUpClass(cls): cls.P = T.load()['plants']
+    def setUpClass(cls): cls.P = load_draft()['plants']
     def best(self, pid): return sorted(int(m) for f in self.P[pid]['planting']['forms'].values() for m, v in f['months'].items() if v == 'best')
 
     def test_d4_d7_october_is_possible_not_best_for_frost_sensitive_and_short_lived_plants(self):
@@ -669,7 +683,7 @@ class OwnerDecisions20261213(unittest.TestCase):
         rr = approve_all(r); self.assertEqual([m for m in range(1, 13) if T.eligibility(rr, m)['enjoy']], [])
         lz = approve_all(self.P['luzula-nivea']); self.assertEqual([m for m in range(1, 13) if T.eligibility(lz, m)['enjoy']], [6, 7])
 
-    def test_everything_is_still_draft_with_no_approval_records(self):
+    def test_everything_is_still_draft_with_no_approval_records(self):      # the draft baseline (approval is simulated on top of it)
         for pid, r in self.P.items():
             for n in T.SECTIONS:
                 sec = r.get(n) or {}
@@ -681,8 +695,17 @@ class Committed(unittest.TestCase):
     def test_file_valid_complete_and_unapproved_unless_reviewed(self):
         doc = T.load(); self.assertEqual(T.validate(doc, PLANTS), []); self.assertEqual(set(doc['plants']), set(PLANTS), 'every catalogue plant has a record')
 
-    def test_no_bulk_approval_in_this_slice(self):
-        doc = T.load(); self.assertEqual(sum(1 for r in doc['plants'].values() for s in T.SECTIONS if (r.get(s) or {}).get('status') == 'approved'), 0)
+    def test_every_approval_is_individual_valid_and_logged(self):
+        doc = T.load(); n = 0
+        for pid, r in doc['plants'].items():
+            for s in T.SECTIONS:
+                sec = r.get(s) or {}
+                if sec.get('status') == 'approved':
+                    n += 1; self.assertTrue(T.valid_approval(r, s), (pid, s)); self.assertEqual(sec['approval']['action'], 'approve'); self.assertTrue(sec['approval']['authorisation'], (pid, s))
+                else: self.assertNotIn('approvedHash', sec, (pid, s))
+        self.assertEqual(n, 424)
+        log = [json.loads(x) for x in (T.ROOT / 'data/timing-audit.jsonl').read_text().splitlines() if x.strip()]
+        self.assertEqual(len([x for x in log if x['action'] == 'approve']), 424)
 
     def test_only_researched_plants_carry_data(self):
         for pid, r in T.load()['plants'].items():
@@ -697,6 +720,48 @@ class Cli(unittest.TestCase):
         tmp = tempfile.mkdtemp(); f = Path(tmp) / 'r.json'; r = approve(rec(), 'planting'); f.write_text(json.dumps(r))
         p = self.run_tool(tmp, 'put', next(iter(PLANTS)), str(f)); self.assertNotEqual(p.returncode, 0); self.assertIn('only writes drafts', p.stdout + p.stderr)
         p = self.run_tool(tmp, 'put', 'no-such-plant', str(f)); self.assertNotEqual(p.returncode, 0)
+
+
+
+
+class ApprovedState(unittest.TestCase):
+    """The committed approved state after the owner-authorised review of 2026-12-13."""
+    @classmethod
+    def setUpClass(cls): cls.P = T.load()['plants']
+
+    def test_counts_and_the_sections_deliberately_left_unapproved(self):
+        c = {n: sum(1 for r in self.P.values() if T.valid_approval(r, n)) for n in T.SECTIONS}
+        self.assertEqual(c, dict(planting=102, interest=107, marketing=108, safety=107))
+        self.assertEqual(sorted(p for p, r in self.P.items() if not r.get('planting')), ['epimedium-sulphureum', 'iberis-sempervirens-snowflake', 'luzula-nivea', 'lychnis-coronaria', 'malva-sylvestris', 'phlox-subulata-emerald-cushion-blue'])
+        for pid, n in (('dryopteris-filix-mas', 'interest'), ('heuchera-palace-purple', 'safety')): self.assertFalse(self.P[pid].get(n), (pid, n))
+
+    def test_unknown_planting_gets_no_planting_recommendation_but_enjoy_still_works(self):
+        for pid in ('luzula-nivea', 'malva-sylvestris', 'iberis-sempervirens-snowflake', 'lychnis-coronaria', 'sesleria-autumnalis', 'briza-media'):
+            e = [T.eligibility(self.P[pid], m) for m in range(1, 13)]
+            self.assertFalse(any(x['plant_now'] or x['plan_ahead'] for x in e), pid)
+            self.assertTrue(any(x['enjoy'] for x in e), pid)
+        self.assertEqual([m for m in range(1, 13) if T.eligibility(self.P['luzula-nivea'], m)['enjoy']], [6, 7])
+
+    def test_d4_d10_d6_in_the_approved_data(self):
+        for pid in ('gaura-whirling', 'leucanthemum-becky'): self.assertFalse(T.eligibility(self.P[pid], 10)['plant_now'], pid)
+        self.assertEqual([m for m in range(1, 13) if T.eligibility(self.P['hakonechloa-macra'], m)['enjoy']], [])
+        self.assertEqual([m for m in range(1, 13) if T.eligibility(self.P['sarcococca-hookeriana-var-humilis'], m)['enjoy']], [1, 2])
+
+    def test_possible_months_are_never_plant_now_and_enjoy_only_in_accepted_months(self):
+        for pid, r in self.P.items():
+            best = {int(m) for f in (r.get('planting') or {}).get('forms', {}).values() for m, s in f['months'].items() if s == 'best'}
+            for m in range(1, 13):
+                e = T.eligibility(r, m)
+                if e['plant_now']: self.assertIn(m, best, (pid, m))
+                if e['enjoy']:
+                    acc = {x for i in r['interest']['items'] for x in (i.get('monthlyAcceptance') or {}).get('months', []) + (i['months'] if i.get('precision') == 'source_months' else [])}
+                    self.assertIn(m, acc, (pid, m))
+
+    def test_safety_approved_only_with_verbatim_sourced_items_and_never_assures(self):
+        for pid, r in self.P.items():
+            if T.valid_approval(r, 'safety'):
+                for i in r['safety']['items']: self.assertEqual(i['level'], 'V', pid); self.assertTrue(i.get('sources'), pid)
+                self.assertFalse(T.eligibility(r, 6)['safety_assurance'], pid)
 
 
 if __name__ == '__main__': unittest.main()
