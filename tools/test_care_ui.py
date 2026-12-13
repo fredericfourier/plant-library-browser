@@ -109,6 +109,22 @@ class UI(unittest.TestCase):
         txt = self.page.inner_text('#careBox'); self.assertIn('Preview engine: Unknown', txt); self.assertIn('No Live snapshot has been loaded yet.', txt)
         self.assertIn('Eligible plants may be considered by the engine; they are not guaranteed to appear in a design.', txt)
 
+    def test_live_same_build_record_shows_preview_result_labelled(self):
+        tree = 'e' * 40
+        rec = dict(schema='engine-same-build/1', environment='live', sameAs='preview', verifiedOn='2026-12-13', live=dict(commit='a' * 40, tree=tree), preview=dict(commit='b' * 40, tree=tree), evidence=[])
+        self.open({'preview': snapshot('preview')}, raw={'live-same-build': json.dumps(rec)})
+        self.assertEqual(self.dots('p-alpha'), ['Preview engine: Eligible', 'Live engine: Eligible'])
+        self.open_plant('p-alpha'); txt = self.page.inner_text('#careBox')
+        self.assertIn('Same build as Preview', txt); self.assertNotIn('No Live snapshot', txt); self.assertNotIn('Live engine: Unknown', txt)
+
+    def test_live_same_build_record_ignored_when_trees_differ_or_preview_missing(self):
+        rec = dict(schema='engine-same-build/1', environment='live', sameAs='preview', verifiedOn='2026-12-13', live=dict(commit='a' * 40, tree='e' * 40), preview=dict(commit='b' * 40, tree='f' * 40), evidence=[])
+        self.open({'preview': snapshot('preview')}, raw={'live-same-build': json.dumps(rec)})
+        self.assertEqual(self.dots('p-alpha'), ['Preview engine: Eligible', 'Live engine: Unknown'])
+        rec['preview']['tree'] = 'e' * 40
+        self.open(None, raw={'live-same-build': json.dumps(rec)})
+        self.assertEqual(self.dots('p-alpha'), ['Preview engine: Unknown', 'Live engine: Unknown'])
+
     def test_valid_snapshots_states_filters_and_detail(self):
         live = snapshot('live', plants={'p-alpha': dict(eligible='no'), 'p-beta': dict(eligible='yes'), 'p-gamma': dict(eligible='no'), 'p-delta': dict(eligible='no')})
         self.open({'preview': snapshot('preview'), 'live': live})

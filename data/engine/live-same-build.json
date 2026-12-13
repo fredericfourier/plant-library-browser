@@ -1,0 +1,14 @@
+{
+  "schema": "engine-same-build/1",
+  "environment": "live",
+  "sameAs": "preview",
+  "verifiedOn": "2026-12-13",
+  "live": { "commit": "05b04b808e4b982e525d93c8c48a6ba29e2ee8ec", "tree": "e62f14d8db4bc106fe88b4cf9a843d743deab868" },
+  "preview": { "commit": "8bd40cb22e568c32c82a2cafb069171151b9c98b", "tree": "e62f14d8db4bc106fe88b4cf9a843d743deab868" },
+  "evidence": [
+    "Border Designer Live branch and Preview branch have the same git tree (byte-identical code, catalogue and eligibility rules).",
+    "GET /api/config returned byte-identical output on Live and Preview (engine line, plant gate, soil answers, availability).",
+    "GET /api/palette-availability returned identical output on Live and Preview for 18 requests (3 lights x 3 soils x 2 border sizes).",
+    "Live does not expose the per-plant eligibility report (it is test-login-only and Live is public), so no separate Live snapshot can be taken."
+  ]
+}
