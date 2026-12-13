@@ -10,6 +10,8 @@ on:
       - 'tools/**'
       - 'index.html'
       - 'care/**'
+      - 'timing/**'
+      - 'docs/PLANT_TIMING.md'
       - 'prices/**'
       - 'docs/PLANT_CARE.md'
       - '.github/workflows/validate-catalogue-sync.yml'
@@ -46,6 +48,10 @@ jobs:
           python3 tools/engine_snapshot.py check
           python3 tools/test_care_tool.py
           python3 tools/test_engine_snapshot.py
+      - name: Plant timing data (Marketing Studio seasonal facts)
+        run: |
+          python3 tools/timing_tool.py check
+          python3 tools/test_timing_tool.py
       - name: Plant prices (single source for the Plant Browser and Border Designer)
         run: |
           python3 tools/prices_tool.py check
