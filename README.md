@@ -12,7 +12,7 @@ The browser loads `data/plants.json` live at runtime. The private Border Designe
 Care notes live in `data/care.json` (separate from the generated `plants.json`) and are reviewed in the browser (detail view, **Care review**); engine eligibility for Preview and Live comes from snapshots in `data/engine/`. Both are informational. See `docs/PLANT_CARE.md`.
 
 ## Plant timing for Marketing Studio
-Researched planting windows and seasonal interest live in `data/timing.json` (one record per plant, drafts until approved per section in the editorial view). See `docs/PLANT_TIMING.md`.
+Researched planting windows and seasonal interest live in `data/timing.json` (one record per plant, drafts until the owner authorises approval per section; the approved snapshot is `data/timing-approved.json`, and `data/timing.json` itself is not served on Pages). See `docs/PLANT_TIMING.md`.
 
 ## Watercolour convention
 Production assets are expected at:

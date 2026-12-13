@@ -40,9 +40,15 @@ def accepted(r, months=None):
     return r
 
 
+def stamp(r, n):
+    """Approve one section of r IN PLACE the way `timing_tool.py approve` does (marketing binds the digests of the sections it relies on; the approval record is not hashed)."""
+    if n == 'marketing': r[n]['approvedDeps'] = T.current_deps(r)
+    r[n].update(status='approved', approvedHash=T.section_hash(r, n), approvedOn='2026-12-13', approval=dict(by='owner', authorisation='test authorisation', action='approve', run='t1'))
+
+
 def approve(r, *names):
     r = copy.deepcopy(r)
-    for n in names: r[n].update(status='approved', approvedHash=T.section_hash(r, n), approvedOn='2026-12-13')
+    for n in sorted(names, key=lambda x: x == 'marketing'): stamp(r, n)       # marketing last
     return r
 
 
@@ -107,9 +113,23 @@ class Approval(unittest.TestCase):
         r2 = copy.deepcopy(r); r2['sources'][0]['checked'] = '2027-01-01'; r2['research']['summary'] = 'Other'; self.assertEqual(T.section_hash(r2, 'planting'), h)
         r2 = copy.deepcopy(r); r2['sources'].append(dict(id='S2', label='x', url='https://x.y', checked='2026-12-13', evidence='summary', note='q', scope='plant')); self.assertEqual(T.section_hash(r2, 'planting'), h)  # uncited source not hashed
 
-    def test_marketing_hash_covers_its_dependencies(self):
-        r = rec(); h = T.section_hash(r, 'marketing'); r2 = copy.deepcopy(r); r2['planting']['forms']['container']['months']['1'] = 'unsuitable'
-        self.assertNotEqual(T.section_hash(r2, 'marketing'), h)
+    def test_marketing_hash_binds_only_the_sections_its_opportunities_rely_on(self):
+        r = rec(); self.assertEqual(T.needs(r), ['planting'])                     # plant_now / plan_ahead rely on planting; nothing here relies on interest
+        r = approve(r, 'planting', 'marketing'); h = T.section_hash(r, 'marketing')
+        self.assertEqual(sorted(r['marketing']['approvedDeps']), ['planting'])
+        r2 = copy.deepcopy(r); r2['interest']['items'][0]['months'] = [1]; self.assertEqual(T.section_hash(r2, 'marketing'), h)        # unrelated interest edit: approval untouched
+        self.assertTrue(T.valid_approval(r2, 'marketing'))
+        r2 = copy.deepcopy(r); r2['marketing']['approvedDeps']['planting'] = '0' * 64; self.assertNotEqual(T.section_hash(r2, 'marketing'), h)   # the recorded binding is part of the hash
+        r2 = copy.deepcopy(r); r2['marketing']['opportunities'][0]['note'] = 'Changed.'; self.assertFalse(T.valid_approval(r2, 'marketing'))
+        r2 = copy.deepcopy(r); r2['marketing']['opportunities'].append(dict(intent='enjoy', months=[7], note='x')); self.assertEqual(T.needs(r2), ['interest', 'planting']); self.assertFalse(T.valid_approval(r2, 'marketing'))
+
+    def test_editing_planting_after_marketing_approval_switches_off_planting_opportunities_only(self):
+        r = approve(accepted(rec()), 'planting', 'interest', 'marketing')
+        self.assertTrue(T.eligibility(r, 4)['plant_now']); self.assertTrue(T.eligibility(r, 7)['enjoy'])
+        r['planting']['forms']['container']['months']['2'] = 'unsuitable'                     # content edited, planting approval now void
+        self.assertFalse(T.valid_approval(r, 'planting')); self.assertTrue(T.valid_approval(r, 'marketing'))
+        self.assertFalse(any(T.eligibility(r, m)['plant_now'] or T.eligibility(r, m)['plan_ahead'] for m in range(1, 13)))
+        self.assertTrue(T.eligibility(r, 7)['enjoy'])                                       # the interest side is unaffected
 
     def test_edit_after_approval_is_an_error_and_not_valid(self):
         r = approve(rec(), 'planting'); r['planting']['forms']['container']['months']['2'] = 'unsuitable'
@@ -266,8 +286,8 @@ class NoRecommendationFromWeakData(unittest.TestCase):
         for pid, r in self.doc['plants'].items():
             if r['research']['status'] != 'conflict': continue
             rr = copy.deepcopy(r)
-            for n in T.SECTIONS:
-                if rr.get(n): rr[n].update(status='approved', approvedHash=T.section_hash(rr, n), approvedOn='2026-12-13')
+            for n in sorted(T.SECTIONS, key=lambda x: x == 'marketing'):
+                if rr.get(n): stamp(rr, n)
             blocked = {n for c in rr['research']['conflicts'] for n in c['affects']}
             for n in blocked: self.assertFalse(T.valid_approval(rr, n), (pid, n))
             if 'marketing' in blocked:
@@ -282,8 +302,8 @@ class NoRecommendationFromWeakData(unittest.TestCase):
         for pid, r in self.doc['plants'].items():
             rr = copy.deepcopy(r)
             if not rr.get('marketing'): continue
-            for n in T.SECTIONS:
-                if rr.get(n): rr[n].update(status='approved', approvedHash=T.section_hash(rr, n), approvedOn='2026-12-13')
+            for n in sorted(T.SECTIONS, key=lambda x: x == 'marketing'):
+                if rr.get(n): stamp(rr, n)
             if T.blocked(rr, 'marketing') or T.blocked(rr, 'planting'): continue
             for m in range(1, 13):
                 e = T.eligibility(rr, m)
@@ -322,8 +342,8 @@ class Quality(unittest.TestCase):
 def approve_all(rec, skip=(), accept=True):
     """Approve every section of a COPY of a real record (what the owner's clicks would do), except the sections in `skip`. accept=True also simulates the owner accepting the catalogue months."""
     rr = accepted(rec) if accept and rec.get('interest') else copy.deepcopy(rec)
-    for n in T.SECTIONS:
-        if rr.get(n) and n not in skip: rr[n].update(status='approved', approvedHash=T.section_hash(rr, n), approvedOn='2026-12-13')
+    for n in sorted(T.SECTIONS, key=lambda x: x == 'marketing'):
+        if rr.get(n) and n not in skip: stamp(rr, n)
     return rr
 
 
@@ -364,7 +384,7 @@ class RealDataSafeguards(unittest.TestCase):
         seen = 0
         for pid, r in self.P.items():
             rr = approve_all(r)
-            if not r.get('interest') or T.blocked(rr, 'interest') or T.blocked(rr, 'marketing'): continue
+            if not r.get('interest') or not r.get('marketing') or T.blocked(rr, 'interest') or T.blocked(rr, 'marketing'): continue
             precise = {m for x in r['interest']['items'] if x['precision'] in T.ENJOY_PRECISION for m in x['months']}
             mapped = {m for x in r['interest']['items'] if x['precision'] == 'season_mapped' for m in x['months']}
             for m in range(1, 13):
@@ -432,16 +452,16 @@ class RealDataSafeguards(unittest.TestCase):
                 if rr.get(n): self.assertTrue(T.valid_approval(rr, n) or T.blocked(rr, n), (pid, n))
             if not T.blocked(rr, 'planting'):
                 f = next(iter(rr['planting']['forms'].values())); k = next(m for m, v in f['months'].items() if v != 'best'); f['months'][k] = 'best'
-                self.assertFalse(T.valid_approval(rr, 'planting'), pid); self.assertFalse(T.valid_approval(rr, 'marketing'), pid, )   # marketing hash covers planting
+                self.assertFalse(T.valid_approval(rr, 'planting'), pid)
+                self.assertFalse(any(T.eligibility(rr, m)['plant_now'] or T.eligibility(rr, m)['plan_ahead'] for m in range(1, 13)), pid)   # the marketing approval is bound to the old planting content
             rr2 = approve_all(self.P[pid])
             if rr2.get('safety'): rr2['safety']['items'][0]['text'] += ' x'; self.assertFalse(T.valid_approval(rr2, 'safety'), pid)
             rr3 = approve_all(self.P[pid])
-            if rr3.get('interest') and not T.blocked(rr3, 'interest'): rr3['interest']['items'][0]['months'] = [1]; self.assertFalse(T.valid_approval(rr3, 'interest'), pid); self.assertFalse(T.valid_approval(rr3, 'marketing'), pid)
+            if rr3.get('interest') and not T.blocked(rr3, 'interest'): rr3['interest']['items'][0]['months'] = [1]; self.assertFalse(T.valid_approval(rr3, 'interest'), pid); self.assertFalse(any(T.eligibility(rr3, m)['enjoy'] for m in range(1, 13)), pid)
 
     def test_no_bulk_approval_anywhere(self):
         self.assertEqual(sum(1 for r in self.P.values() for n in T.SECTIONS if (r.get(n) or {}).get('status') == 'approved'), 0)
-        js = (T.ROOT / 'timing' / 'timing.js').read_text(encoding='utf-8').lower()
-        for w in ('approve all', 'approveall', 'bulk'): self.assertNotIn(w, js)
+        self.assertFalse((T.ROOT / 'timing').exists(), 'the Plant Browser has no timing approval interface')
 
 
 class Provenance(unittest.TestCase):
