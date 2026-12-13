@@ -1,15 +1,15 @@
 {
  "schema": "plant-timing/2",
  "file": "timing-approved.json",
- "sha256": "312a46c73a7f1644b2ae0083100c9d549bb4590b1ad65c3544e2663127027594",
- "bytes": 13971,
+ "sha256": "4c247575cf2d7b49737bce2dae2e5350ff1296068efbebd14c7c469a8b74fabb",
+ "bytes": 750720,
  "plants": 108,
  "updated": "2026-12-13",
- "sourceSha256": "93cf96c4eddf91ca791d4487572107ac8a418ba157ef54208427eb00409bec80",
+ "sourceSha256": "beaf0c3e3da613b805063ba222ada32a12ddd69bcad86d6e89907fe06233012b",
  "approvedValid": {
-  "planting": 0,
-  "interest": 0,
-  "marketing": 0,
-  "safety": 0
+  "planting": 102,
+  "interest": 107,
+  "marketing": 108,
+  "safety": 107
  }
 }

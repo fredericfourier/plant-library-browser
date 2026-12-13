@@ -10,7 +10,16 @@ from test_timing_tool import stamp, accepted
 
 REPO = T.ROOT
 THREE = ('achillea-moonshine', 'anemone-hadspen', 'pulmonaria-blue-ensign')      # evergreen/deciduous conflict closed on 2026-12-13 by NOT claiming winter foliage: flowering interest is approvable
-DOC = T.load()
+from test_timing_tool import load_draft
+DOC = load_draft()      # the draft baseline: approval is simulated on top of it (the committed data is approved since the 2026-12-13 review)
+
+
+def draft_workspace(root):
+    """Make a temporary checkout hold the draft baseline: draft timing.json, no audit log, and a snapshot exported from it."""
+    root = Path(root); (root / 'data/timing.json').write_text(T.dump(copy.deepcopy(DOC)), encoding='utf-8')
+    (root / 'data/timing-audit.jsonl').unlink(missing_ok=True)
+    out = subprocess.run([sys.executable, str(root / 'tools/export_timing.py')], capture_output=True, text=True, cwd=root)
+    assert out.returncode == 0, out.stdout + out.stderr
 
 
 def approve_what_is_approvable(rec, accept=True):
@@ -170,7 +179,7 @@ class SnapshotContents(unittest.TestCase):
         self.assertEqual((m['sha256'], m['bytes'], m['plants']), (hashlib.sha256(blob).hexdigest(), len(blob), 108))
 
     def test_committed_snapshot_is_current(self):
-        blob, man = X.render(DOC, T.TIMING.read_bytes())
+        blob, man = X.render(T.load(), T.TIMING.read_bytes())      # the real committed (approved) source, not the draft baseline
         self.assertEqual(X.OUT.read_bytes(), blob); self.assertEqual(X.MANIFEST.read_bytes(), man)
 
 
@@ -180,6 +189,7 @@ class Workspace(unittest.TestCase):
         self.d = Path(tempfile.mkdtemp()); (self.d / 'data').mkdir(); (self.d / 'tools').mkdir()
         for f in ('plants.json', 'timing.json', 'timing-approved.json', 'timing-approved.manifest.json'): shutil.copy(REPO / 'data' / f, self.d / 'data' / f)
         for f in ('timing_tool.py', 'export_timing.py'): shutil.copy(REPO / 'tools' / f, self.d / 'tools' / f)
+        draft_workspace(self.d)
 
     def tearDown(self): shutil.rmtree(self.d, ignore_errors=True)
 
@@ -306,7 +316,7 @@ class IndependentApprovalAndAuditStates(unittest.TestCase):
     def test_the_audit_log_names_the_previous_approval_when_an_edit_voids_it(self):
         ws = tempfile.mkdtemp()
         try:
-            shutil.copytree(REPO / 'tools', Path(ws) / 'tools'); shutil.copytree(REPO / 'data', Path(ws) / 'data')
+            shutil.copytree(REPO / 'tools', Path(ws) / 'tools'); shutil.copytree(REPO / 'data', Path(ws) / 'data'); draft_workspace(ws)
             doc = json.loads((Path(ws) / 'data/timing.json').read_text()); r = doc['plants'][self.PID]
             for n in ('planting',): stamp(r, n)
             (Path(ws) / 'data/timing.json').write_text(json.dumps(doc, indent=1, ensure_ascii=False))
