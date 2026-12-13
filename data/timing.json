@@ -12906,29 +12906,14 @@
     "items": [
      {
       "type": "flowering",
-      "months": [
-       8,
-       9,
-       10
+      "months": [],
+      "precision": "unspecified",
+      "level": "E",
+      "sources": [
+       "S1"
       ],
-      "precision": "catalogue_months",
-      "level": "C",
-      "fromCatalogue": true,
-      "catalogueCheck": {
-       "verdict": "wider",
-       "sources": [
-        "S1"
-       ],
-       "pageWording": "A perennial grass producing mounds of bright green leaves topped by airy sprays of green flowers in mid- to late summer.",
-       "pageMonths": [
-        7,
-        8
-       ],
-       "note": "The RHS wording gives a part-season or explicit months, which clearly excludes some catalogue months (early, mid and late take the first, second and third month of the season). Narrower period proposed: [8]. The catalogue is not changed; the owner accepts months for monthly marketing with `accept` (correction pass 2026-12-13).",
-       "proposedMonths": [
-        8
-       ]
-      }
+      "sourceWording": "A perennial grass producing mounds of bright green leaves topped by airy sprays of green flowers in mid- to late summer.",
+      "note": "The catalogue gives August-October and the RHS page says green flowers in mid- to late summer, but the flowers are inconspicuous and the plant is grown for foliage, so no monthly flowering opportunity is created. Autumn colour is a season-level item only. Owner decision D10 (2026-12-13)."
      },
      {
       "type": "autumn_colour",

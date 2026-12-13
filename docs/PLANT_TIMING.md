@@ -106,3 +106,9 @@ A section an intent relies on needs its **own** valid approval *and* must still 
 - **Closed conflicts.** The evergreen/deciduous conflicts are closed by not claiming winter foliage; flowering interest is unaffected. Crocosmia: the RHS Crocosmia guide (dormant corms in spring; container plants any time except hot or dry weather) takes precedence over the generic bulbs page.
 - **Taxus** keeps no monthly flowering item (inconspicuous flowers); evergreen structure is year-round and never a monthly Enjoy.
 - **Owner decisions of 2026-12-13 applied:** season mapping kept (spring Mar-May, summer Jun-Aug, autumn Sep-Nov, winter Dec-Feb; early/mid/late only where the wording says so); October is possible, not best, for winter-wet plants and now also for Gaura, Leucanthemum and Hollyhock; container plants are possible all year where the ground is workable but a possible month never makes a Plant now post; catalogue flowering months the RHS cannot confirm at month level are kept and labelled `EDITORIAL ESTIMATE`; Sarcococca Enjoy stays January-February (the December-March reading is a recorded catalogue discrepancy for the normal catalogue workflow); Hakonechloa has no Enjoy opportunity; Luzula has one; cool-season grasses, Campanula persicifolia and Salvia 'Amistad' carry editorial planting windows labelled as such. Every section stays `draft`.
+
+### Consistency check (2026-12-13)
+
+- D4: Gaura and Leucanthemum 'Becky' have October `possible` (not `best`) in the stored records; the report flag that said otherwise was stale and is now derived from the data.
+- D10: Hakonechloa's flowering item is now month-less (`unspecified`, like Taxus), so no Enjoy can be created even if every catalogue month is accepted. Luzula keeps Enjoy June-July.
+- The regenerated snapshot is expected to differ from the pre-correction one; validation checks it is current (`export_timing.py --check`) with zero approvals.

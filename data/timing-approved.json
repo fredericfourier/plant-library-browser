@@ -44,7 +44,7 @@
  "export": {
   "source": "data/timing.json",
   "tool": "tools/export_timing.py",
-  "sourceSha256": "14f6bf9d63379078fdb6dc81fb6dc73da3b2e945dcd3656867aad988afb01200"
+  "sourceSha256": "93cf96c4eddf91ca791d4487572107ac8a418ba157ef54208427eb00409bec80"
  },
  "plants": {
   "acanthus-mollis": {

@@ -326,7 +326,7 @@ class NoRecommendationFromWeakData(unittest.TestCase):
     def test_catalogue_is_never_overwritten_by_the_timing_file(self):
         for pid, r in self.doc['plants'].items():
             it = next((x for x in (r.get('interest') or {}).get('items', []) if x['type'] == 'flowering'), None)
-            if it and it['precision'] == 'unspecified': self.assertEqual(pid, 'taxus-baccata-topiary'); continue      # inconspicuous flowers: no monthly item
+            if it and it['precision'] == 'unspecified': self.assertIn(pid, ('taxus-baccata-topiary', 'hakonechloa-macra')); continue      # inconspicuous flowers: no monthly item
             if it: self.assertEqual(it['months'], T.months_of(PLANTS[pid].get('floweringStart'), PLANTS[pid].get('floweringEnd')), pid)
 
 
@@ -480,7 +480,7 @@ class Provenance(unittest.TestCase):
             for x in (r.get('interest') or {}).get('items', []):
                 if x.get('fromCatalogue'): n += 1; self.assertEqual((x['level'], x['precision'], x.get('sources')), ('C', 'catalogue_months', None), pid); self.assertNotIn('monthlyAcceptance', x, pid)
                 else: self.assertNotEqual(x['level'], 'C', pid)
-        self.assertEqual(n, 103)      # 104 catalogue flowering ranges; Taxus (inconspicuous flowers) carries none as a monthly item since 2026-12-13
+        self.assertEqual(n, 102)      # 104 catalogue flowering ranges; Taxus and Hakonechloa (inconspicuous flowers) carry none as a monthly item (D10)
 
     def test_validator_rejects_mislabelled_provenance(self):
         r = rec(); r['interest']['items'][0]['level'] = 'V'; self.assertTrue(any('level C' in e for e in errs(r)))                 # catalogue months cannot claim to be source verified
@@ -593,7 +593,7 @@ class EnjoyIndependentOfPlanting(unittest.TestCase):
         self.assertTrue(self.months(rr, 'enjoy'), 'the interest side is unaffected')
 
     def test_no_enjoy_where_flowers_are_inconspicuous_or_interest_is_year_round(self):
-        for pid in ('carex-evergold', 'taxus-baccata-topiary'): self.assertEqual(self.months(approve_all(self.P[pid]), 'enjoy'), [], pid)    # no monthly flowering item at all
+        for pid in ('carex-evergold', 'taxus-baccata-topiary', 'hakonechloa-macra'): self.assertEqual(self.months(approve_all(self.P[pid]), 'enjoy'), [], pid)    # no monthly flowering item at all
         for pid in NO_ENJOY: self.assertNotIn('enjoy', [o['intent'] for o in (self.P[pid].get('marketing') or {}).get('opportunities', [])], pid)   # Hakonechloa keeps its catalogue item but no Enjoy is proposed; the owner should not accept it
         self.assertNotIn('enjoy', [o['intent'] for o in (self.P['taxus-baccata-topiary'].get('marketing') or {}).get('opportunities', [])])
 
@@ -652,6 +652,22 @@ class OwnerDecisions20261213(unittest.TestCase):
     def test_d10_hakonechloa_has_no_enjoy_opportunity_luzula_has(self):
         self.assertNotIn('enjoy', [o['intent'] for o in self.P['hakonechloa-macra']['marketing']['opportunities']])
         self.assertEqual([o['months'] for o in self.P['luzula-nivea']['marketing']['opportunities'] if o['intent'] == 'enjoy'], [[6, 7]])
+
+    def test_d4_october_is_possible_not_best_for_gaura_and_leucanthemum_becky(self):
+        for pid in ('gaura-whirling', 'leucanthemum-becky'):
+            r = self.P[pid]; self.assertEqual(r['planting']['forms']['container']['months']['10'], 'possible', pid)
+            for f in r['planting']['forms'].values(): self.assertNotEqual(f['months'].get('10'), 'best', pid)
+            for o in r['marketing']['opportunities']:
+                if o['intent'] in ('plant_now', 'plan_ahead'): self.assertNotIn(10, o['months'], (pid, o['intent']))
+            rr = approve_all(r); self.assertFalse(T.eligibility(rr, 10)['plant_now'], pid)
+            self.assertTrue(T.eligibility(rr, 3)['plant_now'], pid)
+
+    def test_d10_hakonechloa_has_no_monthly_flowering_item_so_no_enjoy_even_if_everything_is_accepted(self):
+        r = self.P['hakonechloa-macra']
+        self.assertEqual([i for i in r['interest']['items'] if i['type'] == 'flowering' and i['months']], [])
+        self.assertNotIn('enjoy', [o['intent'] for o in r['marketing']['opportunities']])
+        rr = approve_all(r); self.assertEqual([m for m in range(1, 13) if T.eligibility(rr, m)['enjoy']], [])
+        lz = approve_all(self.P['luzula-nivea']); self.assertEqual([m for m in range(1, 13) if T.eligibility(lz, m)['enjoy']], [6, 7])
 
     def test_everything_is_still_draft_with_no_approval_records(self):
         for pid, r in self.P.items():
