@@ -254,6 +254,69 @@ class ApproveCommand(Workspace):
             self.assertTrue(any(i.get('monthlyAcceptance') for i in d['interest']['items'])); self.assertEqual(self.audit()[-1]['action'], 'accept_months')
 
 
+
+class IndependentApprovalAndAuditStates(unittest.TestCase):
+    """Final rules: each relied-on section needs its OWN valid approval AND must match the digest the marketing approval was bound to. Audit keeps never / approved / invalidated apart."""
+    PID = 'lavandula-hidcote'
+
+    def months(self, r, key): return [m for m in range(1, 13) if ev(r, m)[key]]
+
+    def test_a_dependency_with_matching_content_but_no_approval_of_its_own_gives_nothing(self):
+        for dep, intents in (('planting', ('plant_now', 'plan_ahead')), ('interest', ('enjoy',))):
+            r = accepted(DOC['plants'][self.PID])
+            if dep == 'interest': r['marketing']['opportunities'].append(dict(intent='enjoy', months=[sorted(T.enjoy_months(r['interest']['items']))[0]], note='Editorial.'))
+            for n in sorted((dep, 'marketing'), key=lambda x: x == 'marketing'): stamp(r, n)
+            self.assertEqual(r['marketing']['approvedDeps'][dep], T.content_digest(r, dep))
+            self.assertTrue(any(self.months(r, i) for i in intents), dep)            # approved: works
+            r[dep]['status'] = 'draft'                                                # approval withdrawn, content and digest unchanged
+            for k in ('approvedHash', 'approvedOn', 'approval'): r[dep].pop(k, None)
+            for i in intents: self.assertEqual(self.months(r, i), [], (dep, i))
+            self.assertEqual(T.approval_state(r, dep), 'never_approved')
+
+    def test_three_plants_never_approved_interest_stays_off_and_is_reported_never_approved(self):
+        for pid in THREE:
+            r = approve_what_is_approvable(DOC['plants'][pid])
+            self.assertEqual(T.approval_state(r, 'interest'), 'never_approved', pid)
+            self.assertEqual(T.approval_state(r, 'planting'), 'approved', pid)
+            self.assertEqual(T.approval_state(r, 'marketing'), 'approved', pid)
+            self.assertEqual(self.months(r, 'enjoy') + self.months(r, 'enjoy_broad'), [], pid)
+            self.assertTrue(any(ev(r, m)['plant_now'] or ev(r, m)['plan_ahead'] for m in range(1, 13)), pid)
+            snap = X.build({**DOC, 'plants': {pid: r}})['plants'][pid]
+            self.assertNotIn('interest', snap, pid)
+
+    def test_states_never_approved_approved_invalidated(self):
+        r = accepted(DOC['plants'][self.PID]); ev_log = []
+        self.assertEqual(T.approval_state(r, 'planting', ev_log, self.PID), 'never_approved')
+        stamp(r, 'planting'); ev_log.append(dict(action='approve', plant=self.PID, section='planting'))
+        self.assertEqual(T.approval_state(r, 'planting', ev_log, self.PID), 'approved')
+        e = copy.deepcopy(r); next(iter(e['planting']['forms'].values()))['summary'] += ' (edited)'
+        self.assertEqual(T.approval_state(e, 'planting', ev_log, self.PID), 'invalidated')       # still marked approved, content changed
+        d = copy.deepcopy(e); d['planting']['status'] = 'draft'
+        for k in ('approvedHash', 'approvedOn', 'approval'): d['planting'].pop(k, None)
+        self.assertEqual(T.approval_state(d, 'planting', ev_log, self.PID), 'invalidated')       # returned to draft after an approval existed
+        self.assertEqual(T.approval_state(d, 'planting', [], self.PID), 'never_approved')
+
+    def test_the_audit_log_names_the_previous_approval_when_an_edit_voids_it(self):
+        ws = tempfile.mkdtemp()
+        try:
+            shutil.copytree(REPO / 'tools', Path(ws) / 'tools'); shutil.copytree(REPO / 'data', Path(ws) / 'data')
+            doc = json.loads((Path(ws) / 'data/timing.json').read_text()); r = doc['plants'][self.PID]
+            for n in ('planting',): stamp(r, n)
+            (Path(ws) / 'data/timing.json').write_text(json.dumps(doc, indent=1, ensure_ascii=False))
+            r2 = copy.deepcopy(r); next(iter(r2['planting']['forms'].values()))['summary'] += ' (edited)'
+            r2['planting']['status'] = 'draft'
+            for k in ('approvedHash', 'approvedOn', 'approval'): r2['planting'].pop(k, None)
+            (Path(ws) / 'rec.json').write_text(json.dumps(r2))
+            out = subprocess.run([sys.executable, str(Path(ws) / 'tools/timing_tool.py'), 'put', self.PID, str(Path(ws) / 'rec.json'), '--force'], capture_output=True, text=True, cwd=ws)
+            self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
+            lines = [json.loads(l) for l in (Path(ws) / 'data/timing-audit.jsonl').read_text().splitlines()]
+            v = [l for l in lines if l['action'] == 'voided' and l['section'] == 'planting']
+            self.assertEqual(len(v), 1); self.assertTrue(v[0]['previousApprovedOn']); self.assertTrue(v[0]['previousApprovedHash'])
+            got = json.loads((Path(ws) / 'data/timing.json').read_text())['plants'][self.PID]
+            self.assertEqual(got['planting']['status'], 'draft')
+        finally: shutil.rmtree(ws, ignore_errors=True)
+
+
 class FreshnessAndSync(Workspace):
     def test_check_passes_on_the_committed_snapshot_and_fails_when_stale(self):
         self.assertEqual(self.run_tool('export_timing.py', '--check').returncode, 0)

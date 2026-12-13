@@ -583,7 +583,8 @@ def cmd_put(a):
     for name in SECTIONS:
         was, now = old.get(name) or {}, rec.get(name) or {}
         if canon_json(_content(old, name)) != canon_json(_content(rec, name)) or bool(was) != bool(now):
-            audit('voided' if was.get('status') == 'approved' else 'draft_saved', plant=a.id, section=name, contentHash=content_digest(rec, name) if now else None)
+            extra = dict(previousApprovedOn=was.get('approvedOn'), previousApprovalRef=(was.get('approval') or {}).get('authorisation'), previousApprovedHash=was.get('approvedHash')) if was.get('status') == 'approved' else {}
+            audit('voided' if was.get('status') == 'approved' else 'draft_saved', plant=a.id, section=name, contentHash=content_digest(rec, name) if now else None, **extra)
     doc['plants'][a.id] = rec; doc['updated'] = datetime.date.today().isoformat()
     TIMING.write_text(dump(doc), encoding='utf-8'); print(f'{a.id}: draft saved ({rec["research"]["status"]})')
 
@@ -596,6 +597,26 @@ def audit(action, **kw):
     """Append-only record of edits and approval decisions (git history keeps it tamper-evident). One JSON object per line."""
     line = json.dumps(dict(at=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), action=action, **kw), ensure_ascii=False, sort_keys=True)
     with AUDIT.open('a', encoding='utf-8') as fh: fh.write(line + '\n')
+
+
+def audit_events():
+    if not AUDIT.exists(): return []
+    out = []
+    for line in AUDIT.read_text(encoding='utf-8').splitlines():
+        try: out.append(json.loads(line))
+        except ValueError: pass
+    return out
+
+
+def approval_state(rec, name, events=(), pid=None):
+    """The research record and the audit log keep three states apart for one plant section (the exported snapshot only ever carries 'approved'):
+      'approved'        status approved and still valid (hash matches, no blocking conflict, not weak);
+      'invalidated'     was approved at some point (an `approve` event in the audit log) but is now a draft, or is marked approved while its content no longer matches its hash;
+      'never_approved'  no approval has ever been recorded for it."""
+    sec = (rec or {}).get(name)
+    if isinstance(sec, dict) and sec.get('status') == 'approved':
+        return 'approved' if valid_approval(rec, name) else 'invalidated'
+    return 'invalidated' if any(e.get('action') == 'approve' and e.get('section') == name and e.get('plant') == pid for e in events) else 'never_approved'
 
 
 def audit_errors():
