@@ -47,7 +47,9 @@
       h += '<ul class="ptKey">' + [["best", best], ["possible", pos], ["unsuitable", uns], ["unknown", unk]].filter(x => x[1].length).map(([st, ms]) => '<li><span class="ptDot pt-' + st + '"></span><b>' + STATES[st] + ":</b> " + esc(span(ms)) +
         (st === "unknown" ? ' <span class="ptSub">(not stated by the sources, not the same as unsuitable)</span>' : "") + "</li>").join("") + "</ul>";
       if (f.summary) h += '<p class="ptNote">' + esc(f.summary) + "</p>";
-      for (const [st, b] of Object.entries(f.basis || {})) h += '<p class="ptBasis"><b>' + STATES[st] + "</b> " + level(b.level) + (b.note ? " · " + esc(b.note) : "") + (src(rec, b.sources) ? ' <span class="ptSrc">' + src(rec, b.sources) + "</span>" : "") + "</p>";
+      const bs = Object.entries(f.basis || {}); if (bs.length) h += '<details class="ptSub2"><summary>Evidence for these months</summary>';
+      for (const [st, b] of bs) h += '<p class="ptBasis"><b>' + STATES[st] + "</b> " + level(b.level) + (b.note ? " · " + esc(b.note) : "") + (src(rec, b.sources) ? ' <span class="ptSrc">' + src(rec, b.sources) + "</span>" : "") + "</p>";
+      if (bs.length) h += "</details>";
       h += "</div>";
     }
     if ((s.conditions || []).length) h += '<h5>Conditions to check</h5><ul class="ptList">' + s.conditions.map(c => "<li><b>" + esc(reg("conditions", c.key)) + ":</b> " + esc(c.text) + " " + level(c.level) + (src(rec, c.sources) ? ' <span class="ptSrc">' + src(rec, c.sources) + "</span>" : "") + "</li>").join("") + "</ul>";
@@ -102,11 +104,11 @@
     const rec = recOf(p);
     if (!rec) { box.innerHTML = '<section class="ptSecBox"><h3>Seasonality</h3><p class="ptEmpty">This plant has no timing record.</p></section>'; return; }
     const st = k => (rec[k] && rec[k].status === "approved") ? "Approved" + (rec[k].approvedOn ? " " + esc(rec[k].approvedOn) : "") : "Not approved (draft or not recorded)";
-    const group = (title, ok, body) => '<h4>' + title + " " + badge(ok) + "</h4>" + body;
+    const group = (title, ok, body, open) => '<details class="ptGrp"' + (open ? " open" : "") + "><summary><h4>" + title + " " + badge(ok) + "</h4></summary>" + body + "</details>";
     box.innerHTML = '<section class="ptSecBox"><details class="ptDet"><summary><h3>Seasonality</h3><span class="ptHead">' + esc(headline(rec)) + "</span></summary>" +
       '<div class="ptStatus"><span>Planting: ' + st("planting") + "</span><span>Interest: " + st("interest") + "</span><span>Marketing: " + st("marketing") + "</span><span>Safety: " + st("safety") + "</span></div>" +
-      group("Planting windows", !!sec(rec, "planting"), planting(rec)) + group("Seasonal interest", !!sec(rec, "interest"), interest(rec)) + group("Marketing Studio opportunities", !!sec(rec, "marketing"), marketing(rec)) +
-      group("Safety", !!sec(rec, "safety"), safety(rec)) + "<h4>Sources</h4>" + evidence(rec) +
+      group("Planting windows", !!sec(rec, "planting"), planting(rec), true) + group("Seasonal interest", !!sec(rec, "interest"), interest(rec), true) + group("Marketing Studio opportunities", !!sec(rec, "marketing"), marketing(rec)) +
+      group("Safety", !!sec(rec, "safety"), safety(rec)) + group("Sources", true, evidence(rec)).replace('<span class="ptBadge ok">Approved</span>', "") +
       '<p class="ptFoot">UK national guidance. “Stated by a source” means a cited page says it; “Editorial interpretation” is our reading of source wording, approved by the owner. Read-only view of data/timing-approved.json.</p></details></section>';
   };
   document.addEventListener("DOMContentLoaded", () => { const dlg = $("#dlg"); if (dlg && !$("#timingBox")) { const box = document.createElement("div"); box.id = "timingBox"; const rule = dlg.querySelector(".rule"); rule.parentNode.insertBefore(box, rule); } });

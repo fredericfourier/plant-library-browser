@@ -68,7 +68,7 @@ class UI(unittest.TestCase):
 
     def show(self, pid):
         self.page.evaluate('id => openPlant(id)', pid); self.page.wait_for_selector('#timingBox .ptSecBox')
-        self.page.evaluate('document.querySelector("#timingBox details").open = true')
+        self.page.evaluate('document.querySelectorAll("#timingBox details").forEach(d => d.open = true)')
         return ' '.join(self.page.inner_text('#timingBox').split())
 
     def test_every_plant_follows_the_approved_snapshot(self):
@@ -111,6 +111,14 @@ class UI(unittest.TestCase):
         self.page.evaluate('id => openPlant(id)', 'salvia-caradonna'); self.page.wait_for_selector('#timingBox .ptSecBox')
         self.assertFalse(self.page.evaluate('document.querySelector("#timingBox details").open'))
         self.page.click('#timingBox summary'); self.assertTrue(self.page.evaluate('document.querySelector("#timingBox details").open'))
+
+    def test_detail_groups_are_collapsible_with_planting_and_interest_open_first(self):
+        self.open(view={'width': 390, 'height': 800}); self.page.evaluate('id => openPlant(id)', 'salvia-caradonna'); self.page.wait_for_selector('#timingBox .ptSecBox')
+        self.page.click('#timingBox summary')
+        st = self.page.evaluate('[...document.querySelectorAll("#timingBox details.ptGrp")].map(d => [d.querySelector("h4").innerText.split("\\n")[0].trim(), d.open])')
+        self.assertEqual([n for n, o in st if o], ['PLANTING WINDOWS', 'SEASONAL INTEREST']); self.assertEqual(len(st), 5)
+        self.assertFalse(self.page.evaluate('document.querySelector("#timingBox details.ptSub2").open'))       # evidence notes are folded away
+        self.assertIn('Best planting', self.page.locator('.card[data-id="salvia-caradonna"] .ptRow').inner_text())    # the card keeps its summary line
 
     def test_missing_file_degrades_to_a_notice(self):
         self.open(timing_text=''); self.page.evaluate('id => openPlant(id)', json.loads((REPO / 'data/plants.json').read_text())['plants'][0]['id']); self.page.wait_for_selector('#timingBox .ptSecBox')
