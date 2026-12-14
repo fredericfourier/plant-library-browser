@@ -1,0 +1,23 @@
+{
+ "schema": "plant-care-approved/1",
+ "file": "care-approved.json",
+ "sha256": "34e835a3167f5d7c7c350d9ad0d4cb93792a44793a37a9c9d71b0fdb8a8b2e94",
+ "bytes": 301359,
+ "plants": 108,
+ "items": 275,
+ "updated": "2026-12-14",
+ "sourceSha256": "faaa5f21991ee4d295238046cdb9b4c52385282fce9a6d8f36711b9e5472112a",
+ "byTiming": {
+  "seasonal": 94,
+  "condition": 11,
+  "ongoing": 37,
+  "general": 133
+ },
+ "byWeather": {
+  "none": 254,
+  "wording_conditional": 19,
+  "check_suggested": 2,
+  "check_required": 0
+ },
+ "approvedUnclassifiedSkipped": 0
+}

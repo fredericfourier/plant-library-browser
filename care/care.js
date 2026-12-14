@@ -1,5 +1,5 @@
 /* Plant care and engine availability for the Plant Browser (static page: nothing is written to the repository from here).
-   Data:  data/care.json                 care items per permanent plant id + a `general` list   (schema plant-care/1)
+   Data:  data/care.json                 care items per permanent plant id + a `general` list   (schema plant-care/2)
           data/engine/preview.json, live.json   engine eligibility snapshots (schema engine-eligibility/1); missing, stale or inconsistent -> Unknown
    Edits are kept in this browser (localStorage) and saved with "Download care.json"; tools/care_tool.py apply writes them to the repository.
    Hash and validation rules must match tools/care_tool.py (content_hash, validate) and tools/engine_snapshot.py (validate, assess). See docs/PLANT_CARE.md. */
@@ -56,7 +56,7 @@
 
   /* ---- loading ---- */
   async function loadCare() {
-    S.care = { schema: "plant-care/1", general: [], plants: {} }; S.baseSha = null;
+    S.care = { schema: "plant-care/2", general: [], plants: {} }; S.baseSha = null;
     try {
       const r = await fetch("./data/care.json", { cache: "no-store" });
       if (r.ok) {
@@ -172,6 +172,15 @@
     const src = it.source || {}, link = src.url ? '<a target="_blank" rel="noopener" href="' + esc(src.url) + '">' + esc(src.label) + " ↗</a>" : esc(src.label);
     return '<li class="pcItem approved"><div class="pcItemTop"><b>' + esc((TASKS[it.task] || [it.task])[0]) + '</b><span class="pcWhen">' + esc(timing(it)) + "</span></div><p>" + esc(it.text) + '</p><div class="pcSrc">Source: ' + link + "</div></li>";
   }
+  /* Timing classification (editorial view only; it is set by tools/care_tool.py classify, never in the browser, and it is not shown to the public). */
+  const TIMING_LABEL = { seasonal: "Seasonal", condition: "Condition-based", ongoing: "Ongoing", general: "General / no timing" };
+  const WEATHER_LABEL = { none: "no weather check", wording_conditional: "wording already conditional", check_suggested: "weather check suggested", check_required: "weather check required" };
+  function timingLine(it, st) {
+    if (!EDITORIAL) return "";
+    if (it.timing && it.timingApproval && st === "approved") return '<div class="pcSrc pcTiming">Timing: <b>' + esc(TIMING_LABEL[it.timing] || it.timing) + "</b> · " + esc(WEATHER_LABEL[it.weather] || it.weather) + " · classification approved " + esc(it.timingApproval.on || "") + "</div>";
+    if (st === "approved") return '<div class="pcNote warn pcTiming">No approved timing classification: held by the Control Centre until <code>care_tool.py classify</code> is run.</div>';
+    return it.timing ? '<div class="pcSrc pcTiming">Proposed timing: ' + esc(TIMING_LABEL[it.timing] || it.timing) + " (not approved)</div>" : "";
+  }
   function itemHtml(it, pid) {
     if (!EDITORIAL) return publicItemHtml(it);
     if (S.editing === it.id) return formHtml(it, pid);
@@ -182,7 +191,7 @@
       (it.status === "approved" && !it._invalid ? '<button type="button" class="pcBtn" data-act="draft" data-id="' + esc(it.id) + '">Return to draft</button>' : hasBlocking(it) ? '<button type="button" class="pcBtn" disabled title="Resolve the catalogue conflict first (Edit)">Approve</button>' : '<button type="button" class="pcBtn primary" data-act="approve" data-id="' + esc(it.id) + '">Approve</button>') +
       (it.status === "draft" || it._invalid ? '<button type="button" class="pcBtn" data-act="delete" data-id="' + esc(it.id) + '">' + (S.confirm === it.id ? "Confirm delete" : "Delete") + "</button>" : "") + "</div>" + (hasBlocking(it) ? '<div class="pcNote warn">Cannot be approved yet: it conflicts with the catalogue. Edit it so the wording agrees with the catalogue (or after the catalogue is corrected) and tick "conflict resolved".</div>' : "") : "";
     return '<li class="pcItem ' + st + '" data-item="' + esc(it.id) + '"><div class="pcItemTop"><b>' + esc((TASKS[it.task] || [it.task])[0]) + '</b><span class="pcWhen">' + esc(timing(it)) + '</span><span class="pcBadge ' + st + '">' +
-      (st === "approved" ? "Approved " + esc(it.approvedOn || "") : st === "invalid" ? "Approval void: edited" : "Draft") + "</span></div><p>" + esc(it.text) + '</p><div class="pcSrc">Source: ' + link + "</div>" + flags + acts + "</li>";
+      (st === "approved" ? "Approved " + esc(it.approvedOn || "") : st === "invalid" ? "Approval void: edited" : "Draft") + "</span></div><p>" + esc(it.text) + '</p><div class="pcSrc">Source: ' + link + "</div>" + timingLine(it, st) + flags + acts + "</li>";
   }
   function formHtml(it, pid) {
     const src = it.source || {};
@@ -259,7 +268,7 @@
         Object.assign(it, { task: v.task, months: v.months, text: v.text, source: { ...v.source, ...(it.source && it.source.note ? { note: it.source.note } : {}) } });
         if (v.season) it.season = v.season; else delete it.season;
         if (v.resolved) { it.flags = (it.flags || []).filter(x => !BLOCKING.includes(x)); if (!it.flags.length) delete it.flags; }
-        if (before !== null && before !== hashInput(it)) { it.status = "draft"; delete it.approvedHash; delete it.approvedOn; delete it._invalid; toast("Edited: the approval was removed and the item is a draft again"); }
+        if (before !== null && before !== hashInput(it)) { it.status = "draft"; delete it.approvedHash; delete it.approvedOn; delete it.timingApproval; delete it._invalid; toast("Edited: the approval was removed and the item is a draft again"); }
       }
       S.editing = null; return changed();
     }
@@ -270,7 +279,7 @@
       try { it.approvedHash = await contentHash(it); } catch (e) { toast(e.message); return; }
       it.status = "approved"; it.approvedOn = today(); delete it._invalid; toast("Approved"); return changed();
     }
-    if (a === "draft") { it.status = "draft"; delete it.approvedHash; delete it.approvedOn; delete it._invalid; return changed(); }
+    if (a === "draft") { it.status = "draft"; delete it.approvedHash; delete it.approvedOn; delete it.timingApproval; delete it._invalid; return changed(); }
     if (a === "delete") {
       if (S.confirm !== id) { S.confirm = id; return refresh(); }
       const list = owner ? S.care.plants[owner] : S.care.general; list.splice(list.indexOf(it), 1); if (owner && !list.length) delete S.care.plants[owner]; S.confirm = null; return changed();
@@ -283,8 +292,10 @@
   }
   function download() {
     const canon = it => { const o = { id: it.id, task: it.task, months: [...it.months].sort((a, b) => a - b) }; if (it.season) o.season = it.season; o.text = it.text; o.source = it.source; o.status = it._invalid ? "draft" : it.status;   // a void approval is saved as a draft
-      if (o.status === "approved") { o.approvedHash = it.approvedHash; o.approvedOn = it.approvedOn; } if (it.flags && it.flags.length) o.flags = it.flags; return o; };
-    const doc = { schema: "plant-care/1", updated: today(), baseSha256: S.baseSha, general: S.care.general.map(canon), plants: {} };
+      if (o.status === "approved") { o.approvedHash = it.approvedHash; o.approvedOn = it.approvedOn; } if (it.timing) o.timing = it.timing; if (it.weather) o.weather = it.weather; if (it.keep && it.keep.length) o.keep = it.keep;
+      if (o.status === "approved" && it.timingApproval) o.timingApproval = it.timingApproval;   // a classification is only carried while its wording approval is valid
+      if (it.flags && it.flags.length) o.flags = it.flags; return o; };
+    const doc = { schema: "plant-care/2", updated: today(), baseSha256: S.baseSha, general: S.care.general.map(canon), plants: {} };
     for (const k of Object.keys(S.care.plants).sort()) if (S.care.plants[k].length) doc.plants[k] = S.care.plants[k].map(canon);
     const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(doc, null, 1) + "\n"], { type: "application/json" })); a.download = "care.json";
     document.body.appendChild(a); a.click(); a.remove(); toast("Downloaded care.json: apply it with tools/care_tool.py apply");

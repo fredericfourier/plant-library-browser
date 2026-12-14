@@ -46,7 +46,9 @@ jobs:
         run: |
           python3 tools/care_tool.py check
           python3 tools/engine_snapshot.py check
+          python3 tools/export_care.py --check
           python3 tools/test_care_tool.py
+          python3 tools/test_export_care.py
           python3 tools/test_engine_snapshot.py
       - name: Plant timing data (Marketing Studio seasonal facts)
         run: |
