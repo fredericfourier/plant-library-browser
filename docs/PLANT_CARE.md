@@ -5,7 +5,7 @@ Edits are made in the browser, downloaded as a file, applied with a small script
 
 Nothing here changes `data/plants.json` (generated from the private catalogue), plant ids, the engine, the PDFs or any approval of artwork.
 
-## 1. Care data: `data/care.json` (schema `plant-care/1`)
+## 1. Care data: `data/care.json` (schema `plant-care/2`)
 
 ```json
 { "schema": "plant-care/1", "updated": "2026-12-03",
@@ -85,3 +85,54 @@ Retrieving a snapshot from the running Preview or Live service needs an endpoint
 ## 5. Checks
 `python3 tools/care_tool.py check`, `python3 tools/engine_snapshot.py check`, and the tests `tools/test_care_tool.py`, `tools/test_engine_snapshot.py` (stdlib, run in CI) and
 `tools/test_care_ui.py` (Playwright + Chromium; skipped when unavailable; set `CHROMIUM_EXE` to point at a Chromium binary).
+
+## 6. Timing classification and weather sensitivity (schema `plant-care/2`)
+
+Every approved care item carries an owner-approved **timing category** and a separate **weather sensitivity**. Both are stored per item. Nothing infers them from the task name or from keywords at run time.
+
+### The four timing categories (`timing`)
+
+| Value | Meaning | Publishing window |
+|---|---|---|
+| `seasonal` | The advice belongs to a named season or calendar period. | Needs the item's own approved `months`. No months means HOLD. The `season` hint is never a window. |
+| `condition` | The advice is triggered by something observed (mildew, damage, unwanted runners). | None needed. The trigger stays in the wording. |
+| `ongoing` | Recurring maintenance (deadheading, tidying after a flush). | The plant's approved **interest** (flowering) months from `data/timing-approved.json`. Never planting months. No approved interest months means HOLD. |
+| `general` | Soil, exposure, habit, establishment, long-term advice. | None needed. |
+
+What the categories do not mean:
+
+- `general` does not mean unsupported or unconditional. Source, safety and content checks still apply, and qualifiers ("in dry spells", "on well-drained soil", "if necessary") stay in the published meaning.
+- `condition` does not mean safe in every circumstance. The caption must keep the trigger.
+- `ongoing` months decide when a post may be published. They do not change the advice: deadheading is not only possible in those months.
+- `seasonal` needs its own approved window. It is never borrowed from flowering or planting months, and flowering months are never used as planting months or the reverse.
+
+A care item with no valid classification is **unclassified**. Consumers treat it as held.
+
+### Weather sensitivity (`weather`)
+
+`none`, `wording_conditional` (the wording already states the condition), `check_suggested` (local weather could matter; never an automatic block) and `check_required` (supported by the schema; no record uses it). Weather is decided separately from timing and never replaces approved horticultural timing. A national forecast is not a reliable guide to a particular garden.
+
+### Establishment wording (`keep`)
+
+An item may list `keep` phrases that must stay in any caption built from it (for example "first summer", "until established", "in dry spells"). They are 26 of the 275 notes today, mostly establishment watering. A caption that loses one of them must be held for editorial review.
+
+### Approval, hashes and versioning
+
+- `approvedHash` still covers the wording only (task, months, season hint, text, source). The timing field does not change it, so the 275 wording approvals and their provenance stay valid.
+- The classification has its own approval: `timingApproval {hash, on, authorisation}`, where `hash` binds the category, weather and `keep` list to the item's `approvedHash`. Editing the wording, or the classification, voids it, and the browser drops it when an approved item is edited.
+- `python3 tools/care_tool.py classify --file <list.json> --authorisation "<sentence>"` previews; add `--apply` to write. The browser editor cannot set a classification.
+- The 2026-12-14 owner decisions are in `data/care-source/care_timing_classification_2026-12-14.json` (275 records, owner decision groups D-G1 to D9B, including the D3 Geranium override to `ongoing`).
+- `python3 tools/care_tool.py check` fails when an approved item has no valid classification.
+
+### Snapshot for the Control Centre
+
+`python3 tools/export_care.py` writes `data/care-approved.json` and `data/care-approved.manifest.json`: only approved, hash-valid and classified items, byte-stable. The export fails closed if `care.json` is invalid. `--check` (run in CI) fails when the committed snapshot is out of date. The Control Centre pins a snapshot by PLB commit and SHA-256, like the timing and price snapshots.
+
+### Adding or changing a classification
+
+1. Edit or add the entry in a classification list file, with the reason.
+2. `classify --file ... --authorisation "..."` to preview, then `--apply`.
+3. `export_care.py`, then run the tests and commit the changed files together.
+4. The Control Centre picks the change up only through a reviewed PR that re-pins the snapshot.
+
+Plant now (planting suitability and timing) is a different mechanism and is not affected by any of this.

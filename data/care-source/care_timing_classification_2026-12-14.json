@@ -1,0 +1,2432 @@
+{
+ "schema": "care-timing-classification/1",
+ "decidedOn": "2026-12-14",
+ "authorisation": "Owner decisions of 2026-12-14 on the care-note timing classification (groups D-G1, D-MID, D3 override to ongoing, D4, D5, D6, D7, D8, D9, D9B), recorded in OWNER_DECISIONS.md of the final classification package; implementation authorised by the owner on 2026-12-14.",
+ "package": {
+  "name": "79738785-8376_CARE_NOTE_CLASSIFICATION_FINAL_OWNER_DECISIONS_APPLIED.zip",
+  "sha256": "000cbddc879ede8d267a03499a08a1241f502dfec09ecd2fddaa6bdd26f96133"
+ },
+ "about": "Owner-approved classification of the 275 approved care notes. Read by tools/care_tool.py classify, which writes timing, weather and timingApproval onto each care item. Not read at run time. Categories: seasonal, condition, ongoing, general. keep = phrases a caption must preserve (establishment advice).",
+ "records": [
+  {
+   "careId": "acanthus-mollis-9dab8d",
+   "plantId": "acanthus-mollis",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "2c73e26cbe993adddb29c837199def3bdfaab1a8d8822a55f2fdfb9b59e7fae7",
+   "confidence": "high"
+  },
+  {
+   "careId": "acanthus-mollis-e5b9ad",
+   "plantId": "acanthus-mollis",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "76ecb06421d472c6e9e11821e5410bfc013453c05f12e20832bce5ec00c09cea",
+   "confidence": "high"
+  },
+  {
+   "careId": "acanthus-mollis-91fedb",
+   "plantId": "acanthus-mollis",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "b87213645397cfa39f832a747252c6b333b695d44abf4baba803f8c77dfdee8d",
+   "confidence": "medium"
+  },
+  {
+   "careId": "acanthus-mollis-6c61df",
+   "plantId": "acanthus-mollis",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "7d61ed38e0a7be020963665e544f6158c33c0c0174cd127803c869ab73f1997f",
+   "confidence": "medium"
+  },
+  {
+   "careId": "achillea-moonshine-522561",
+   "plantId": "achillea-moonshine",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "37a86db6276664c3145c4791c85d9eabf5cc57e6ed6ecaad37f92c2ea120f2e1",
+   "confidence": "high"
+  },
+  {
+   "careId": "achillea-moonshine-bc118c",
+   "plantId": "achillea-moonshine",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "bba0302225aa8d062e8e562cab804575c1e0745a4496ed73977b68a73141fde4",
+   "confidence": "medium"
+  },
+  {
+   "careId": "achillea-moonshine-8421a5",
+   "plantId": "achillea-moonshine",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "e1e39e3373f583fcf8fc9bcf78bc522f68baba6c9df923ea94c7b7136bc1a3cf",
+   "confidence": "high"
+  },
+  {
+   "careId": "achillea-terracotta-b5ec99",
+   "plantId": "achillea-terracotta",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "89367f4772cca713fdebbf5a671e2fc6924b67bc31d00c4eac4990797643e188",
+   "confidence": "high"
+  },
+  {
+   "careId": "achillea-terracotta-c083fc",
+   "plantId": "achillea-terracotta",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "7d9f06852dad89e5ac464bbc8f6d2704cf984e4ac62fb7afc5d8a523724e2996",
+   "confidence": "medium"
+  },
+  {
+   "careId": "achillea-terracotta-156344",
+   "plantId": "achillea-terracotta",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "0092bec11a3b69c1e78131faad57bd63ca5e9f2523024eaa87e2f0bcb3a05321",
+   "confidence": "high"
+  },
+  {
+   "careId": "achillea-walther-funcke-f0abd6",
+   "plantId": "achillea-walther-funcke",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "ed6dcb11dcb12fa6adac1934c479553ddb36745bbf558538807bd4246b0cf8ca",
+   "confidence": "high"
+  },
+  {
+   "careId": "achillea-walther-funcke-dc4a73",
+   "plantId": "achillea-walther-funcke",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "049097d036e7a39f250e8557e7aa90a2b4a25b476f3d80f1df7534a72ac1a56a",
+   "confidence": "medium"
+  },
+  {
+   "careId": "achillea-walther-funcke-739d09",
+   "plantId": "achillea-walther-funcke",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "e0db737dfd646647e02880f87545c8652c5679044cecefca7d0f7d5b87d58527",
+   "confidence": "high"
+  },
+  {
+   "careId": "agastache-blackadder-3b91a6",
+   "plantId": "agastache-blackadder",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "31ad77ecc50f6f01aa86591e733db8e2503b1ff4112dea9d34ba8b9d3d960216",
+   "confidence": "high"
+  },
+  {
+   "careId": "agastache-blackadder-688bb1",
+   "plantId": "agastache-blackadder",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "7c979020c585dc25a84aa19d6b72e31829e7514d54bec30261d36bfe4d02293d",
+   "confidence": "high"
+  },
+  {
+   "careId": "alcea-rosea-halo-white-3d2879",
+   "plantId": "alcea-rosea-halo-white",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "ce1dbfc660ba5e623923e7aa843a5c58d82618a5fbc9418e69294948e66b0725",
+   "confidence": "high"
+  },
+  {
+   "careId": "alcea-rosea-halo-white-551bb6",
+   "plantId": "alcea-rosea-halo-white",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "907a70fc316b686908067a084e10f055cc280d7a73af75f5a3f6d9fc774e457d",
+   "confidence": "medium"
+  },
+  {
+   "careId": "alcea-rosea-halo-white-73f9ec",
+   "plantId": "alcea-rosea-halo-white",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "4f84da4898e984b0efdd79d41b634698e555a954c3672cd74c928d5ba55f3e9f",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "alchemilla-mollis-83ad16",
+   "plantId": "alchemilla-mollis",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "eed5b46b6956f9f64e442339036597291aa127b743d225036f8037efc5fe54d8",
+   "confidence": "medium"
+  },
+  {
+   "careId": "allium-purple-sensation-69bb29",
+   "plantId": "allium-purple-sensation",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "2dd90edad9500d029eb7cb668d068c9b636263282059b5a22b456e52a39a4394",
+   "confidence": "high"
+  },
+  {
+   "careId": "allium-purple-sensation-5c2345",
+   "plantId": "allium-purple-sensation",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "b7433e943a44d8e7a5a6980393f39d7e72d7dc47ad81585fde5daba550756953",
+   "ownerDecisionGroup": "D9",
+   "ownerDecision": "accepted",
+   "confidence": "low"
+  },
+  {
+   "careId": "anemone-hadspen-49defe",
+   "plantId": "anemone-hadspen",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "e258e033ad6e2ac214e44b81871a473cebd268f6184556306e17a17c0b2c1446",
+   "confidence": "high"
+  },
+  {
+   "careId": "anemone-hadspen-58875e",
+   "plantId": "anemone-hadspen",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "17f54320774af851e1b950f5fb2a269af2ad6adec03e00c374519a02094901ec",
+   "confidence": "high"
+  },
+  {
+   "careId": "anemone-hadspen-bb6761",
+   "plantId": "anemone-hadspen",
+   "timing": "condition",
+   "weather": "none",
+   "careHash": "aeac59332740041e0d890c19fde462a5d5be8615d7ffea7b465adcb79231f35f",
+   "confidence": "medium"
+  },
+  {
+   "careId": "anemone-honorine-a96147",
+   "plantId": "anemone-honorine",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "e8d54a11cc5f1dff190ab4b737c464527d96a19b186574a21dcba5f80d455d08",
+   "confidence": "high"
+  },
+  {
+   "careId": "anemone-honorine-2b0473",
+   "plantId": "anemone-honorine",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "11d19136e804128da854a627e21d5218ec150b4747a97ac05a4caa5cde629bd6",
+   "confidence": "high"
+  },
+  {
+   "careId": "anemone-honorine-6ae4d1",
+   "plantId": "anemone-honorine",
+   "timing": "condition",
+   "weather": "none",
+   "careHash": "b3d38aad5a38e23f3e01cee42a16d987bd272a831c8500600c0d3da74168e944",
+   "confidence": "medium"
+  },
+  {
+   "careId": "aquilegia-vulgaris-nora-barlow-0bb29b",
+   "plantId": "aquilegia-vulgaris-nora-barlow",
+   "timing": "condition",
+   "weather": "none",
+   "careHash": "aac27924ef0ee4a38773e46185f02b098e87854a023ed00a58188afaf157c66c",
+   "confidence": "high"
+  },
+  {
+   "careId": "aquilegia-vulgaris-nora-barlow-5be348",
+   "plantId": "aquilegia-vulgaris-nora-barlow",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "a17f46b730acc764ab8a6920b09b8aff6610471026fa252f37caf11fc0f84837",
+   "confidence": "medium"
+  },
+  {
+   "careId": "aruncus-dioicus-645d23",
+   "plantId": "aruncus-dioicus",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "3805f0268a58a2cc6d2548a707dd09f0c5cadab6f41cdaa2f4f4bbbf0f1977d8",
+   "confidence": "high"
+  },
+  {
+   "careId": "aster-little-carlow-34fc3d",
+   "plantId": "aster-little-carlow",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "26cdcc37b3220dfc9823de8f410fdd025c2cc6052cabc29f007d6d3d08d5cee2",
+   "confidence": "high"
+  },
+  {
+   "careId": "aster-little-carlow-68203d",
+   "plantId": "aster-little-carlow",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "9da50bb6de2316e13b40290c3009ab0d096b9a4ad9be9fd18686f072d086aa53",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "aster-little-carlow-2747a1",
+   "plantId": "aster-little-carlow",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "a1c1b986415509170d1d15ec468b1b9743b3aa805cf19f86ba86619af7408c0c",
+   "confidence": "high"
+  },
+  {
+   "careId": "aster-little-carlow-aa1c95",
+   "plantId": "aster-little-carlow",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "3a092a750fc781cda1359b012680de4c865c11420303e0deceb2fb639b7b4259",
+   "confidence": "medium"
+  },
+  {
+   "careId": "aster-monch-df4584",
+   "plantId": "aster-monch",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "26cdcc37b3220dfc9823de8f410fdd025c2cc6052cabc29f007d6d3d08d5cee2",
+   "confidence": "high"
+  },
+  {
+   "careId": "aster-monch-704187",
+   "plantId": "aster-monch",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "fc2146342dc271c0457279eb85b7c46b3a240f313e3beed471fc58be4fbbeb0b",
+   "confidence": "high"
+  },
+  {
+   "careId": "aster-monch-146f45",
+   "plantId": "aster-monch",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "a1c1b986415509170d1d15ec468b1b9743b3aa805cf19f86ba86619af7408c0c",
+   "confidence": "high"
+  },
+  {
+   "careId": "aster-monch-20fba8",
+   "plantId": "aster-monch",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "3a092a750fc781cda1359b012680de4c865c11420303e0deceb2fb639b7b4259",
+   "confidence": "medium"
+  },
+  {
+   "careId": "astilbe-weisse-gloria-38a193",
+   "plantId": "astilbe-weisse-gloria",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "1fd6f090c27da67a3d46f4a0c1412d29d69e464fa6a7a7369f780d27454d543f",
+   "confidence": "medium"
+  },
+  {
+   "careId": "astilbe-weisse-gloria-7a4cec",
+   "plantId": "astilbe-weisse-gloria",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "f9d5721ff599696b302d627004859414aaa4fbff1a37186b82b2de02e3053861",
+   "confidence": "medium"
+  },
+  {
+   "careId": "astrantia-major-b099e1",
+   "plantId": "astrantia-major",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "0daeba6ca4d55574be9fe5ca2c20fe16af20d35d0c6718f4a89070602b89a91a",
+   "confidence": "high"
+  },
+  {
+   "careId": "astrantia-major-54c423",
+   "plantId": "astrantia-major",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "1b7fb08e33b04a4f1d241e0421e021670bd97f8b73842b714e98f44eb787cb63",
+   "confidence": "medium"
+  },
+  {
+   "careId": "bergenia-bressingham-white-a4a30f",
+   "plantId": "bergenia-bressingham-white",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "66e13aff0c9588b6c2c6db6b1b87840e01d8fc9a40b83a70736a323462627608",
+   "keep": [
+    "new plants",
+    "in dry spells",
+    "in long dry spells"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "bergenia-bressingham-white-92202c",
+   "plantId": "bergenia-bressingham-white",
+   "timing": "condition",
+   "weather": "none",
+   "careHash": "a21093bf4e7c5b83a3611bb08b3180db8ca4b32b9d6ac408a5757996535b63f4",
+   "ownerDecisionGroup": "D8",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "bergenia-bressingham-white-399c3f",
+   "plantId": "bergenia-bressingham-white",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "caab5f8e6c84658344a03915059a35a1d8412b1a8a219494820be4ed43ad056d",
+   "confidence": "medium"
+  },
+  {
+   "careId": "bergenia-bressingham-white-d27c15",
+   "plantId": "bergenia-bressingham-white",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "204caa9e42564e497d7510797d0031489b2f21b356d125fedc89368a80217be8",
+   "confidence": "high"
+  },
+  {
+   "careId": "bergenia-bressingham-white-7902d6",
+   "plantId": "bergenia-bressingham-white",
+   "timing": "condition",
+   "weather": "none",
+   "careHash": "5ded8c2432518ec66489d55372488ec9bba5c936dfea5ee00ab90e84a59870d6",
+   "confidence": "medium"
+  },
+  {
+   "careId": "betonica-officinalis-hummelo-867afa",
+   "plantId": "betonica-officinalis-hummelo",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "779f6b446bd6d11cd9a88aebef89335655a2031ad039006e54f6ecc0ca9097fb",
+   "confidence": "high"
+  },
+  {
+   "careId": "betonica-officinalis-hummelo-7335fd",
+   "plantId": "betonica-officinalis-hummelo",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "89887994f2b21338a060242d45e9f331f555afafce5a3422de8d4e11b8230c0e",
+   "confidence": "high"
+  },
+  {
+   "careId": "briza-media-f52353",
+   "plantId": "briza-media",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "006e02eb95874500092b786c29bf167402fbf4fff248dd4e78f8a5d37f4376a4",
+   "confidence": "high"
+  },
+  {
+   "careId": "brunnera-jack-frost-30da85",
+   "plantId": "brunnera-jack-frost",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "06eb99566f481ec3614a2506db8afc2c6384a62ac51725cf079dbd886d267ed4",
+   "confidence": "high"
+  },
+  {
+   "careId": "calamagrostis-karl-foerster-7b6701",
+   "plantId": "calamagrostis-karl-foerster",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "2ffb95c43c21394b57a8dba3dd8404c54020c3f0502683dda4132852ea7484a3",
+   "confidence": "high"
+  },
+  {
+   "careId": "calamagrostis-karl-foerster-ee47a1",
+   "plantId": "calamagrostis-karl-foerster",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "3dc5029c6a7548b6319188b7ed4b6874f46717c01951baa2056b586e4cf6b28a",
+   "confidence": "high"
+  },
+  {
+   "careId": "campanula-lactiflora-prichards-variety-a0659f",
+   "plantId": "campanula-lactiflora-prichards-variety",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "53c17b6f1acbc441d15366b726758cb2affca8f758eb8777f11ea084b96e1e14",
+   "ownerDecisionGroup": "D-MID",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "campanula-lactiflora-prichards-variety-a63421",
+   "plantId": "campanula-lactiflora-prichards-variety",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "8a14690474fa885f3192f15a96ad8a4c000e51e5b3d7f1e91909d17b940b31bd",
+   "confidence": "medium"
+  },
+  {
+   "careId": "campanula-persicifolia-alba-8026cc",
+   "plantId": "campanula-persicifolia-alba",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "39a77f57fa53ae542d25b6040230b066d8502cf6540f57307fa2763da16ab0bd",
+   "confidence": "high"
+  },
+  {
+   "careId": "campanula-persicifolia-alba-02014f",
+   "plantId": "campanula-persicifolia-alba",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "fb2194eeadaf9ac62a05298306d2a6532be68caee2dae0b0264383c7faa60a92",
+   "ownerDecisionGroup": "D-MID",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "campanula-persicifolia-alba-54478b",
+   "plantId": "campanula-persicifolia-alba",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "59b92d3b6c59c17c687e3f1308cd6c462692eb0d10c48d326e4c3768799e889f",
+   "confidence": "medium"
+  },
+  {
+   "careId": "carex-evergold-11d657",
+   "plantId": "carex-evergold",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "6d8c72aa1614200119aa7dcfdec41a69ed181944afdce299ac52a4ad0aa02fa9",
+   "confidence": "medium"
+  },
+  {
+   "careId": "cenolophium-denudatum-320f8a",
+   "plantId": "cenolophium-denudatum",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "1dfd7d3b8d02c209f788da0001bd0a0b85a871aaec5f6f2e02d519aca243b0ae",
+   "confidence": "high"
+  },
+  {
+   "careId": "cenolophium-denudatum-a9b9b6",
+   "plantId": "cenolophium-denudatum",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "ca05d1a02678cb2b28ff00afee5a4682be4364eacd46373596bd132c831f26ca",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "centaurea-montana-559f2d",
+   "plantId": "centaurea-montana",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "4d153755b3d1398658fce1caea0069dcf5042011642586a0479d9439e0d6cec0",
+   "confidence": "high"
+  },
+  {
+   "careId": "centaurea-montana-0f3994",
+   "plantId": "centaurea-montana",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "93f794870456a5ac44e9e9f18d116b24367b8550af1b02e9dbf0397e69c5563c",
+   "confidence": "high"
+  },
+  {
+   "careId": "cerastium-tomentosum-167dc5",
+   "plantId": "cerastium-tomentosum",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "685752d73ae273bb720e4ea0994715f32b6e7c8a62c78522c7d1b6975d835d10",
+   "confidence": "high"
+  },
+  {
+   "careId": "cerastium-tomentosum-529806",
+   "plantId": "cerastium-tomentosum",
+   "timing": "condition",
+   "weather": "none",
+   "careHash": "1714840087186f70de9eb8b1584e8255e9c92633ef0dad5c0f07e703ea5c924d",
+   "ownerDecisionGroup": "D9B",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "crocosmia-lucifer-1681ae",
+   "plantId": "crocosmia-lucifer",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "d202fd1674261850e8867188e4607640c5f020a628c405129f7d77e06f212965",
+   "confidence": "medium"
+  },
+  {
+   "careId": "crocosmia-lucifer-7f2065",
+   "plantId": "crocosmia-lucifer",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "534ec1c0875b62626d84e1cf922b6e9f9b221b937d5a4d00c76f5b2189d152d4",
+   "confidence": "high"
+  },
+  {
+   "careId": "crocosmia-lucifer-3cfcb2",
+   "plantId": "crocosmia-lucifer",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "6804077d582f22e6c5992d04c4f9ffe58788cfbf850a219ca1d028a5af0d00c2",
+   "confidence": "high"
+  },
+  {
+   "careId": "delphinium-black-knight-afa7c9",
+   "plantId": "delphinium-black-knight",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "e2867daa6b30b8bdab8907215242ce28cc3105eca4b9e52757451c0c9323a613",
+   "confidence": "high"
+  },
+  {
+   "careId": "delphinium-black-knight-20641e",
+   "plantId": "delphinium-black-knight",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "a1b7668b7fc3e3f5576ae24b2a5fc2a0987107c3ecdf12655d035f7a438f59e1",
+   "confidence": "medium"
+  },
+  {
+   "careId": "delphinium-black-knight-30a59f",
+   "plantId": "delphinium-black-knight",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "f6c8984e5c29d777c89c14b791ce5f55bb81a11621c975ecdaf691ce766b5234",
+   "ownerDecisionGroup": "D9",
+   "ownerDecision": "accepted",
+   "confidence": "low"
+  },
+  {
+   "careId": "delphinium-black-knight-dbd523",
+   "plantId": "delphinium-black-knight",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "5bc7de5cf29dbffd9ff41ebfdcb57fe1d1721359a66e63fb37d7a26a462ad89f",
+   "confidence": "high"
+  },
+  {
+   "careId": "delphinium-black-knight-64ac91",
+   "plantId": "delphinium-black-knight",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "5e8c1e4e9e0cf60e42017c6a75d672cff0f36060a2c728fbb3fdbc38a82e91a9",
+   "confidence": "high"
+  },
+  {
+   "careId": "delphinium-black-knight-7b912c",
+   "plantId": "delphinium-black-knight",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "d85c38268cca5b6d13d53f72473026856c2a2cfea056d8dc1f1ee3bf401e89dd",
+   "confidence": "high"
+  },
+  {
+   "careId": "delphinium-black-knight-7b6280",
+   "plantId": "delphinium-black-knight",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "9711748336a87c58fd9f81185b73783d26e395c2967489b0060c78767253ee0c",
+   "confidence": "high"
+  },
+  {
+   "careId": "delphinium-black-knight-096b50",
+   "plantId": "delphinium-black-knight",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "ac0ef5ce3d2efc5a1b99a225e324d66c2fa5ec2c5017067fa6bc12316509abb7",
+   "confidence": "high"
+  },
+  {
+   "careId": "deschampsia-goldtau-b6057b",
+   "plantId": "deschampsia-goldtau",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "fec94f7fd108431a737c17fff9c188ca4f2a8f28c77c05f4ed8e6ee7b79b87d1",
+   "confidence": "high"
+  },
+  {
+   "careId": "deschampsia-goldtau-3ed77e",
+   "plantId": "deschampsia-goldtau",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "a0afe496491e43eb40dbf0980f25357c80f2a2f59efbd262b9e71f370eb57a65",
+   "confidence": "high"
+  },
+  {
+   "careId": "dianthus-mrs-sinkins-c9765c",
+   "plantId": "dianthus-mrs-sinkins",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "d4f2cd68035a6c32659a22f82f6e3e8716cbd6d0b8202907be8cb89096af6286",
+   "confidence": "high"
+  },
+  {
+   "careId": "dianthus-mrs-sinkins-152317",
+   "plantId": "dianthus-mrs-sinkins",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "9a9dae574ec7296ab070991031fea1850de4b67f490c22d69a3eead924b76aef",
+   "confidence": "high"
+  },
+  {
+   "careId": "digitalis-ferruginea-16b2a3",
+   "plantId": "digitalis-ferruginea",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "eb52558ea7e5a377d57e6e16b6d3a257fd6c0a1da65927981a456d6b7be85e5c",
+   "keep": [
+    "new plants",
+    "first few months",
+    "after that",
+    "in long dry spells"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-ferruginea-977067",
+   "plantId": "digitalis-ferruginea",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "dcbc5079cf70ff128dd23e57f36d50444da2027ba97eb048f289a81381884889",
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-ferruginea-02fc49",
+   "plantId": "digitalis-ferruginea",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "227e0c17f33c422b697d5d85819359bd746587ca2e18e8c2b009831e83c7a4da",
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-lutea-acd5c2",
+   "plantId": "digitalis-lutea",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "eb52558ea7e5a377d57e6e16b6d3a257fd6c0a1da65927981a456d6b7be85e5c",
+   "keep": [
+    "new plants",
+    "first few months",
+    "after that",
+    "in long dry spells"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-lutea-d42a3a",
+   "plantId": "digitalis-lutea",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "c96f0674a1bda89f0e091b27d91d65bcd12bf721522e094315ccce04e41d664f",
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-lutea-1f21e7",
+   "plantId": "digitalis-lutea",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "227e0c17f33c422b697d5d85819359bd746587ca2e18e8c2b009831e83c7a4da",
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-purpurea-352d97",
+   "plantId": "digitalis-purpurea",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "2663d96a31eb93f924b830d651c9faba05b6125dc6ed07e3b5826569ff7a020e",
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-purpurea-58115b",
+   "plantId": "digitalis-purpurea",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "eb52558ea7e5a377d57e6e16b6d3a257fd6c0a1da65927981a456d6b7be85e5c",
+   "keep": [
+    "new plants",
+    "first few months",
+    "after that",
+    "in long dry spells"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-purpurea-35232f",
+   "plantId": "digitalis-purpurea",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "da7d29786a784ad9c004ea5878e0fb47d0f084978ff634553dca6a65e4099b2f",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-purpurea-f81359",
+   "plantId": "digitalis-purpurea",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "cb671436f3da1576571374c29fae7d9f1249bec56b11fa089dd944b1648e6509",
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-purpurea-d54355",
+   "plantId": "digitalis-purpurea",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "98e0e7b2f056a1475230cc7a9d72d763a1ef8871abc29a693015e1c2e355dfec",
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-purpurea-alba-d94574",
+   "plantId": "digitalis-purpurea-alba",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "2663d96a31eb93f924b830d651c9faba05b6125dc6ed07e3b5826569ff7a020e",
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-purpurea-alba-9ad94a",
+   "plantId": "digitalis-purpurea-alba",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "eb52558ea7e5a377d57e6e16b6d3a257fd6c0a1da65927981a456d6b7be85e5c",
+   "keep": [
+    "new plants",
+    "first few months",
+    "after that",
+    "in long dry spells"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-purpurea-alba-9cdbaf",
+   "plantId": "digitalis-purpurea-alba",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "7b352ee351d924fc1576a4e026c05fd01afeda6e9117bdf0d37fce3d1b03a5bd",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-purpurea-alba-0082e6",
+   "plantId": "digitalis-purpurea-alba",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "cb671436f3da1576571374c29fae7d9f1249bec56b11fa089dd944b1648e6509",
+   "confidence": "medium"
+  },
+  {
+   "careId": "digitalis-purpurea-alba-c03b14",
+   "plantId": "digitalis-purpurea-alba",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "98e0e7b2f056a1475230cc7a9d72d763a1ef8871abc29a693015e1c2e355dfec",
+   "confidence": "medium"
+  },
+  {
+   "careId": "dryopteris-filix-mas-26e867",
+   "plantId": "dryopteris-filix-mas",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "45da22569d292116f381b340ee8f6ee580756e43efe14f4e5cdc53193f611ce1",
+   "keep": [
+    "first year"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "echinacea-powwow-white-3a6814",
+   "plantId": "echinacea-powwow-white",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "ab91bcc2ee42e54833f35bf194d5aba257e9f0f8c1b30091f3379197b674b7e9",
+   "confidence": "medium"
+  },
+  {
+   "careId": "echinacea-powwow-white-f6947a",
+   "plantId": "echinacea-powwow-white",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "7eebb87115785c802f2db0beea181f3b7c571690814758d0bf68e0cf8eb191ff",
+   "confidence": "medium"
+  },
+  {
+   "careId": "echinacea-purpurea-dcb874",
+   "plantId": "echinacea-purpurea",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "5de46a0f794cca575512d54e434a1283f5fde99b2a1b88b602a98b5d02c65e2b",
+   "confidence": "medium"
+  },
+  {
+   "careId": "echinacea-white-swan-867966",
+   "plantId": "echinacea-white-swan",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "c6afe1d3d4abf3f03d67a773237030d84724cd613fa83239517d6c0480569888",
+   "confidence": "high"
+  },
+  {
+   "careId": "echinacea-white-swan-ad9005",
+   "plantId": "echinacea-white-swan",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "c508d83ca7690eb2a38d61a9d0c4f0faf38e1091a18f7accb4405e51455a39d1",
+   "confidence": "medium"
+  },
+  {
+   "careId": "echinacea-white-swan-0632c2",
+   "plantId": "echinacea-white-swan",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "d881af278c991d4bd25d94838f13a2392d57d2d2547067d56cdb98c6c35967f6",
+   "confidence": "medium"
+  },
+  {
+   "careId": "epimedium-sulphureum-9b1b19",
+   "plantId": "epimedium-sulphureum",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "7fbc11e3931b966854ff72d373f0f88944914970bd689a4f29eee5509d25f432",
+   "confidence": "high"
+  },
+  {
+   "careId": "epimedium-sulphureum-93e424",
+   "plantId": "epimedium-sulphureum",
+   "timing": "seasonal",
+   "weather": "wording_conditional",
+   "careHash": "e80652eb2ad8f724d1e693ce81f02ca9db57c2f79ac86e3bbbfd9bddc3e5750c",
+   "confidence": "medium"
+  },
+  {
+   "careId": "erigeron-karvinskianus-5896ae",
+   "plantId": "erigeron-karvinskianus",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "d93c86130bb04a30c9f12f69a8a73df1d7c907697be55c96be8515f2ec185623",
+   "keep": [
+    "in summer"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "erigeron-karvinskianus-35d8a2",
+   "plantId": "erigeron-karvinskianus",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "bac358f5517481b8d519a57b7a4bd5f1396dbf5155b50c2600c7c69717c5bdca",
+   "confidence": "medium"
+  },
+  {
+   "careId": "eryngium-planum-50d49c",
+   "plantId": "eryngium-planum",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "791d212489e1e47675ee08b03a0a97f0691c7c0d07ab8e6873a409664bb5639d",
+   "confidence": "high"
+  },
+  {
+   "careId": "eupatorium-atropurpureum-31d572",
+   "plantId": "eupatorium-atropurpureum",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "929d2578c60a97faf3789f8fc824d9163db5844760cecd3cd9d6deb279554b57",
+   "confidence": "high"
+  },
+  {
+   "careId": "eupatorium-atropurpureum-66f676",
+   "plantId": "eupatorium-atropurpureum",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "0172e80691be870239cfb7cc20a0d1626ce91479945c7d792082dc9ca6032054",
+   "confidence": "high"
+  },
+  {
+   "careId": "euphorbia-fireglow-329617",
+   "plantId": "euphorbia-fireglow",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "9d73bb9b11a186ca949bdeae9efc5a19254c8adaa2fa58c69726f334007f844f",
+   "confidence": "high"
+  },
+  {
+   "careId": "euphorbia-fireglow-dd21ce",
+   "plantId": "euphorbia-fireglow",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "194ed0986999978681e5c467c042df65bebf29ce79e1f810ab7da33f0fbe0d35",
+   "confidence": "high"
+  },
+  {
+   "careId": "euphorbia-fireglow-1ce970",
+   "plantId": "euphorbia-fireglow",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "ba27e3a23f47d679712b67d26c99bb18077c173aaae28d1643b1309d67130bb5",
+   "confidence": "high"
+  },
+  {
+   "careId": "euphorbia-fireglow-f996e3",
+   "plantId": "euphorbia-fireglow",
+   "timing": "condition",
+   "weather": "none",
+   "careHash": "969dc2531ef63897d806dbdd5c62f925814f1f95a9bc82750f9d66adbab6a093",
+   "confidence": "medium"
+  },
+  {
+   "careId": "euphorbia-polychroma-cfbc6a",
+   "plantId": "euphorbia-polychroma",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "2bf7342b86d0e7741497eb15dfc5381a84ceb79c9156b73fe35958dfbe4d1799",
+   "keep": [
+    "first two growing seasons",
+    "in dry spells"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "euphorbia-polychroma-20d47e",
+   "plantId": "euphorbia-polychroma",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "ef6fb3f5740c277ba279d4d8067d202b5717e08ee8b2cfd38f8d97ccce121a0f",
+   "confidence": "high"
+  },
+  {
+   "careId": "euphorbia-polychroma-cdfc42",
+   "plantId": "euphorbia-polychroma",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "855781624dd1cb7abb324d5f8484587f0b7e1f8a56af0be6bdd4939a975b8392",
+   "confidence": "high"
+  },
+  {
+   "careId": "euphorbia-wulfenii-f57e9a",
+   "plantId": "euphorbia-wulfenii",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "df6d9b0564933c6a1b4c7063db97bc063150d7ab1a9540c447d57d4b87174416",
+   "confidence": "high"
+  },
+  {
+   "careId": "euphorbia-wulfenii-4efdd9",
+   "plantId": "euphorbia-wulfenii",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "658823ab57c65590d842f01501b5f131d768293af270630fa769014e08b6026c",
+   "confidence": "high"
+  },
+  {
+   "careId": "euphorbia-wulfenii-9b718d",
+   "plantId": "euphorbia-wulfenii",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "1d851d3ae7e7f84c9e83c3dad0d68c318230589bd81ef36a13bcb460134000d9",
+   "confidence": "high"
+  },
+  {
+   "careId": "gaura-whirling-1586b6",
+   "plantId": "gaura-whirling",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "6c7fc15568864a9dddf275f8ac1ba38f1b3b2e1eee987c24c67bebb6c4154138",
+   "confidence": "high"
+  },
+  {
+   "careId": "geranium-macrorrhizum-ae26a3",
+   "plantId": "geranium-macrorrhizum",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "51a1acbd897e4f502ea86ddc1dbb229600677dc82a9a2867869d16940638e5c4",
+   "keep": [
+    "new plants",
+    "first summer",
+    "until they have settled in",
+    "from spring"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-macrorrhizum-a8b5f0",
+   "plantId": "geranium-macrorrhizum",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "b60ccb429c414d9cb3872f90c3d0ceb9459f44d69e57dab937a46797d3155f0b",
+   "confidence": "high"
+  },
+  {
+   "careId": "geranium-macrorrhizum-fd0e36",
+   "plantId": "geranium-macrorrhizum",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "fec06adcbc5237eb0667910ef5e1a93fc406e21f445d2911d186eb98ab7b6df5",
+   "ownerDecisionGroup": "D3",
+   "ownerDecision": "override",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-nodosum-b5956c",
+   "plantId": "geranium-nodosum",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "51a1acbd897e4f502ea86ddc1dbb229600677dc82a9a2867869d16940638e5c4",
+   "keep": [
+    "new plants",
+    "first summer",
+    "until they have settled in",
+    "from spring"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-nodosum-acbf21",
+   "plantId": "geranium-nodosum",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "799498d696308d33de8607375d91ae7f3575e9d607a972f3e9aa5ce28e2b8b4d",
+   "ownerDecisionGroup": "D3",
+   "ownerDecision": "override",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-nodosum-d57c4c",
+   "plantId": "geranium-nodosum",
+   "timing": "condition",
+   "weather": "none",
+   "careHash": "e5aabc66b32b0b7d28651b30cb4f2fb311ccd0b2f8652a5c68afb064996f1b9e",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-phaeum-samobor-c46c1f",
+   "plantId": "geranium-phaeum-samobor",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "51a1acbd897e4f502ea86ddc1dbb229600677dc82a9a2867869d16940638e5c4",
+   "keep": [
+    "new plants",
+    "first summer",
+    "until they have settled in",
+    "from spring"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-phaeum-samobor-5d9d73",
+   "plantId": "geranium-phaeum-samobor",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "7c29f77aeac63bf8df3564479537eaa9014620e4358ba3dc4f2ac424acee2a7e",
+   "ownerDecisionGroup": "D3",
+   "ownerDecision": "override",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-phaeum-samobor-0e9479",
+   "plantId": "geranium-phaeum-samobor",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "ff6795e4ef91742a16fc324075a5939626055476bb13854e713a585a00839b5a",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-psilostemon-2d5bfb",
+   "plantId": "geranium-psilostemon",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "ce54596aa796eb2cdecf83fad23fae0f8c59dd9d34e8bcba06ac12b355d0727e",
+   "confidence": "high"
+  },
+  {
+   "careId": "geranium-psilostemon-c440be",
+   "plantId": "geranium-psilostemon",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "846147e815b7ec445a9c3cc20c734eb7a4f984e1a30f37f8424a55195380e53b",
+   "ownerDecisionGroup": "D3",
+   "ownerDecision": "override",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-psilostemon-ba789b",
+   "plantId": "geranium-psilostemon",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "0fd56614f0aae9b4d2f823b8792a0d7c512c5a8703aa9b1586e1fb5950b1a6b6",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-rozanne-43a88b",
+   "plantId": "geranium-rozanne",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "51a1acbd897e4f502ea86ddc1dbb229600677dc82a9a2867869d16940638e5c4",
+   "keep": [
+    "new plants",
+    "first summer",
+    "until they have settled in",
+    "from spring"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-rozanne-23a061",
+   "plantId": "geranium-rozanne",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "138afa390081f2f5e5e233ede195076a5e564aeeeb7d39c6901c37630119061b",
+   "ownerDecisionGroup": "D3",
+   "ownerDecision": "override",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-sanguineum-max-frei-251cda",
+   "plantId": "geranium-sanguineum-max-frei",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "51a1acbd897e4f502ea86ddc1dbb229600677dc82a9a2867869d16940638e5c4",
+   "keep": [
+    "new plants",
+    "first summer",
+    "until they have settled in",
+    "from spring"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geranium-sanguineum-max-frei-8d8c8f",
+   "plantId": "geranium-sanguineum-max-frei",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "629f052440da695f56e61eacb587df3db5c135546c768cc4d4f3a6e58c44ba23",
+   "ownerDecisionGroup": "D3",
+   "ownerDecision": "override",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geum-rivale-leonards-variety-551ab2",
+   "plantId": "geum-rivale-leonards-variety",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "fd873ac488d8f5c277a6d6aa3fd1dc996da6d410c8ebe2f9324ee913c46e5ae5",
+   "confidence": "high"
+  },
+  {
+   "careId": "geum-rivale-leonards-variety-eac0a1",
+   "plantId": "geum-rivale-leonards-variety",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "c336c5ff9f9d81c5267fe5064af99f20f89fb1a5f2406b2ae0f7315ec6f7d256",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geum-rivale-leonards-variety-378fba",
+   "plantId": "geum-rivale-leonards-variety",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "6a9537f52c825aae329aa6f73b41878d20263e591b172b9459ead30d7f98f7f1",
+   "confidence": "medium"
+  },
+  {
+   "careId": "geum-totally-tangerine-bb6963",
+   "plantId": "geum-totally-tangerine",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "fb19c56e13ab938bf696748de043d1c662a4a9515125c7f8f4acd41acb705256",
+   "confidence": "high"
+  },
+  {
+   "careId": "geum-totally-tangerine-345982",
+   "plantId": "geum-totally-tangerine",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "0a310fd41b9b96f49ec36f44845d60d0faa4658d45873f221d4a09273a5ef7a0",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "gillenia-trifoliata-bb910c",
+   "plantId": "gillenia-trifoliata",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "100c15d7e4cdd1ac43f6bf4278f52284271c2c8d5acd3de08c2769f57e151ea8",
+   "confidence": "medium"
+  },
+  {
+   "careId": "hakonechloa-macra-6c3d31",
+   "plantId": "hakonechloa-macra",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "ad177e4948fd14ebca1872cd404fc836d9e9933de7b96c1e3c2f5c606203dad3",
+   "confidence": "medium"
+  },
+  {
+   "careId": "hakonechloa-macra-821e19",
+   "plantId": "hakonechloa-macra",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "bb15659747fc4f77c7d8d5b6f880b4d7f7c0154a8035ff9884dc0fa3d6730b44",
+   "confidence": "high"
+  },
+  {
+   "careId": "helenium-moerheim-ec84a4",
+   "plantId": "helenium-moerheim",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "9bfdfa9d5632e830c1c306cb1581d502cc22dcd1d9232a1160d25b8751ec77f8",
+   "confidence": "high"
+  },
+  {
+   "careId": "helenium-moerheim-853ad9",
+   "plantId": "helenium-moerheim",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "5b376a3619a110c5c23b1c951b4d2a9e95bbd03c9c516b5706c4cfeb8550024e",
+   "confidence": "high"
+  },
+  {
+   "careId": "helleborus-hybridus-f9be1c",
+   "plantId": "helleborus-hybridus",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "3876b0771a8b0bfa151bdb92221a9c5c22be7dc610edfe30689697088ab3412a",
+   "confidence": "high"
+  },
+  {
+   "careId": "helleborus-hybridus-984fd0",
+   "plantId": "helleborus-hybridus",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "1d189c4175f01a18cf7c35b096689339ed9d2a6b8760806792f87247353d1407",
+   "keep": [
+    "new plants",
+    "first spring",
+    "established plants",
+    "in hot, dry spells"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "helleborus-hybridus-ffa96a",
+   "plantId": "helleborus-hybridus",
+   "timing": "condition",
+   "weather": "none",
+   "careHash": "09c865f0a73d06a69e4d8b77a1278fa423f83c7f9f5773b702671243bfa0c8e6",
+   "confidence": "high"
+  },
+  {
+   "careId": "helleborus-hybridus-56a65f",
+   "plantId": "helleborus-hybridus",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "09a39362aa10206bae63e2dea6961ab49b6e0f06bca83e4ed9de0b457d3e31f3",
+   "confidence": "high"
+  },
+  {
+   "careId": "hemerocallis-stafford-28b24c",
+   "plantId": "hemerocallis-stafford",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "26b32598cec4533a974c6cd2a5cd9dbed34717254f22ebb1d10867a81e69d825",
+   "keep": [
+    "young plants",
+    "in dry spells"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "hemerocallis-stafford-a2108c",
+   "plantId": "hemerocallis-stafford",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "8e1f5a844d96c77c1c8b96a0764b304c8775dda4382235833bf7a8e9374a9fcf",
+   "confidence": "medium"
+  },
+  {
+   "careId": "hemerocallis-stafford-f4f045",
+   "plantId": "hemerocallis-stafford",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "22f6d67f9c7b3b0ce53a279c6c3dcdf2ff5040d2c42a68dc5a511befad5870bd",
+   "confidence": "medium"
+  },
+  {
+   "careId": "hemerocallis-stafford-837e49",
+   "plantId": "hemerocallis-stafford",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "f212b0d88251ec8a1e671248f0a888a50e2a2cbb9368de4c17aac62e59ada450",
+   "confidence": "high"
+  },
+  {
+   "careId": "hemerocallis-stafford-c3620a",
+   "plantId": "hemerocallis-stafford",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "28f75a60883dc8198d84619d7a6eebeda828a8b29df1aa8bbecb67de07b83d6d",
+   "confidence": "medium"
+  },
+  {
+   "careId": "heuchera-palace-purple-575568",
+   "plantId": "heuchera-palace-purple",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "e73655bd811d0bd9dff31069207844eb9c38d046b0858924faa950873826cd98",
+   "confidence": "high"
+  },
+  {
+   "careId": "heuchera-palace-purple-2f2d54",
+   "plantId": "heuchera-palace-purple",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "18b33929114e6a56e63c43a13847ed2926c7f19607310e0e7009d13aad54b461",
+   "keep": [
+    "first growing season",
+    "in long dry spells"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "heuchera-palace-purple-7ca707",
+   "plantId": "heuchera-palace-purple",
+   "timing": "condition",
+   "weather": "none",
+   "careHash": "60572e27d01780249b9f3402961caebbb7e18ec33037bd01e686c9ec54a7e983",
+   "confidence": "high"
+  },
+  {
+   "careId": "heuchera-palace-purple-7f460d",
+   "plantId": "heuchera-palace-purple",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "5ff69902f071bb015a6bf052bfac39c8b45511bb7ca94bb7cb53b6464a0882e0",
+   "confidence": "high"
+  },
+  {
+   "careId": "heuchera-palace-purple-3c33e9",
+   "plantId": "heuchera-palace-purple",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "86564fbe32987cad92ebe5d837a599c0936267bd60450a803fca45e5c688b047",
+   "confidence": "medium"
+  },
+  {
+   "careId": "hydrangea-incrediball-fe6617",
+   "plantId": "hydrangea-incrediball",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "97ba0e508451c30f704f98fb4662f8599a4d59abea9537525c8669fbf1f4f68f",
+   "confidence": "high"
+  },
+  {
+   "careId": "hydrangea-incrediball-c0ba68",
+   "plantId": "hydrangea-incrediball",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "e7a9fb293742abf334c99390a3a1c18ecc4007d0100049e7a16bc7190b5b8803",
+   "confidence": "high"
+  },
+  {
+   "careId": "hydrangea-incrediball-c29b1d",
+   "plantId": "hydrangea-incrediball",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "ae58f31290fea7ef7ffd1e29359463afa1e200915d5d2015ae56e31f4ea3c2ae",
+   "confidence": "high"
+  },
+  {
+   "careId": "hydrangea-paniculata-little-lime-40a1d5",
+   "plantId": "hydrangea-paniculata-little-lime",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "c804f8089aafa6a6201d95a96af7987fe8859c7819e319ca9f7c816d0f2dbfaa",
+   "confidence": "high"
+  },
+  {
+   "careId": "hydrangea-paniculata-little-lime-1a181b",
+   "plantId": "hydrangea-paniculata-little-lime",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "3c91a08677107608a6e68de3cdad1d345d632cca84123a65491d3a8ecd60009b",
+   "confidence": "high"
+  },
+  {
+   "careId": "hydrangea-paniculata-little-lime-a6ae33",
+   "plantId": "hydrangea-paniculata-little-lime",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "415eabf2f08f86a7597be2a2202679d595556669142ba855699a94882b6b082c",
+   "confidence": "high"
+  },
+  {
+   "careId": "hylotelephium-herbstfreude-52c036",
+   "plantId": "hylotelephium-herbstfreude",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "bdb00f0feccc08e54c92f74225f83cefad423e8aaac2e0f6022bfb8926e6da38",
+   "confidence": "high"
+  },
+  {
+   "careId": "hylotelephium-herbstfreude-60a0cc",
+   "plantId": "hylotelephium-herbstfreude",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "77e12a09da41f8bbdf7b1046ae595d9d0e4ec3abad2393d23a868c9fd9ea6a79",
+   "confidence": "medium"
+  },
+  {
+   "careId": "iberis-sempervirens-snowflake-3cd68e",
+   "plantId": "iberis-sempervirens-snowflake",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "4ebbf2b978b72f4b2601c577234a94c941c3f69fc989ac4383d08d6d531ff6fa",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "iris-sibirica-65b3b5",
+   "plantId": "iris-sibirica",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "b2afab5cab8f9c1d4ae16eb7e848ad76634ac001cf076541397f759f97ca0d8c",
+   "confidence": "high"
+  },
+  {
+   "careId": "iris-sibirica-978d5e",
+   "plantId": "iris-sibirica",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "c5ff6b5b00aa6395707d6b7809d52c658b5d14a6b0c9bc1c1b00511a0939e077",
+   "confidence": "high"
+  },
+  {
+   "careId": "iris-sibirica-fd0007",
+   "plantId": "iris-sibirica",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "da8ae7dc5114c36a811613b894bd0c316764c840695b848e3bc8a9f4e5be2abd",
+   "confidence": "high"
+  },
+  {
+   "careId": "knautia-macedonica-764f1e",
+   "plantId": "knautia-macedonica",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "44b895cd63bc205350aee6787560e0f45e830900bfb925b479c6683ec728b22d",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "knautia-macedonica-b82394",
+   "plantId": "knautia-macedonica",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "039e5f63f22ca662d11aa6001251e72689f9a8bea5631446fa992e78106e848d",
+   "confidence": "medium"
+  },
+  {
+   "careId": "kniphofia-tawny-king-b13953",
+   "plantId": "kniphofia-tawny-king",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "01f7f1df9a9d557884f2f48deafba9f46eea68a64c84533b097e5b004f6181b3",
+   "confidence": "high"
+  },
+  {
+   "careId": "kniphofia-tawny-king-a670c3",
+   "plantId": "kniphofia-tawny-king",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "8c70eaada1c7c6c6555276f60d000a39b589849eafd103f4b1ee617ee4d60f90",
+   "keep": [
+    "first year",
+    "after that",
+    "in long dry spells"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "kniphofia-tawny-king-cc35c5",
+   "plantId": "kniphofia-tawny-king",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "b52f8c2b04fe107e2930797b0c2619a7b427df8ff13a5eb49ed4724d99c25469",
+   "confidence": "high"
+  },
+  {
+   "careId": "kniphofia-tawny-king-3befa6",
+   "plantId": "kniphofia-tawny-king",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "1c5aa2d0284f14e1aedb5d55de17d274e1327468b2e5d4d748cbfe157a1da4c5",
+   "confidence": "high"
+  },
+  {
+   "careId": "kniphofia-tawny-king-44b841",
+   "plantId": "kniphofia-tawny-king",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "b2f30c2e9190792a9c785538a6d5c44cd9111f943d83041ac6a8c3e3bc7979a1",
+   "confidence": "medium"
+  },
+  {
+   "careId": "lavandula-hidcote-4712de",
+   "plantId": "lavandula-hidcote",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "2e51e554ddbdafc2bb7282833d6cea8b46528de4b4381b2f5dff1f6f74da00f9",
+   "confidence": "high"
+  },
+  {
+   "careId": "lavandula-hidcote-911e0f",
+   "plantId": "lavandula-hidcote",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "af541d71c801aa777a54ce3ab55824915fa700fe64ebd05d36fd0ff5e801f407",
+   "keep": [
+    "first summer",
+    "after that"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "lavandula-hidcote-18b166",
+   "plantId": "lavandula-hidcote",
+   "timing": "seasonal",
+   "weather": "wording_conditional",
+   "careHash": "079bf09f70dac23133d2d1a22f51e60ccefec68eedd0bf65c662146de844feb8",
+   "confidence": "high"
+  },
+  {
+   "careId": "lavandula-hidcote-0140aa",
+   "plantId": "lavandula-hidcote",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "b6186a332fbf7789c33b6b5919704de96b9afe95743462cd4ada32f3a33740b3",
+   "confidence": "medium"
+  },
+  {
+   "careId": "leucanthemum-becky-8f875a",
+   "plantId": "leucanthemum-becky",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "9d0fbd369299d30dea86febeda239074d8556368dbaeee0efbfa86e38ebe3478",
+   "confidence": "high"
+  },
+  {
+   "careId": "leucanthemum-becky-fe1373",
+   "plantId": "leucanthemum-becky",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "54e45baa7838d4ae128c4527cf93c1b0c1c932834bf168fccc206b15e3c64e9c",
+   "confidence": "high"
+  },
+  {
+   "careId": "leucanthemum-becky-0683bd",
+   "plantId": "leucanthemum-becky",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "3354bc49a5f891bcd753a57d6225c1a347a840c831cad739b5dfbc8123ebb837",
+   "confidence": "medium"
+  },
+  {
+   "careId": "linaria-purpurea-ccbcd7",
+   "plantId": "linaria-purpurea",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "1b16553971ede88cc6c0b35dbc1cedab9910c5093f0fdd8db6ed3a3068c486eb",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "lupinus-gallery-blue-74f42c",
+   "plantId": "lupinus-gallery-blue",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "697b2f03eb7898ae647eeeb67ecf4dc715aabf96b801c5112d95d3ae88cae4d8",
+   "keep": [
+    "first summer",
+    "once established"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "lupinus-gallery-blue-35b261",
+   "plantId": "lupinus-gallery-blue",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "d8df365882d8641412c698448aec20915e37dbaea87cdbd25889fab25b96ec65",
+   "confidence": "medium"
+  },
+  {
+   "careId": "lupinus-gallery-blue-47475a",
+   "plantId": "lupinus-gallery-blue",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "b1fdd8d4513e7e5ae7c9f0f5ca053195f61dfacd4e9557c5b001175eb6ff0daa",
+   "confidence": "high"
+  },
+  {
+   "careId": "lupinus-gallery-blue-66f8ea",
+   "plantId": "lupinus-gallery-blue",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "b16a220abcc533ab4897e27555e7306a18b479b312542f291736a54cbe05d238",
+   "confidence": "high"
+  },
+  {
+   "careId": "lupinus-the-governor-12d2b2",
+   "plantId": "lupinus-the-governor",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "697b2f03eb7898ae647eeeb67ecf4dc715aabf96b801c5112d95d3ae88cae4d8",
+   "keep": [
+    "first summer",
+    "once established"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "lupinus-the-governor-c4cf2a",
+   "plantId": "lupinus-the-governor",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "156652ac500567c859011465d25a4d1d94a093852f003deaf1075e7f24c31da5",
+   "confidence": "medium"
+  },
+  {
+   "careId": "lupinus-the-governor-0c9656",
+   "plantId": "lupinus-the-governor",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "b1fdd8d4513e7e5ae7c9f0f5ca053195f61dfacd4e9557c5b001175eb6ff0daa",
+   "confidence": "high"
+  },
+  {
+   "careId": "lupinus-the-governor-d21dde",
+   "plantId": "lupinus-the-governor",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "b16a220abcc533ab4897e27555e7306a18b479b312542f291736a54cbe05d238",
+   "confidence": "high"
+  },
+  {
+   "careId": "luzula-nivea-a2b07e",
+   "plantId": "luzula-nivea",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "3eae8b037b692d9999ae3d35517b7ed568efccc70f38c55a99a1a0fa4209ccfb",
+   "confidence": "high"
+  },
+  {
+   "careId": "lychnis-coronaria-edb39a",
+   "plantId": "lychnis-coronaria",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "32f266ec34ee948ffd5280454aec28333a0e45bbc8d643a0ba1c3dc4abd58d82",
+   "confidence": "high"
+  },
+  {
+   "careId": "malva-sylvestris-fd31f8",
+   "plantId": "malva-sylvestris",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "d6f474065940f8f57fca61c20d9acfa0978113a888c2f5c7f2242d80c129919a",
+   "confidence": "high"
+  },
+  {
+   "careId": "molinia-transparent-23dc8b",
+   "plantId": "molinia-transparent",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "4ecf4b528de8387eca4276a1cb1ec610b290d09df26c1651896725c233fdc458",
+   "confidence": "high"
+  },
+  {
+   "careId": "molinia-transparent-bc66b9",
+   "plantId": "molinia-transparent",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "e5eba1ec0da1e4d02c963ff8dadd02a3fdf9204ed8a202ba3e696120d4ed165a",
+   "confidence": "medium"
+  },
+  {
+   "careId": "nepeta-walkers-low-75abd1",
+   "plantId": "nepeta-walkers-low",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "4d5a91ddd1f3fcddb649e4a117e866d752d55c4de12f4ab7204abaded7004f15",
+   "ownerDecisionGroup": "D-MID",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "paeonia-duchesse-de-nemours-97a5ca",
+   "plantId": "paeonia-duchesse-de-nemours",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "68b886d3f7d20c32ea6662fafb8698b8efc7ecd0143063af7902d76d01a5e52a",
+   "confidence": "high"
+  },
+  {
+   "careId": "paeonia-duchesse-de-nemours-7df10a",
+   "plantId": "paeonia-duchesse-de-nemours",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "bcafbf943ff2f58c8248808a77bfb441b4086fcca9e9a3885e492fa6b0d38007",
+   "confidence": "high"
+  },
+  {
+   "careId": "paeonia-duchesse-de-nemours-cf7af3",
+   "plantId": "paeonia-duchesse-de-nemours",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "bb1e6b524b142b8fc0c449aad6275c62c3bbc42d223ac61c3d0f8b2db02ae89a",
+   "confidence": "high"
+  },
+  {
+   "careId": "paeonia-duchesse-de-nemours-3aebbb",
+   "plantId": "paeonia-duchesse-de-nemours",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "d3c498cb1b671d46ef07bf8c6b1980c3b23e9cef48aa5bcfd241f048d8b9c88c",
+   "confidence": "medium"
+  },
+  {
+   "careId": "penstemon-garnet-a7b8f8",
+   "plantId": "penstemon-garnet",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "ec5a05ea57fff3668ebdb5218aa12f3f34d11491ad51f11eb42ed97c3b2a6925",
+   "keep": [
+    "until settled"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "penstemon-garnet-f0ed9d",
+   "plantId": "penstemon-garnet",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "cf7b79d597ea3b71366ec5f0da4bd35ead3796a74c96a8d1f1a7922124d9d43a",
+   "confidence": "medium"
+  },
+  {
+   "careId": "penstemon-garnet-81aa06",
+   "plantId": "penstemon-garnet",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "5857c12b799bf43722c6b4cc9475f0c85b346835acc4683340c827abff87b971",
+   "confidence": "medium"
+  },
+  {
+   "careId": "penstemon-garnet-58ff5b",
+   "plantId": "penstemon-garnet",
+   "timing": "seasonal",
+   "weather": "check_suggested",
+   "careHash": "f6d37f9d733258652ccf938c6e7f0998cbc202a5c3f7ca734cd4a2cf53044ff4",
+   "ownerDecisionGroup": "D7",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "penstemon-garnet-23c7ae",
+   "plantId": "penstemon-garnet",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "00e4a1930b8b781a9be7cbede54f9e8d85a150796b905a49f6cefb13770243da",
+   "confidence": "medium"
+  },
+  {
+   "careId": "perovskia-blue-spire-8b2b6f",
+   "plantId": "perovskia-blue-spire",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "c5aaeeb21c3ade0e52baaf0745e663b29b1afc03c6981bf50866ece05ced9eb8",
+   "confidence": "high"
+  },
+  {
+   "careId": "perovskia-blue-spire-cd7f74",
+   "plantId": "perovskia-blue-spire",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "bf76990494ea4e5c721a3d2a2b4c9adac251d032f544b40cc81be9c48ae42e78",
+   "confidence": "high"
+  },
+  {
+   "careId": "persicaria-firetail-bafdaf",
+   "plantId": "persicaria-firetail",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "195cb3755b8261c3322bc1d1f64a609d3a748c60eb7c0ca6b00920ca4edef1c1",
+   "confidence": "high"
+  },
+  {
+   "careId": "persicaria-firetail-d7abee",
+   "plantId": "persicaria-firetail",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "f42f268579eca433eb0a04ef8f16f8d9dcc6a9d3d83bcf5dbe0fbb298e95dfa5",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "persicaria-firetail-d992a9",
+   "plantId": "persicaria-firetail",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "9978f81e885b923fd39ff33b25618afec1a0a00328bf16ea0e17df34eb17776a",
+   "confidence": "medium"
+  },
+  {
+   "careId": "philadelphus-manteau-dhermine-1491bd",
+   "plantId": "philadelphus-manteau-dhermine",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "1d06c3829694a3b1029da149761582163c56b62e2745ecc85434c8a5c97810df",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "phlomis-russeliana-ab71cd",
+   "plantId": "phlomis-russeliana",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "587ebc475bb7239ec38a5b4d506ec3b8b65ca5c880f384cd40348d5d0c245de8",
+   "confidence": "high"
+  },
+  {
+   "careId": "phlox-blue-paradise-f0eb22",
+   "plantId": "phlox-blue-paradise",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "e40f01f7d7fb3aaae69062f177fd2059da3b4754721ffaca541e626de5669bf6",
+   "confidence": "high"
+  },
+  {
+   "careId": "phlox-blue-paradise-3cbcfe",
+   "plantId": "phlox-blue-paradise",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "319f891a76fae678f177004256ee833f3754b2f4ec334c92eaa297a671727b9b",
+   "confidence": "high"
+  },
+  {
+   "careId": "phlox-blue-paradise-ac7538",
+   "plantId": "phlox-blue-paradise",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "f8070aee45c8ac575e76bbe2436337df5a094291864ad2f9093f53ffb0d69077",
+   "confidence": "medium"
+  },
+  {
+   "careId": "phlox-subulata-emerald-cushion-blue-fad553",
+   "plantId": "phlox-subulata-emerald-cushion-blue",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "0b7bab5b1bb29335c0cbf1a33ec45c82367280ae665380f0c455c1d421d2f96a",
+   "confidence": "high"
+  },
+  {
+   "careId": "phlox-subulata-emerald-cushion-blue-9f11dc",
+   "plantId": "phlox-subulata-emerald-cushion-blue",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "3390c96c406577eb965b4f3a1829b9b2abd99146801b71a21c1f2ed30203071b",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "polemonium-caeruleum-b6d1bf",
+   "plantId": "polemonium-caeruleum",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "7efcdaf0aaf298784cbf6aa9e8771e8d4cb97d57ca0b39a0474414e677259112",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "polystichum-setiferum-ef7b8e",
+   "plantId": "polystichum-setiferum",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "33908fae9679103a64858b01c7060888dcf6138b49e821f8387e28e44a30869a",
+   "keep": [
+    "first year",
+    "in long dry spells"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "polystichum-setiferum-315ea0",
+   "plantId": "polystichum-setiferum",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "20e4de5bc0f5e2ab2a746c4f730ed038f7cc674158df2cdddd4dc4650de30dc2",
+   "confidence": "medium"
+  },
+  {
+   "careId": "polystichum-setiferum-45d72d",
+   "plantId": "polystichum-setiferum",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "0c869f4b1de22326fb7f640f927c183d33e341b21d78e8ec4a63bf1d0ce7010c",
+   "confidence": "high"
+  },
+  {
+   "careId": "pulmonaria-blue-ensign-af5ee2",
+   "plantId": "pulmonaria-blue-ensign",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "46c5c1726502b1c70b1373688bb3382698da3b704f5cc606c5726756ec97681d",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "rosa-bonica-e26e3d",
+   "plantId": "rosa-bonica",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "29697fbc94b204e1745c6304f94c1f451d59520b1e36ec01d0e26fb38e534ff5",
+   "keep": [
+    "first few years",
+    "especially in summer"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "rosa-bonica-41fe47",
+   "plantId": "rosa-bonica",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "4fd181451623c761a76ffe5b70b98802bf1fd90549f47782a6a488308a825b33",
+   "confidence": "medium"
+  },
+  {
+   "careId": "rosa-bonica-a83f6d",
+   "plantId": "rosa-bonica",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "018da3aa5eae3f726924beb62f9b2cb6c605b9f84e228598773c93136b60f0b6",
+   "confidence": "medium"
+  },
+  {
+   "careId": "rosa-bonica-15db63",
+   "plantId": "rosa-bonica",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "feb9305e49f39fbe8cbad415386e0fdde96e8d524101ad661c3d0a3992a92f97",
+   "confidence": "high"
+  },
+  {
+   "careId": "rosa-the-fairy-7508ce",
+   "plantId": "rosa-the-fairy",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "29697fbc94b204e1745c6304f94c1f451d59520b1e36ec01d0e26fb38e534ff5",
+   "keep": [
+    "first few years",
+    "especially in summer"
+   ],
+   "ownerDecisionGroup": "D4",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "rosa-the-fairy-61c9d1",
+   "plantId": "rosa-the-fairy",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "0f1d36de28c3be1851f86b5d69dd20f96508578e2491a51081454ecf79abce8a",
+   "ownerDecisionGroup": "D5",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "rosa-the-fairy-9bd32e",
+   "plantId": "rosa-the-fairy",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "4d9b2cc133d8b6e447373c3c3f03b118527c69af34e478f00a50747762e05fbe",
+   "confidence": "high"
+  },
+  {
+   "careId": "rosa-the-fairy-994d23",
+   "plantId": "rosa-the-fairy",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "f047ca0ca84b6dc2105d0c441f55fd79c8e66e2ef2778d3525801b4b2ec7dd8d",
+   "confidence": "high"
+  },
+  {
+   "careId": "rudbeckia-goldsturm-37c3f1",
+   "plantId": "rudbeckia-goldsturm",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "495dbf6edabd5b7b076471814c13b6c5566068668c4baa78ba3fe04a2ca28538",
+   "confidence": "high"
+  },
+  {
+   "careId": "rudbeckia-goldsturm-063071",
+   "plantId": "rudbeckia-goldsturm",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "2520444129730bdc3e6e32f8cce9dfe36f01b1de3fec9ac4b5db716cd4256207",
+   "confidence": "high"
+  },
+  {
+   "careId": "rudbeckia-goldsturm-22308c",
+   "plantId": "rudbeckia-goldsturm",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "16d558601320826f7c77d8538c9609b4809a42d453ff484b40cd125336be4be8",
+   "confidence": "medium"
+  },
+  {
+   "careId": "salvia-amistad-5c9e15",
+   "plantId": "salvia-amistad",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "8740d4ee94934587006d3af2333a836645ea22730f342d83aa67d7fe9e906ff2",
+   "keep": [
+    "first season",
+    "in dry spells",
+    "after planting"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "salvia-amistad-4d2eb7",
+   "plantId": "salvia-amistad",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "157952973bfdb66a104e9abadb043927061584029953878d9d5d5b132616d618",
+   "confidence": "high"
+  },
+  {
+   "careId": "salvia-amistad-acdfff",
+   "plantId": "salvia-amistad",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "76e1d99f9d53a65626457220b62b3b30038ab1ff25ea27cef541f05ae19eb5c0",
+   "confidence": "high"
+  },
+  {
+   "careId": "salvia-caradonna-c0e255",
+   "plantId": "salvia-caradonna",
+   "timing": "general",
+   "weather": "wording_conditional",
+   "careHash": "c0caf8c40e61ecb4659f144a68ca5de9547954543726e136ad1303475dbf57c3",
+   "keep": [
+    "first season",
+    "in prolonged dry spells"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "careId": "salvia-caradonna-bd600a",
+   "plantId": "salvia-caradonna",
+   "timing": "seasonal",
+   "weather": "wording_conditional",
+   "careHash": "4096a87dd6186464605a78aea45dddb1f15d567352350fe0395a0d60ee33fe2b",
+   "confidence": "medium"
+  },
+  {
+   "careId": "salvia-caradonna-4d7f6d",
+   "plantId": "salvia-caradonna",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "09239bfc846a27813fec958914f6e8619c3763a963fb55089619b049a1ca0717",
+   "confidence": "high"
+  },
+  {
+   "careId": "sanguisorba-red-thunder-5fa1f5",
+   "plantId": "sanguisorba-red-thunder",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "f155d6b1a03af7699283295248bdf452bb9413e32c7020f490e40f47f81b346a",
+   "confidence": "high"
+  },
+  {
+   "careId": "sarcococca-hookeriana-var-humilis-04e24e",
+   "plantId": "sarcococca-hookeriana-var-humilis",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "ca7ea28859c1355d03d61d9e2ba72ae2e80540b7d055368d0525485ad4e2d24d",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "scabiosa-butterfly-blue-39d7d9",
+   "plantId": "scabiosa-butterfly-blue",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "a50b689d88890b7ff8961acee93b9a32b3a4153aa60cedf3305d7f78b8c32048",
+   "confidence": "high"
+  },
+  {
+   "careId": "scabiosa-butterfly-blue-c2a487",
+   "plantId": "scabiosa-butterfly-blue",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "ec8c0d40b134000838547671e5ca9345ad28760ff5be897e14020cf0dd6de27a",
+   "confidence": "high"
+  },
+  {
+   "careId": "scabiosa-butterfly-blue-143cdb",
+   "plantId": "scabiosa-butterfly-blue",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "581600a15c627fd273ac96c8d5198f246dcf3c712c07e38e0b8fdcfef865fa0f",
+   "confidence": "high"
+  },
+  {
+   "careId": "sesleria-autumnalis-f0e2ba",
+   "plantId": "sesleria-autumnalis",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "f786b899558292e034f6fce1c502bc5e9d95e9e000dc2d85216279267e5a6a96",
+   "confidence": "high"
+  },
+  {
+   "careId": "sesleria-autumnalis-119007",
+   "plantId": "sesleria-autumnalis",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "62962c64652e85f48eac0242c44188304acd0b534e17f1a7a10c00e92b688694",
+   "confidence": "medium"
+  },
+  {
+   "careId": "stachys-byzantina-silver-carpet-67b212",
+   "plantId": "stachys-byzantina-silver-carpet",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "d6f31775d5cdab7b3d695533af61b6d8658f8c5148bd907dae4ec56525e4de87",
+   "confidence": "high"
+  },
+  {
+   "careId": "stipa-gigantea-87be9b",
+   "plantId": "stipa-gigantea",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "0bedae665e692f47b76aef6e344d9cb9918e3f012806b385105832b4860c9ab6",
+   "confidence": "high"
+  },
+  {
+   "careId": "stipa-gigantea-db3833",
+   "plantId": "stipa-gigantea",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "b687d669d1e95fe73006161fc77f3c10f7540895678930818f81080c0aeb592e",
+   "confidence": "medium"
+  },
+  {
+   "careId": "stipa-gigantea-43ca2b",
+   "plantId": "stipa-gigantea",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "42f2cea0634f1f47cd4b5aec717de3b1f1b2c7de5638a3cd324fdc56987c3792",
+   "confidence": "medium"
+  },
+  {
+   "careId": "stipa-tenuissima-15142f",
+   "plantId": "stipa-tenuissima",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "22749097d8aeb408ca6dd5669f6073a8bb85d0abfcc22d1e43d1208385995ee9",
+   "confidence": "high"
+  },
+  {
+   "careId": "stipa-tenuissima-0b52f8",
+   "plantId": "stipa-tenuissima",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "8f5e6f872bf5be5c0a0c4333cd2e6f0df5e985a85a690558e8256c6d30ad40c1",
+   "confidence": "medium"
+  },
+  {
+   "careId": "syringa-meyeri-palibin-514be5",
+   "plantId": "syringa-meyeri-palibin",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "bfd9ad3d0b04d05a83ebef6d5ab130775a5961100bbe1a0ab5a216429e793a68",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "syringa-meyeri-palibin-1ef19c",
+   "plantId": "syringa-meyeri-palibin",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "9bb27cccd006b2d0f70017b43326241ade09644fd910e690453f06030c4955ca",
+   "confidence": "medium"
+  },
+  {
+   "careId": "taxus-baccata-topiary-7974c8",
+   "plantId": "taxus-baccata-topiary",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "0c15297db45b9cc1780a7e8b06beddadb79f9f97e551052511d2b9657045754d",
+   "confidence": "high"
+  },
+  {
+   "careId": "taxus-baccata-topiary-671acb",
+   "plantId": "taxus-baccata-topiary",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "0c36fe7338487040defb7c879830028376d6205852e38ec1d599e3050018d8c2",
+   "ownerDecisionGroup": "D6",
+   "ownerDecision": "accepted",
+   "confidence": "low"
+  },
+  {
+   "careId": "taxus-baccata-topiary-8c533e",
+   "plantId": "taxus-baccata-topiary",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "d4ae00fb47c0be55d858d562407f47938a91464339c77ab1c52ba7b56390a8b9",
+   "confidence": "high"
+  },
+  {
+   "careId": "thalictrum-delavayi-d03118",
+   "plantId": "thalictrum-delavayi",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "74daef5941dbd0869a25cbf24574492c49c992e9c219d8754aaf7432b3e1ed70",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "thalictrum-delavayi-86329e",
+   "plantId": "thalictrum-delavayi",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "97cb9a6313bac2efa90bf999e243a63a637d3d39f4443f7d4b3609b13a05b8ba",
+   "confidence": "medium"
+  },
+  {
+   "careId": "verbascum-chaixii-album-db1638",
+   "plantId": "verbascum-chaixii-album",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "f98244bed223dc15c1c18f23f909bcc0f63a122094ef0263363fc985635623ba",
+   "confidence": "high"
+  },
+  {
+   "careId": "verbascum-chaixii-album-5271f6",
+   "plantId": "verbascum-chaixii-album",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "5145a07d6b82b0bdc01c14939b17d792cd27336e1333bf3e9390e8b9e133c095",
+   "confidence": "high"
+  },
+  {
+   "careId": "verbascum-chaixii-album-a65cc6",
+   "plantId": "verbascum-chaixii-album",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "3aeed6b87dcfb24820db2ebab3525bd1170e286e474be6ff46d7d01835d72ac3",
+   "confidence": "medium"
+  },
+  {
+   "careId": "verbena-bonariensis-5797c0",
+   "plantId": "verbena-bonariensis",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "123a01d978d27b227bf729f53f688a5d79200d42dce9bdaecbf12ca7e7b8da78",
+   "confidence": "high"
+  },
+  {
+   "careId": "verbena-bonariensis-5ba9e4",
+   "plantId": "verbena-bonariensis",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "990bf66e5ba33f4e6a7e6981d8dc6d9748ee25baa41697378ff49c70292f4853",
+   "confidence": "medium"
+  },
+  {
+   "careId": "verbena-bonariensis-206757",
+   "plantId": "verbena-bonariensis",
+   "timing": "seasonal",
+   "weather": "check_suggested",
+   "careHash": "b0fbb9dec7cb0b8db0043288871e6e48b276294ffc30e2f268eae5c776211a2c",
+   "ownerDecisionGroup": "D7",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "verbena-bonariensis-0caf30",
+   "plantId": "verbena-bonariensis",
+   "timing": "condition",
+   "weather": "none",
+   "careHash": "925a9a073c2f5ff063fbf8483238b83b7a3896b2bcc7f53412b07053cc38d8f4",
+   "confidence": "medium"
+  },
+  {
+   "careId": "veronica-longifolia-9aed72",
+   "plantId": "veronica-longifolia",
+   "timing": "seasonal",
+   "weather": "none",
+   "careHash": "3a61222c00759f32bb15d44e759bba17bf6b177686538c326e1ef5b181770c43",
+   "ownerDecisionGroup": "D-G1",
+   "ownerDecision": "accepted",
+   "confidence": "medium"
+  },
+  {
+   "careId": "veronicastrum-album-893de9",
+   "plantId": "veronicastrum-album",
+   "timing": "general",
+   "weather": "none",
+   "careHash": "d4075c5d76ea68973db929f0fa4c1f3b26110bdaf23231209ee581df071a37b8",
+   "confidence": "high"
+  },
+  {
+   "careId": "veronicastrum-album-47d2dc",
+   "plantId": "veronicastrum-album",
+   "timing": "ongoing",
+   "weather": "none",
+   "careHash": "85ff7ebd9aa542ca8bee74ed00696f7434053e3744ea01ea43e26e3c2c384a67",
+   "confidence": "high"
+  }
+ ]
+}

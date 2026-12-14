@@ -35,8 +35,9 @@ def care_doc():
     src = dict(label='RHS plant profile', url='https://www.rhs.org.uk/x')
     it = lambda i, **k: dict(dict(id=i, task='cut_back', months=[], text='Cut back after flowering.', source=src, status='draft'), **k)
     ok = it('p-beta-ok', months=[3, 4], text='Mulch in spring.', task='mulch'); ok.update(status='approved', approvedOn='2026-12-01'); ok['approvedHash'] = T.content_hash(ok)
+    ok.update(timing='general', weather='none', keep=['in spring']); ok['timingApproval'] = {'hash': T.timing_hash(ok), 'on': '2026-12-14', 'authorisation': 'test fixture classification'}
     bad = it('p-gamma-bad', text='Tampered after approval.', status='approved', approvedOn='2026-12-01', approvedHash='0' * 64)
-    return dict(schema='plant-care/1', updated='2026-12-01', general=[], plants={
+    return dict(schema='plant-care/2', updated='2026-12-01', general=[], plants={
         'p-alpha': [it('p-alpha-1', season='summer', flags=['SEASON_NOT_IN_SOURCE_QUOTE'])],      # draft with a flag: needs attention
         'p-beta': [ok, it('p-beta-2')],                                                           # approved + draft
         'p-gamma': [bad]})                                                                        # approval does not match the content: void
@@ -205,7 +206,7 @@ class UI(unittest.TestCase):
         try:
             class A: pass
             a = A(); a.file = str(f); a.allow_stale = False; T.cmd_apply(a); out = json.loads(T.CARE.read_text())
-            self.assertEqual(T.validate(out, set(IDS)), []); self.assertNotIn('baseSha256', out)
+            self.assertEqual(T.validate(out, set(IDS), strict_timing=False), []); self.assertNotIn('baseSha256', out)
         finally: T.CARE, T.PLANTS = old; T.plant_ids = real
 
     # ---- editor: season hint vs months ----
@@ -228,6 +229,14 @@ class UI(unittest.TestCase):
         self.open(); self.edit_first('p-beta')                                      # p-beta-ok: approved, months Mar-Apr
         self.assertEqual(self.page.eval_on_selector_all('#careForm input[name=m]:checked', 'e=>e.map(x=>+x.value)'), [3, 4])
         self.page.click('#careBox [data-act=save]'); self.assertEqual(self.page.locator('#careBox .pcBadge.approved').count(), 1); self.assertIn('Mar–Apr', self.page.inner_text('#careBox'))
+
+    def test_editing_an_approved_item_keeps_its_classification_but_drops_the_classification_approval(self):
+        self.open(); self.edit_first('p-beta')
+        self.page.fill('#careForm textarea[name=text]', 'Mulch in early spring.'); self.page.click('#careBox [data-act=save]')
+        with self.page.expect_download() as dl: self.page.click('#careBox [data-act=download]')
+        f = self.tmp / 'cls.json'; dl.value.save_as(str(f)); it = json.loads(f.read_text())['plants']['p-beta'][0]
+        self.assertEqual((it['timing'], it['weather'], it['keep']), ('general', 'none', ['in spring']))
+        self.assertNotIn('timingApproval', it); self.assertEqual(it['status'], 'draft')
 
     # ---- approval integrity ----
     def test_editing_any_approved_field_voids_the_approval(self):
