@@ -112,3 +112,10 @@ A section an intent relies on needs its **own** valid approval *and* must still 
 - D4: Gaura and Leucanthemum 'Becky' have October `possible` (not `best`) in the stored records; the report flag that said otherwise was stale and is now derived from the data.
 - D10: Hakonechloa's flowering item is now month-less (`unspecified`, like Taxus), so no Enjoy can be created even if every catalogue month is accepted. Luzula keeps Enjoy June-July.
 - The regenerated snapshot is expected to differ from the pre-correction one; validation checks it is current (`export_timing.py --check`) with zero approvals.
+
+## Seasonality section in the Plant Browser (read-only)
+`seasonality/seasonality.js` (+ `.css`) adds an expandable **Seasonality** section to each plant's detail view (beside Pricing and Planting and care) and a one-line summary on each card. It reads only
+`data/timing-approved.json`, the approved snapshot, so draft research is never shown: a section that is not in the snapshot is labelled "Not approved (draft or not recorded)" and never as unsuitable.
+It shows planting windows (Best / Possible / Not known; Unsuitable only where a source says so), forms and conditions, seasonal interest, Marketing Studio opportunities (Plant now, Plan ahead, Enjoy),
+safety, approval status per section and the cited sources, separating "Stated by a source" (V) from "Editorial interpretation" (E) and catalogue months (C). It has no editing or approval controls and writes nothing.
+`python3 tools/test_seasonality_ui.py` opens all 108 plants and checks the page against the snapshot (needs Playwright; skipped otherwise).
